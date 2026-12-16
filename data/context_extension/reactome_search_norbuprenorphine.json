@@ -1,0 +1,14 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:06.823310+00:00",
+  "url": "https://reactome.org/ContentService/search/query?query=norbuprenorphine&species=Homo+sapiens&cluster=true&rows=100",
+  "status": 404,
+  "body": {
+    "code": 404,
+    "reason": "NOT_FOUND",
+    "url": "http://reactome.org/ContentService/search/query",
+    "messages": [
+      "No entries found for query: norbuprenorphine"
+    ],
+    "targets": null
+  }
+}

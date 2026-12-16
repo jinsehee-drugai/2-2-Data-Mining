@@ -1,0 +1,11 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:51.178983+00:00",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC1751342/fullTextXML",
+  "status": 500,
+  "body": {
+    "timestamp": "2026-11-15T10:02:52.819+00:00",
+    "status": 500,
+    "error": "Internal Server Error",
+    "path": "/europepmc/webservices/rest/PMC1751342/fullTextXML"
+  }
+}

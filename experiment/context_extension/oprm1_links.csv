@@ -1,0 +1,8 @@
+partner,functional,physical,experiment,curated_DB,text_mining,coexpression
+OGFR,0.94,0.9,0,0.9,0.434,0
+VGF,not returned,not returned,NA,NA,NA,NA
+CHRNB2,0.429,not returned,0,0,0.399,0.089
+ADRA2C,0.165,not returned,0,0,0.165,0
+GNB2,0.687,0.5,0.096,0.65,0.091,0
+GRK2,0.96,not returned,0.28,0.9,0.494,0
+GRK6,0.945,not returned,0,0.9,0.476,0

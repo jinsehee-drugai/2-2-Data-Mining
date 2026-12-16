@@ -1,0 +1,3964 @@
+{
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED+AND+%28EXT_ID%3A35085249+OR+EXT_ID%3A35316224+OR+EXT_ID%3A34380600+OR+EXT_ID%3A36995717+OR+EXT_ID%3A3013044+OR+EXT_ID%3A16415903+OR+EXT_ID%3A12640453+OR+EXT_ID%3A15743975+OR+EXT_ID%3A8886601+OR+EXT_ID%3A9311623%29&format=json&resultType=core&pageSize=100",
+  "response": {
+    "version": "6.9",
+    "hitCount": 10,
+    "request": {
+      "queryString": "SRC:MED AND (EXT_ID:35085249 OR EXT_ID:35316224 OR EXT_ID:34380600 OR EXT_ID:36995717 OR EXT_ID:3013044 OR EXT_ID:16415903 OR EXT_ID:12640453 OR EXT_ID:15743975 OR EXT_ID:8886601 OR EXT_ID:9311623)",
+      "resultType": "core",
+      "cursorMark": "*",
+      "pageSize": 100,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "36995717",
+          "source": "MED",
+          "pmid": "36995717",
+          "pmcid": "PMC10064247",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC10064247"
+            ]
+          },
+          "doi": "10.1001/jamanetworkopen.2023.6108",
+          "title": "Incidence of Precipitated Withdrawal During a Multisite Emergency Department-Initiated Buprenorphine Clinical Trial in the Era of Fentanyl.",
+          "authorString": "D'Onofrio G, Hawk KF, Perrone J, Walsh SL, Lofwall MR, Fiellin DA, Herring A.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "D'Onofrio G",
+                "lastName": "D'Onofrio",
+                "firstName": "Gail",
+                "initials": "G",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-3833-1871"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Emergency Medicine, Yale School of Medicine, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Department of Internal Medicine, Yale School of Medicine, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "School of Public Health, Yale School of Medicine, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Hawk KF",
+                "lastName": "Hawk",
+                "firstName": "Kathryn F",
+                "initials": "KF",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-7435-5945"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Emergency Medicine, Yale School of Medicine, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "School of Public Health, Yale School of Medicine, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Perrone J",
+                "lastName": "Perrone",
+                "firstName": "Jeanmarie",
+                "initials": "J",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Emergency Medicine, Perelman School of Medicine at the University of Pennsylvania, Philadelphia."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Walsh SL",
+                "lastName": "Walsh",
+                "firstName": "Sharon L",
+                "initials": "SL",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-9722-5681"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Center on Drug and Alcohol Research, University of Kentucky College of Medicine, Lexington."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Lofwall MR",
+                "lastName": "Lofwall",
+                "firstName": "Michelle R",
+                "initials": "MR",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-5911-0752"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Center on Drug and Alcohol Research, University of Kentucky College of Medicine, Lexington."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Fiellin DA",
+                "lastName": "Fiellin",
+                "firstName": "David A",
+                "initials": "DA",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Emergency Medicine, Yale School of Medicine, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "Department of Internal Medicine, Yale School of Medicine, New Haven, Connecticut."
+                    },
+                    {
+                      "affiliation": "School of Public Health, Yale School of Medicine, New Haven, Connecticut."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Herring A",
+                "lastName": "Herring",
+                "firstName": "Andrew",
+                "initials": "A",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Emergency Medicine, Highland Hospital Oakland, Oakland, California."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-7435-5945"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-3833-1871"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-5911-0752"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-9722-5681"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics"
+            ]
+          },
+          "journalInfo": {
+            "issue": "3",
+            "volume": "6",
+            "journalIssueId": 3515169,
+            "dateOfPublication": "2023 Mar",
+            "monthOfPublication": 3,
+            "yearOfPublication": 2023,
+            "journal": {
+              "medlineAbbreviation": "JAMA Netw Open",
+              "title": "JAMA network open",
+              "essn": "2574-3805",
+              "issn": "2574-3805",
+              "isoabbreviation": "JAMA Netw Open",
+              "nlmid": "101729235"
+            },
+            "printPublicationDate": "2023-03-01"
+          },
+          "pubYear": "2023",
+          "pageInfo": "e236108",
+          "affiliation": "Department of Emergency Medicine, Yale School of Medicine, New Haven, Connecticut.",
+          "publicationStatus": "epublish",
+          "language": "eng",
+          "pubModel": "Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "Clinical Trial",
+              "research-article",
+              "Journal Article",
+              "Research Support, N.I.H., Extramural"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "UG1 DA015831",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Buprenorphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AE",
+                      "qualifierName": "adverse effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Fentanyl",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AE",
+                      "qualifierName": "adverse effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Narcotic Antagonists"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Incidence"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Emergency Service, Hospital"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Narcotic Antagonists",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Fentanyl",
+                "registryNumber": "UF599785JZ"
+              },
+              {
+                "name": "Buprenorphine",
+                "registryNumber": "40D3SCR4GZ"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Unpaywall",
+                "url": "https://jamanetwork.com/journals/jamanetworkopen/articlepdf/2802898/donofrio_2023_ld_230039_1679406284.87758.pdf"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1001/jamanetworkopen.2023.6108"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC10064247"
+              }
+            ]
+          },
+          "isOpenAccess": "Y",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 60,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "2023-04-05",
+          "dateOfCreation": "2023-03-30",
+          "dateOfRevision": "2024-09-15",
+          "electronicPublicationDate": "2023-03-01",
+          "firstPublicationDate": "2023-03-01",
+          "firstIndexDate": "2023-04-05",
+          "fullTextReceivedDate": "2023-04-03",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "35316224",
+          "source": "MED",
+          "pmid": "35316224",
+          "pmcid": "PMC9090248",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC9090248"
+            ]
+          },
+          "doi": "10.1172/jci.insight.156973",
+          "title": "Modeling buprenorphine reduction of fentanyl-induced respiratory depression.",
+          "authorString": "Olofsen E, Algera MH, Moss L, Dobbins RL, Groeneveld GJ, van Velzen M, Niesters M, Dahan A, Laffont CM.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Olofsen E",
+                "lastName": "Olofsen",
+                "firstName": "Erik",
+                "initials": "E",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Center, Leiden, Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Algera MH",
+                "lastName": "Algera",
+                "firstName": "Marijke Hyke",
+                "initials": "MH",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Center, Leiden, Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Moss L",
+                "lastName": "Moss",
+                "firstName": "Laurence",
+                "initials": "L",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-6182-0553"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Centre for Human Drug Research, Leiden, Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Dobbins RL",
+                "lastName": "Dobbins",
+                "firstName": "Robert L",
+                "initials": "RL",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-6069-4425"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Global Medicines Development, Indivior Inc., North Chesterfield, Virginia, USA."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Groeneveld GJ",
+                "lastName": "Groeneveld",
+                "firstName": "Geert J",
+                "initials": "GJ",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Center, Leiden, Netherlands."
+                    },
+                    {
+                      "affiliation": "Centre for Human Drug Research, Leiden, Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "van Velzen M",
+                "lastName": "van Velzen",
+                "firstName": "Monique",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-0289-6432"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Center, Leiden, Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Niesters M",
+                "lastName": "Niesters",
+                "firstName": "Marieke",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0009-0002-2822-7509"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Center, Leiden, Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Dahan A",
+                "lastName": "Dahan",
+                "firstName": "Albert",
+                "initials": "A",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-3161-3945"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Center, Leiden, Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Laffont CM",
+                "lastName": "Laffont",
+                "firstName": "Celine M",
+                "initials": "CM",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Global Medicines Development, Indivior Inc., North Chesterfield, Virginia, USA."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-6182-0553"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-0289-6432"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-6069-4425"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-3161-3945"
+              },
+              {
+                "type": "ORCID",
+                "value": "0009-0002-2822-7509"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics",
+              "supporting_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "9",
+            "volume": "7",
+            "journalIssueId": 3355519,
+            "dateOfPublication": "2022 May",
+            "monthOfPublication": 5,
+            "yearOfPublication": 2022,
+            "journal": {
+              "medlineAbbreviation": "JCI Insight",
+              "title": "JCI insight",
+              "essn": "2379-3708",
+              "issn": "2379-3708",
+              "isoabbreviation": "JCI Insight",
+              "nlmid": "101676073"
+            },
+            "printPublicationDate": "2022-05-01"
+          },
+          "pubYear": "2022",
+          "pageInfo": "e156973",
+          "abstractText": "BACKGROUNDPotent synthetic opioids, such as fentanyl, are increasingly abused, resulting in unprecedented numbers of fatalities from respiratory depression. Treatment with the high-affinity mu-opioid receptor partial agonist buprenorphine may prevent fatalities by reducing binding of potent opioids to the opioid receptor, limiting respiratory depression.METHODSTo characterize buprenorphine-fentanyl interaction at the level of the mu-opioid receptor in 2 populations (opioid-naive individuals and individuals who chronically use high-dose opioids), the effects of escalating i.v. fentanyl doses with range 0.075-0.35 mg/70 kg (opioid naive) and 0.25-0.70 mg/70 kg (chronic opioid use) on iso-hypercapnic ventilation at 2-3 background doses of buprenorphine (target plasma concentrations range: 0.2-5 ng/mL) were quantified using receptor association/dissociation models combined with biophase distribution models.RESULTSBuprenorphine produced mild respiratory depression, while high doses of fentanyl caused pronounced respiratory depression and apnea in both populations. When combined with fentanyl, buprenorphine produced a receptor binding-dependent reduction of fentanyl-induced respiratory depression in both populations. In individuals with chronic opioid use, at buprenorphine plasma concentrations of 2 ng/mL or higher, a protective effect against high-dose fentanyl was observed.CONCLUSIONOverall, the results indicate that when buprenorphine mu-opioid receptor occupancy is sufficiently high, fentanyl is unable to activate the mu-opioid receptor and consequently will not cause further respiratory depression in addition to the mild respiratory effects of buprenorphine.TRIAL REGISTRATIONTrialregister.nl, no. NL7028 (https://www.trialregister.nl/trial/7028)FUNDINGIndivior Inc., North Chesterfield, Virginia, USA.",
+          "affiliation": "Department of Anesthesiology, Leiden University Medical Center, Leiden, Netherlands.",
+          "publicationStatus": "epublish",
+          "language": "eng",
+          "pubModel": "Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "Clinical Trial",
+              "Research Support, Non-U.S. Gov't",
+              "research-article",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "Indivior Inc.",
+                "grantId": "N/A",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Respiratory Insufficiency",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "CI",
+                      "qualifierName": "chemically induced"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "DT",
+                      "qualifierName": "drug therapy"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Buprenorphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "TU",
+                      "qualifierName": "therapeutic use"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Fentanyl",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AE",
+                      "qualifierName": "adverse effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptors, Opioid"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AE",
+                      "qualifierName": "adverse effects"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "keywordList": {
+            "keyword": [
+              "Pharmacology",
+              "Neuroscience",
+              "Addiction",
+              "Anesthesiology",
+              "Clinical Trials"
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Receptors, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Fentanyl",
+                "registryNumber": "UF599785JZ"
+              },
+              {
+                "name": "Buprenorphine",
+                "registryNumber": "40D3SCR4GZ"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "doi",
+                "site": "Unpaywall",
+                "url": "https://doi.org/10.1172/jci.insight.156973"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1172/jci.insight.156973"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC9090248"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC9090248?pdf=render"
+              }
+            ]
+          },
+          "isOpenAccess": "Y",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 31,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "Y",
+          "tmAccessionTypeList": {
+            "accessionType": [
+              "doi"
+            ]
+          },
+          "dateOfCompletion": "2022-05-10",
+          "dateOfCreation": "2022-03-22",
+          "dateOfRevision": "2022-07-10",
+          "electronicPublicationDate": "2022-05-09",
+          "firstPublicationDate": "2022-05-09",
+          "firstIndexDate": "2022-03-23",
+          "fullTextReceivedDate": "2022-05-16",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "35085249",
+          "source": "MED",
+          "pmid": "35085249",
+          "pmcid": "PMC8794186",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC8794186"
+            ]
+          },
+          "doi": "10.1371/journal.pone.0256752",
+          "title": "Effect of sustained high buprenorphine plasma concentrations on fentanyl-induced respiratory depression: A placebo-controlled crossover study in healthy volunteers and opioid-tolerant patients.",
+          "authorString": "Moss LM, Algera MH, Dobbins R, Gray F, Strafford S, Heath A, van Velzen M, Heuberger JAAC, Niesters M, Olofsen E, Laffont CM, Dahan A, Groeneveld GJ.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Moss LM",
+                "lastName": "Moss",
+                "firstName": "Laurence M",
+                "initials": "LM",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-6182-0553"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Centre for Human Drug Research (CHDR), Leiden, The Netherlands."
+                    },
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Centre (LUMC), Leiden, The Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Algera MH",
+                "lastName": "Algera",
+                "firstName": "Marijke Hyke",
+                "initials": "MH",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Centre (LUMC), Leiden, The Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Dobbins R",
+                "lastName": "Dobbins",
+                "firstName": "Robert",
+                "initials": "R",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-6069-4425"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Indivior Inc., North Chesterfield, Virginia, United States of America."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Gray F",
+                "lastName": "Gray",
+                "firstName": "Frank",
+                "initials": "F",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Indivior Inc., North Chesterfield, Virginia, United States of America."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Strafford S",
+                "lastName": "Strafford",
+                "firstName": "Stephanie",
+                "initials": "S",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Indivior Inc., North Chesterfield, Virginia, United States of America."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Heath A",
+                "lastName": "Heath",
+                "firstName": "Amy",
+                "initials": "A",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Indivior Inc., North Chesterfield, Virginia, United States of America."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "van Velzen M",
+                "lastName": "van Velzen",
+                "firstName": "Monique",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-0289-6432"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Centre (LUMC), Leiden, The Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Heuberger JAAC",
+                "lastName": "Heuberger",
+                "firstName": "Jules A A C",
+                "initials": "JAAC",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-7202-5088"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Centre for Human Drug Research (CHDR), Leiden, The Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Niesters M",
+                "lastName": "Niesters",
+                "firstName": "Marieke",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0009-0002-2822-7509"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Centre (LUMC), Leiden, The Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Olofsen E",
+                "lastName": "Olofsen",
+                "firstName": "Erik",
+                "initials": "E",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Centre (LUMC), Leiden, The Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Laffont CM",
+                "lastName": "Laffont",
+                "firstName": "Celine M",
+                "initials": "CM",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Indivior Inc., North Chesterfield, Virginia, United States of America."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Dahan A",
+                "lastName": "Dahan",
+                "firstName": "Albert",
+                "initials": "A",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-3161-3945"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Centre (LUMC), Leiden, The Netherlands."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Groeneveld GJ",
+                "lastName": "Groeneveld",
+                "firstName": "Geert Jan",
+                "initials": "GJ",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Centre for Human Drug Research (CHDR), Leiden, The Netherlands."
+                    },
+                    {
+                      "affiliation": "Department of Anesthesiology, Leiden University Medical Centre (LUMC), Leiden, The Netherlands."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-6182-0553"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-7202-5088"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-0289-6432"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-6069-4425"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-3161-3945"
+              },
+              {
+                "type": "ORCID",
+                "value": "0009-0002-2822-7509"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "supporting_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "1",
+            "volume": "17",
+            "journalIssueId": 3287481,
+            "dateOfPublication": "2022 ",
+            "monthOfPublication": 0,
+            "yearOfPublication": 2022,
+            "journal": {
+              "medlineAbbreviation": "PLoS One",
+              "title": "PloS one",
+              "essn": "1932-6203",
+              "issn": "1932-6203",
+              "isoabbreviation": "PLoS One",
+              "nlmid": "101285081"
+            },
+            "printPublicationDate": "2022-01-01"
+          },
+          "pubYear": "2022",
+          "pageInfo": "e0256752",
+          "abstractText": "<h4>Background</h4>Opioid-induced respiratory depression driven by ligand binding to mu-opioid receptors is a leading cause of opioid-related fatalities. Buprenorphine, a partial agonist, binds with high affinity to mu-opioid receptors but displays partial respiratory depression effects. The authors examined whether sustained buprenorphine plasma concentrations similar to those achieved with some extended-release injections used to treat opioid use disorder could reduce the frequency and magnitude of fentanyl-induced respiratory depression.<h4>Methods</h4>In this two-period crossover, single-centre study, 14 healthy volunteers (single-blind, randomized) and eight opioid-tolerant patients taking daily opioid doses ≥90 mg oral morphine equivalents (open-label) received continuous intravenous buprenorphine or placebo for 360 minutes, targeting buprenorphine plasma concentrations of 0.2 or 0.5 ng/mL in healthy volunteers and 1.0, 2.0 or 5.0 ng/mL in opioid-tolerant patients. Upon reaching target concentrations, participants received up to four escalating intravenous doses of fentanyl. The primary endpoint was change in isohypercapnic minute ventilation (VE). Additionally, occurrence of apnea was recorded.<h4>Results</h4>Fentanyl-induced changes in VE were smaller at higher buprenorphine plasma concentrations. In healthy volunteers, at target buprenorphine concentration of 0.5 ng/mL, the first and second fentanyl boluses reduced VE by [LSmean (95% CI)] 26% (13-40%) and 47% (37-59%) compared to 51% (38-64%) and 79% (69-89%) during placebo infusion (p = 0.001 and < .001, respectively). Discontinuations for apnea limited treatment comparisons beyond the second fentanyl injection. In opioid-tolerant patients, fentanyl reduced VE up to 49% (21-76%) during buprenorphine infusion (all concentration groups combined) versus up to 100% (68-132%) during placebo infusion (p = 0.006). In opioid-tolerant patients, the risk of experiencing apnea requiring verbal stimulation following fentanyl boluses was lower with buprenorphine than with placebo (odds ratio: 0.07; 95% CI: 0.0 to 0.3; p = 0.001).<h4>Interpretation</h4>Results from this proof-of-principle study provide the first clinical evidence that high sustained plasma concentrations of buprenorphine may protect against respiratory depression induced by potent opioids like fentanyl.",
+          "affiliation": "Centre for Human Drug Research (CHDR), Leiden, The Netherlands.",
+          "publicationStatus": "epublish",
+          "language": "eng",
+          "pubModel": "Electronic-eCollection",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "research-article",
+              "Randomized Controlled Trial",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "Indivior",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Respiratory Insufficiency",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "CI",
+                      "qualifierName": "chemically induced"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "DT",
+                      "qualifierName": "drug therapy"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Opioid-Related Disorders",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "DT",
+                      "qualifierName": "drug therapy"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Buprenorphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "AD",
+                      "qualifierName": "administration & dosage"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PK",
+                      "qualifierName": "pharmacokinetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Fentanyl",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "AE",
+                      "qualifierName": "adverse effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Delayed-Action Preparations"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Infusions, Intravenous"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cross-Over Studies"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Single-Blind Method"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Adult"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Middle Aged"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Female"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Male"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Young Adult"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Healthy Volunteers"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Proof of Concept Study"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Delayed-Action Preparations",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Fentanyl",
+                "registryNumber": "UF599785JZ"
+              },
+              {
+                "name": "Buprenorphine",
+                "registryNumber": "40D3SCR4GZ"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Unpaywall",
+                "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0256752&type=printable"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1371/journal.pone.0256752"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC8794186"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC8794186?pdf=render"
+              }
+            ]
+          },
+          "isOpenAccess": "Y",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 37,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "Y",
+          "tmAccessionTypeList": {
+            "accessionType": [
+              "doi"
+            ]
+          },
+          "dateOfCompletion": "2022-02-11",
+          "dateOfCreation": "2022-01-27",
+          "dateOfRevision": "2022-02-11",
+          "electronicPublicationDate": "2022-01-27",
+          "firstPublicationDate": "2022-01-27",
+          "firstIndexDate": "2022-01-28",
+          "fullTextReceivedDate": "2025-02-04",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "34380600",
+          "source": "MED",
+          "pmid": "34380600",
+          "pmcid": "PMC8463497",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC8463497"
+            ]
+          },
+          "doi": "10.1016/j.biopsych.2021.06.007",
+          "title": "Transcriptional Alterations in Dorsolateral Prefrontal Cortex and Nucleus Accumbens Implicate Neuroinflammation and Synaptic Remodeling in Opioid Use Disorder.",
+          "authorString": "Seney ML, Kim SM, Glausier JR, Hildebrand MA, Xue X, Zong W, Wang J, Shelton MA, Phan BN, Srinivasan C, Pfenning AR, Tseng GC, Lewis DA, Freyberg Z, Logan RW.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Seney ML",
+                "lastName": "Seney",
+                "firstName": "Marianne L",
+                "initials": "ML",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-6401-9494"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Translational Neuroscience Program, Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania; Center for Adolescent Reward, Rhythms, and Sleep, University of Pittsburgh, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Kim SM",
+                "lastName": "Kim",
+                "firstName": "Sam-Moon",
+                "initials": "SM",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Translational Neuroscience Program, Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania; Center for Adolescent Reward, Rhythms, and Sleep, University of Pittsburgh, Pittsburgh, Pennsylvania; Center for Systems Neurogenetics of Addiction, The Jackson Laboratory, Bar Harbor, Maine."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Glausier JR",
+                "lastName": "Glausier",
+                "firstName": "Jill R",
+                "initials": "JR",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-9838-3414"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Translational Neuroscience Program, Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Hildebrand MA",
+                "lastName": "Hildebrand",
+                "firstName": "Mariah A",
+                "initials": "MA",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-4159-4047"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Translational Neuroscience Program, Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Xue X",
+                "lastName": "Xue",
+                "firstName": "Xiangning",
+                "initials": "X",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Biostatistics, University of Pittsburgh, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Zong W",
+                "lastName": "Zong",
+                "firstName": "Wei",
+                "initials": "W",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Biostatistics, University of Pittsburgh, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Wang J",
+                "lastName": "Wang",
+                "firstName": "Jiebiao",
+                "initials": "J",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-3828-4400"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Biostatistics, University of Pittsburgh, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Shelton MA",
+                "lastName": "Shelton",
+                "firstName": "Micah A",
+                "initials": "MA",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Translational Neuroscience Program, Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Phan BN",
+                "lastName": "Phan",
+                "firstName": "BaDoi N",
+                "initials": "BN",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-6331-5980"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Computational Biology, Carnegie Mellon University, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Srinivasan C",
+                "lastName": "Srinivasan",
+                "firstName": "Chaitanya",
+                "initials": "C",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-1487-541X"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Computational Biology, Carnegie Mellon University, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Pfenning AR",
+                "lastName": "Pfenning",
+                "firstName": "Andreas R",
+                "initials": "AR",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-3447-9801"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Computational Biology, Carnegie Mellon University, Pittsburgh, Pennsylvania; Neuroscience Institute, Carnegie Mellon University, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Tseng GC",
+                "lastName": "Tseng",
+                "firstName": "George C",
+                "initials": "GC",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-5447-1014"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Biostatistics, University of Pittsburgh, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Lewis DA",
+                "lastName": "Lewis",
+                "firstName": "David A",
+                "initials": "DA",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Translational Neuroscience Program, Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Freyberg Z",
+                "lastName": "Freyberg",
+                "firstName": "Zachary",
+                "initials": "Z",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-6460-0118"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Translational Neuroscience Program, Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania; Department of Cell Biology, University of Pittsburgh, Pittsburgh, Pennsylvania."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Logan RW",
+                "lastName": "Logan",
+                "firstName": "Ryan W",
+                "initials": "RW",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-8579-015X"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Center for Systems Neurogenetics of Addiction, The Jackson Laboratory, Bar Harbor, Maine; Department of Pharmacology and Experimental Therapeutics, Boston University School of Medicine, Boston, Massachusetts; Center for Systems Neuroscience, Boston University, Boston, Massachusetts. Electronic address: rwlogan@bu.edu."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-6331-5980"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-6460-0118"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-8579-015X"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-9838-3414"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-1487-541X"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-3447-9801"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-5447-1014"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-6401-9494"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-3828-4400"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-4159-4047"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "supporting_data",
+              "related_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "8",
+            "volume": "90",
+            "journalIssueId": 3238155,
+            "dateOfPublication": "2021 Oct",
+            "monthOfPublication": 10,
+            "yearOfPublication": 2021,
+            "journal": {
+              "medlineAbbreviation": "Biol Psychiatry",
+              "title": "Biological psychiatry",
+              "essn": "1873-2402",
+              "issn": "0006-3223",
+              "isoabbreviation": "Biol Psychiatry",
+              "nlmid": "0213264"
+            },
+            "printPublicationDate": "2021-10-01"
+          },
+          "pubYear": "2021",
+          "pageInfo": "550-562",
+          "abstractText": "<h4>Background</h4>Prevalence rates of opioid use disorder (OUD) have increased dramatically, accompanied by a surge of overdose deaths. While opioid dependence has been extensively studied in preclinical models, an understanding of the biological alterations that occur in the brains of people who chronically use opioids and who are diagnosed with OUD remains limited. To address this limitation, RNA sequencing was conducted on the dorsolateral prefrontal cortex and nucleus accumbens, regions heavily implicated in OUD, from postmortem brains in subjects with OUD.<h4>Methods</h4>We performed RNA sequencing on the dorsolateral prefrontal cortex and nucleus accumbens from unaffected comparison subjects (n = 20) and subjects diagnosed with OUD (n = 20). Our transcriptomic analyses identified differentially expressed transcripts and investigated the transcriptional coherence between brain regions using rank-rank hypergeometric orderlap. Weighted gene coexpression analyses identified OUD-specific modules and gene networks. Integrative analyses between differentially expressed transcripts and genome-wide association study datasets using linkage disequilibrium scores assessed the genetic liability of psychiatric-related phenotypes in OUD.<h4>Results</h4>Rank-rank hypergeometric overlap analyses revealed extensive overlap in transcripts between the dorsolateral prefrontal cortex and nucleus accumbens in OUD, related to synaptic remodeling and neuroinflammation. Identified transcripts were enriched for factors that control proinflammatory cytokine, chondroitin sulfate, and extracellular matrix signaling. Cell-type deconvolution implicated a role for microglia as a potential driver for opioid-induced neuroplasticity. Linkage disequilibrium score analysis suggested genetic liabilities for risky behavior, attention-deficit/hyperactivity disorder, and depression in subjects with OUD.<h4>Conclusions</h4>Overall, our findings suggest connections between the brain's immune system and opioid dependence in the human brain.",
+          "affiliation": "Translational Neuroscience Program, Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania; Center for Adolescent Reward, Rhythms, and Sleep, University of Pittsburgh, Pittsburgh, Pennsylvania.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print-Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "research-article",
+              "Journal Article",
+              "Research Support, N.I.H., Extramural"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "F30 DA053020",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "R01 DA051390",
+                "orderIn": 0
+              },
+              {
+                "agency": "NHLBI NIH HHS",
+                "acronym": "HL",
+                "grantId": "R01 HL150432",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Institute on Drug Abuse",
+                "grantId": "R01DA051390",
+                "orderIn": 0
+              },
+              {
+                "agency": "Association de Recherche sur la Polyarthrite",
+                "orderIn": 0
+              },
+              {
+                "agency": "National Heart, Lung, and Blood Institute",
+                "grantId": "R01HL150432",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "DP1 DA046585",
+                "orderIn": 0
+              },
+              {
+                "agency": "University of Pittsburgh",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Nucleus Accumbens"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Prefrontal Cortex"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Opioid-Related Disorders",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "TU",
+                      "qualifierName": "therapeutic use"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Genome-Wide Association Study"
+              }
+            ]
+          },
+          "keywordList": {
+            "keyword": [
+              "neuroinflammation",
+              "Rna-seq",
+              "Human Postmortem Brain",
+              "Opioid Use Disorder"
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1016/j.biopsych.2021.06.007"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC8463497"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC8463497?pdf=render"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1016/j.biopsych.2021.06.007"
+              }
+            ]
+          },
+          "commentCorrectionList": {
+            "commentCorrection": [
+              {
+                "source": "MED",
+                "id": "34556204",
+                "reference": "Biol Psychiatry. 2021 Oct 15;90(8):511-512. doi: 10.1016/j.biopsych.2021.08.005",
+                "type": "Comment in",
+                "orderIn": 1
+              },
+              {
+                "source": "PPR",
+                "id": "PPR214598",
+                "type": "Preprint in",
+                "note": "CrossRef Pre-print loader",
+                "orderIn": 10002
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 148,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "Y",
+          "dbCrossReferenceList": {
+            "dbName": [
+              "EMBL"
+            ]
+          },
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "license": "cc by-nc-nd",
+          "authMan": "Y",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "Y",
+          "manuscriptId": "NIHMS1714900",
+          "hasTMAccessionNumbers": "Y",
+          "tmAccessionTypeList": {
+            "accessionType": [
+              "geo",
+              "gen",
+              "doi"
+            ]
+          },
+          "dateOfCompletion": "2021-11-01",
+          "dateOfCreation": "2021-08-12",
+          "dateOfRevision": "2024-04-03",
+          "electronicPublicationDate": "2021-06-12",
+          "firstPublicationDate": "2021-06-12",
+          "firstIndexDate": "2021-08-13",
+          "fullTextReceivedDate": "2026-10-12",
+          "embargoDate": "2022-10-15",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "16415903",
+          "source": "MED",
+          "pmid": "16415903",
+          "pmcid": "PMC1751342",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC1751342"
+            ]
+          },
+          "doi": "10.1038/sj.bjp.0706661",
+          "title": "Differential activation of G-proteins by mu-opioid receptor agonists.",
+          "authorString": "Saidak Z, Blake-Palmer K, Hay DL, Northup JK, Glass M.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Saidak Z",
+                "lastName": "Saidak",
+                "firstName": "Zuzana",
+                "initials": "Z",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-4629-1141"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "The Liggins Institute, University of Auckland, Auckland, New Zealand."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Blake-Palmer K",
+                "lastName": "Blake-Palmer",
+                "firstName": "Katherine",
+                "initials": "K"
+              },
+              {
+                "fullName": "Hay DL",
+                "lastName": "Hay",
+                "firstName": "Debbie L",
+                "initials": "DL",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-9558-5122"
+                }
+              },
+              {
+                "fullName": "Northup JK",
+                "lastName": "Northup",
+                "firstName": "John K",
+                "initials": "JK"
+              },
+              {
+                "fullName": "Glass M",
+                "lastName": "Glass",
+                "firstName": "Michelle",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-5997-6898"
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0002-5997-6898"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-9558-5122"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-4629-1141"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics",
+              "related_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "6",
+            "volume": "147",
+            "journalIssueId": 1303711,
+            "dateOfPublication": "2006 Mar",
+            "monthOfPublication": 3,
+            "yearOfPublication": 2006,
+            "journal": {
+              "medlineAbbreviation": "Br J Pharmacol",
+              "title": "British journal of pharmacology",
+              "essn": "1476-5381",
+              "issn": "0007-1188",
+              "isoabbreviation": "Br J Pharmacol",
+              "nlmid": "7502536"
+            },
+            "printPublicationDate": "2006-03-01"
+          },
+          "pubYear": "2006",
+          "pageInfo": "671-680",
+          "abstractText": "We investigated the ability of the activated mu-opioid receptor (MOR) to differentiate between myristoylated G(alphai1) and G(alphaoA) type G(alpha) proteins, and the maximal activity of a range of synthetic and endogenous agonists to activate each G(alpha) protein. Membranes from HEK293 cells stably expressing transfected MOR were chaotrope extracted to denature endogenous G-proteins and reconstituted with specific purified G-proteins. The G(alpha) subunits were generated in bacteria and were demonstrated to be recognised equivalently to bovine brain purified G(alpha) protein by CB(1) cannabinoid receptors. The ability of agonists to catalyse the MOR-dependent GDP/[(35)S]GTP(gamma)S exchange was then compared for G(alphai1) and G(alphaoA). Activation of MOR by DAMGO produced a high-affinity saturable interaction for G(alphaoA) (K(m)=20+/-1 nM) but a low-affinity interaction with G(alphai1) (K(m)=116+/-12 nM). DAMGO, met-enkephalin and leucine-enkephalin displayed maximal G(alpha) activation among the agonists evaluated. Endomorphins 1 and 2, methadone and beta-endorphin activated both G(alpha) to more than 75% of the maximal response, whereas fentanyl partially activated both G-proteins. Buprenorphine and morphine demonstrated a statistically significant difference between the maximal activities between G(alphai1) and G(alphaoA). Interestingly, DAMGO, morphine, endomorphins 1 and 2, displayed significant differences in the potencies for the activation of the two G(alpha). Differences in maximal activity and potency, for G(alphai1) versus G(alphaoA), are both indicative of agonist selective activation of G-proteins in response to MOR activation. These findings may provide a starting point for the design of drugs that demonstrate greater selectivity between these two G-proteins and therefore produce a more limited range of effects.",
+          "affiliation": "The Liggins Institute, University of Auckland, Auckland, New Zealand.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "research-article",
+              "Journal Article"
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cell Line"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Sulfur Radioisotopes"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Morphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "GTP-Binding Protein alpha Subunits, Gi-Go",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Oligopeptides",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptor, Cannabinoid, CB1",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AG",
+                      "qualifierName": "agonists"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptors, Opioid, mu",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "AG",
+                      "qualifierName": "agonists"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Recombinant Proteins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AG",
+                      "qualifierName": "agonists"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Guanosine 5'-O-(3-Thiotriphosphate)"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Ligands"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Transfection"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Signal Transduction"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Binding Sites"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Dronabinol",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AA",
+                      "qualifierName": "analogs & derivatives"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "endomorphin 1",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Ligands",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Sulfur Radioisotopes",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Oligopeptides",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Recombinant Proteins",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Guanosine 5'-O-(3-Thiotriphosphate)",
+                "registryNumber": "37589-80-3"
+              },
+              {
+                "name": "Receptors, Opioid, mu",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-",
+                "registryNumber": "100929-53-1"
+              },
+              {
+                "name": "Receptor, Cannabinoid, CB1",
+                "registryNumber": "0"
+              },
+              {
+                "name": "GTP-Binding Protein alpha Subunits, Gi-Go",
+                "registryNumber": "EC 3.6.5.1"
+              },
+              {
+                "name": "Dronabinol",
+                "registryNumber": "7J8897W37S"
+              },
+              {
+                "name": "Morphine",
+                "registryNumber": "76I7G6D29C"
+              },
+              {
+                "name": "HU 211",
+                "registryNumber": "R6VT8U5372"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/sj.bjp.0706661"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC1751342"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC1751342?pdf=render"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/sj.bjp.0706661"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 63,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "2006-09-07",
+          "dateOfCreation": "2006-01-18",
+          "dateOfRevision": "2024-11-25",
+          "firstPublicationDate": "2006-03-01",
+          "firstIndexDate": "2009-12-23",
+          "fullTextReceivedDate": "2025-02-05",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "15743975",
+          "source": "MED",
+          "pmid": "15743975",
+          "doi": "10.1124/dmd.105.003681",
+          "title": "In vitro metabolism study of buprenorphine: evidence for new metabolic pathways.",
+          "authorString": "Picard N, Cresteil T, Djebli N, Marquet P.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Picard N",
+                "lastName": "Picard",
+                "firstName": "Nicolas",
+                "initials": "N",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-8460-903X"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Medical Pharmacology, University of Limoges, France."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Cresteil T",
+                "lastName": "Cresteil",
+                "firstName": "Thierry",
+                "initials": "T"
+              },
+              {
+                "fullName": "Djebli N",
+                "lastName": "Djebli",
+                "firstName": "Nassim",
+                "initials": "N"
+              },
+              {
+                "fullName": "Marquet P",
+                "lastName": "Marquet",
+                "firstName": "Pierre",
+                "initials": "P",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-7698-0760"
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-7698-0760"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-8460-903X"
+              }
+            ]
+          },
+          "journalInfo": {
+            "issue": "5",
+            "volume": "33",
+            "journalIssueId": 1227385,
+            "dateOfPublication": "2005 May",
+            "monthOfPublication": 5,
+            "yearOfPublication": 2005,
+            "journal": {
+              "medlineAbbreviation": "Drug Metab Dispos",
+              "title": "Drug metabolism and disposition: the biological fate of chemicals",
+              "essn": "1521-009X",
+              "issn": "0090-9556",
+              "isoabbreviation": "Drug Metab Dispos",
+              "nlmid": "9421550"
+            },
+            "printPublicationDate": "2005-05-01"
+          },
+          "pubYear": "2005",
+          "pageInfo": "689-695",
+          "abstractText": "Buprenorphine (BUP) is a synthetic derivative of the morphine alkaloid thebaine. BUP is metabolized by N-dealkylation to form the active metabolite nor-buprenorphine (Nor-BUP), and both undergo subsequent glucuronidation. Although BUP has been used clinically for years, its metabolism has still not been fully elucidated. The aim of this study was to clarify the identity of the human hepatic cytochromes P450 (P450s) involved in BUP metabolism and to investigate other potential metabolites. The metabolism of BUP was examined using human liver microsomes (HLM) and Ad293 P450-transfected cell lines, as well as CYP 3A4 and 2C8 recombinant isoforms. The kinetic parameters of metabolite formation were calculated for HLM and competent isoforms. Individual contribution of P450 isoforms in BUP metabolism as well as Nor-BUP production was evaluated using chemical inhibition experiments, as well as the relative activity factor approach. The analytical method used was based on liquid chromatography-mass spectrometry. Among the 13 P450 isoforms tested, CYP 3A4, 2C8, 3A5, and 3A7 produced Nor-BUP. Based on the results of chemical inhibition, CYP 3A4 accounts for about 65% of Nor-BUP production and CYP 2C8 for about 30%. BUP utilization by either HLM or P450-transfected cells revealed that another oxidative metabolic pathway exists, which was found to involve CYP 2C9, 2C18, 2C19, and mainly CYP 3A. Incubation of BUP or Nor-BUP with HLM led to the formation of new metabolites, identified by tandem mass spectrometry as being hydroxy-BUP and hydroxy-Nor-BUP. Hydroxy-BUP was produced by the CYP 3A, but not the 2C isoforms.",
+          "affiliation": "Department of Medical Pharmacology, University of Limoges, France.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print-Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "Journal Article"
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cell Line"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Microsomes, Liver",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "EN",
+                      "qualifierName": "enzymology"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Buprenorphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "AA",
+                      "qualifierName": "analogs & derivatives"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PK",
+                      "qualifierName": "pharmacokinetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 Enzyme System",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Isoenzymes",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PK",
+                      "qualifierName": "pharmacokinetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Chromatography, Liquid"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Spectrometry, Mass, Electrospray Ionization"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Transfection"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Biotransformation"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Kinetics"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Algorithms"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "In Vitro Techniques"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Isoenzymes",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Cytochrome P-450 Enzyme System",
+                "registryNumber": "9035-51-2"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "norbuprenorphine",
+                "registryNumber": "7E53B4O073"
+              },
+              {
+                "name": "Buprenorphine",
+                "registryNumber": "40D3SCR4GZ"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1124/dmd.105.003681"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 107,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "N",
+          "hasData": "N",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "2005-07-27",
+          "dateOfCreation": "2005-03-04",
+          "dateOfRevision": "2025-02-12",
+          "electronicPublicationDate": "2005-03-02",
+          "firstPublicationDate": "2005-03-02",
+          "firstIndexDate": "2008-01-29",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "12640453",
+          "source": "MED",
+          "pmid": "12640453",
+          "doi": "10.1038/ng1130",
+          "title": "Polyalanine expansion and frameshift mutations of the paired-like homeobox gene PHOX2B in congenital central hypoventilation syndrome.",
+          "authorString": "Amiel J, Laudier B, Attié-Bitach T, Trang H, de Pontual L, Gener B, Trochet D, Etchevers H, Ray P, Simonneau M, Vekemans M, Munnich A, Gaultier C, Lyonnet S.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Amiel J",
+                "lastName": "Amiel",
+                "firstName": "Jeanne",
+                "initials": "J",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-5973-4728"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Unité de Recherches sur les Handicaps Génétiques de l'Enfant INSERM U-393, et Département de Génétique, Hôpital Necker-Enfants Malades, 149, rue de Sèvres, 75743 Paris Cedex 15, France."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Laudier B",
+                "lastName": "Laudier",
+                "firstName": "Béatrice",
+                "initials": "B"
+              },
+              {
+                "fullName": "Attié-Bitach T",
+                "lastName": "Attié-Bitach",
+                "firstName": "Tania",
+                "initials": "T",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-1155-3626"
+                }
+              },
+              {
+                "fullName": "Trang H",
+                "lastName": "Trang",
+                "firstName": "Ha",
+                "initials": "H"
+              },
+              {
+                "fullName": "de Pontual L",
+                "lastName": "de Pontual",
+                "firstName": "Loïc",
+                "initials": "L",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-3123-0453"
+                }
+              },
+              {
+                "fullName": "Gener B",
+                "lastName": "Gener",
+                "firstName": "Blanca",
+                "initials": "B"
+              },
+              {
+                "fullName": "Trochet D",
+                "lastName": "Trochet",
+                "firstName": "Delphine",
+                "initials": "D",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-9216-6117"
+                }
+              },
+              {
+                "fullName": "Etchevers H",
+                "lastName": "Etchevers",
+                "firstName": "Heather",
+                "initials": "H",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-0201-3799"
+                }
+              },
+              {
+                "fullName": "Ray P",
+                "lastName": "Ray",
+                "firstName": "Pierre",
+                "initials": "P",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1544-7449"
+                }
+              },
+              {
+                "fullName": "Simonneau M",
+                "lastName": "Simonneau",
+                "firstName": "Michel",
+                "initials": "M"
+              },
+              {
+                "fullName": "Vekemans M",
+                "lastName": "Vekemans",
+                "firstName": "Michel",
+                "initials": "M"
+              },
+              {
+                "fullName": "Munnich A",
+                "lastName": "Munnich",
+                "firstName": "Arnold",
+                "initials": "A"
+              },
+              {
+                "fullName": "Gaultier C",
+                "lastName": "Gaultier",
+                "firstName": "Claude",
+                "initials": "C"
+              },
+              {
+                "fullName": "Lyonnet S",
+                "lastName": "Lyonnet",
+                "firstName": "Stanislas",
+                "initials": "S",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-5426-9417"
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-5426-9417"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0001-5973-4728"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-1155-3626"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-3123-0453"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-9216-6117"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-0201-3799"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1544-7449"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics",
+              "related_data",
+              "supporting_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "4",
+            "volume": "33",
+            "journalIssueId": 1181103,
+            "dateOfPublication": "2003 Apr",
+            "monthOfPublication": 4,
+            "yearOfPublication": 2003,
+            "journal": {
+              "medlineAbbreviation": "Nat Genet",
+              "title": "Nature genetics",
+              "essn": "1546-1718",
+              "issn": "1061-4036",
+              "isoabbreviation": "Nat Genet",
+              "nlmid": "9216904"
+            },
+            "printPublicationDate": "2003-04-01"
+          },
+          "pubYear": "2003",
+          "pageInfo": "459-461",
+          "abstractText": "Congenital central hypoventilation syndrome (CCHS or Ondine's curse; OMIM 209880) is a life-threatening disorder involving an impaired ventilatory response to hypercarbia and hypoxemia. This core phenotype is associated with lower-penetrance anomalies of the autonomic nervous system (ANS) including Hirschsprung disease and tumors of neural-crest derivatives such as ganglioneuromas and neuroblastomas. In mice, the development of ANS reflex circuits is dependent on the paired-like homeobox gene Phox2b. Thus, we regarded its human ortholog, PHOX2B, as a candidate gene in CCHS. We found heterozygous de novo mutations in PHOX2B in 18 of 29 individuals with CCHS. Most mutations consisted of 5-9 alanine expansions within a 20-residue polyalanine tract probably resulting from non-homologous recombination. We show that PHOX2B is expressed in both the central and the peripheral ANS during human embryonic development. Our data support an essential role of PHOX2B in the normal patterning of the autonomous ventilation system and, more generally, of the ANS in humans.",
+          "affiliation": "Unité de Recherches sur les Handicaps Génétiques de l'Enfant INSERM U-393, et Département de Génétique, Hôpital Necker-Enfants Malades, 149, rue de Sèvres, 75743 Paris Cedex 15, France.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print-Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "Journal Article"
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Nervous System",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Brain Stem",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Neurons",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "CY",
+                      "qualifierName": "cytology"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Sleep Apnea, Central",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Alanine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Peptides"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Homeodomain Proteins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Transcription Factors",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Recombination, Genetic"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Heterozygote"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Phenotype"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Mutation"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Frameshift Mutation"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "polyalanine",
+                "registryNumber": "25191-17-7"
+              },
+              {
+                "name": "NBPhox protein",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Peptides",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Transcription Factors",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Homeodomain Proteins",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Alanine",
+                "registryNumber": "OF5P57N2ZX"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "pdf",
+                "site": "Unpaywall",
+                "url": "https://www.nature.com/articles/ng1130.pdf"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/ng1130"
+              }
+            ]
+          },
+          "commentCorrectionList": {
+            "commentCorrection": [
+              {
+                "source": "MED",
+                "id": "12665862",
+                "reference": "Nat Genet. 2003 Apr;33(4):440-2. doi: 10.1038/ng0403-440",
+                "type": "Comment in",
+                "orderIn": 1
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 612,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "Y",
+          "dbCrossReferenceList": {
+            "dbName": [
+              "OMIM",
+              "UNIPROT"
+            ]
+          },
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "Y",
+          "tmAccessionTypeList": {
+            "accessionType": [
+              "omim"
+            ]
+          },
+          "dateOfCompletion": "2003-05-16",
+          "dateOfCreation": "2003-03-18",
+          "dateOfRevision": "2013-11-21",
+          "electronicPublicationDate": "2003-03-17",
+          "firstPublicationDate": "2003-03-17",
+          "firstIndexDate": "2008-01-29",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "9311623",
+          "source": "MED",
+          "pmid": "9311623",
+          "title": "Fentanyl metabolism by human hepatic and intestinal cytochrome P450 3A4: implications for interindividual variability in disposition, efficacy, and drug interactions.",
+          "authorString": "Labroo RB, Paine MF, Thummel KE, Kharasch ED.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Labroo RB",
+                "lastName": "Labroo",
+                "firstName": "R B",
+                "initials": "RB",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, University of Washington, Seattle 98195, USA."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Paine MF",
+                "lastName": "Paine",
+                "firstName": "M F",
+                "initials": "MF"
+              },
+              {
+                "fullName": "Thummel KE",
+                "lastName": "Thummel",
+                "firstName": "K E",
+                "initials": "KE"
+              },
+              {
+                "fullName": "Kharasch ED",
+                "lastName": "Kharasch",
+                "firstName": "E D",
+                "initials": "ED"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics"
+            ]
+          },
+          "journalInfo": {
+            "issue": "9",
+            "volume": "25",
+            "journalIssueId": 1076931,
+            "dateOfPublication": "1997 Sep",
+            "monthOfPublication": 9,
+            "yearOfPublication": 1997,
+            "journal": {
+              "medlineAbbreviation": "Drug Metab Dispos",
+              "title": "Drug metabolism and disposition: the biological fate of chemicals",
+              "essn": "1521-009X",
+              "issn": "0090-9556",
+              "isoabbreviation": "Drug Metab Dispos",
+              "nlmid": "9421550"
+            },
+            "printPublicationDate": "1997-09-01"
+          },
+          "pubYear": "1997",
+          "pageInfo": "1072-1080",
+          "abstractText": "The synthetic opioid fentanyl undergoes extensive metabolism in humans. Systemic elimination occurs primarily by hepatic metabolism. When administered as a lozenge for oral transmucosal absorption, swallowed fentanyl is subject to first pass metabolism in the liver and possibly small intestine. Little is known, however, about the identity and formation of human fentanyl metabolites. This investigation identified routes of human liver microsomal fentanyl metabolism and their relative importance, tested the hypothesis that fentanyl is metabolized by human duodenal microsomes, and identified the predominantly responsible cytochrome P450 isoforms. A GC/MS assay using deuterated internal standards was developed for fentanyl metabolites. Piperidine N-dealkylation to norfentanyl was the predominant pathway of liver microsomal metabolism. Amide hydrolysis to despropionylfentanyl and alkyl hydroxylation to hydroxyfentanyl were comparatively minor pathways. Hydroxynorfentanyl was identified as a minor, secondary metabolite arising from N-dealkylation of hydroxyfentanyl. Liver microsomal norfentanyl formation was significantly inhibited by the mechanism-based P450 3A4 inhibitor troleandomycin and the P450 3A4 substrate and competitive inhibitor midazolam, and was significantly correlated with P450 3A4 protein content and catalytic activity. Of six expressed human P450 isoforms (P450s 1A2, 2B6, 2C9, 2D6, 2E1, and 3A4), only P450 3A4 exhibited significant fentanyl dealkylation to norfentanyl. These results indicate the predominant role of P450 3A4 in the primary route of hepatic fentanyl metabolism. Human duodenal microsomes also catalyzed fentanyl metabolism to norfentanyl; the average rate was approximately half that of hepatic metabolism. Rates of duodenal norfentanyl formation were diminished by troleandomycin and midazolam, and were significantly correlated with P450 3A4 activity, suggesting a prominent role for P450 3A4. These results demonstrate that human intestinal as well as liver microsomes catalyze fentanyl metabolism, and N-dealkylation by P450 3A4 is the predominant route in both organs. The fraction of fentanyl lozenge that is swallowed likely undergoes significant intestinal, as well as hepatic, first-pass metabolism. Intestinal and hepatic first-pass metabolism, as well as systemic metabolism, may be subject to individual variability in P450 3A4 expression and to drug interactions involving P450 3A4.",
+          "affiliation": "Department of Anesthesiology, University of Washington, Seattle 98195, USA.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Comparative Study",
+              "Research Support, U.S. Gov't, P.H.S.",
+              "Research Support, Non-U.S. Gov't",
+              "Research Support, U.S. Gov't, Non-P.H.S.",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIGMS NIH HHS",
+                "acronym": "GM",
+                "grantId": "GM32165",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Duodenum",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Microsomes",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Microsomes, Liver",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Fentanyl",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 Enzyme System",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Mixed Function Oxygenases",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP3A"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "CYP3A protein, human",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Mixed Function Oxygenases",
+                "registryNumber": "EC 1.-"
+              },
+              {
+                "name": "Cytochrome P-450 Enzyme System",
+                "registryNumber": "9035-51-2"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "cytochrome P-450 CYP3A",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Fentanyl",
+                "registryNumber": "UF599785JZ"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "abs",
+                "site": "intl-dmd.aspetjournals.org",
+                "url": "http://intl-dmd.aspetjournals.org/cgi/content/abstract/25/9/1072"
+              },
+              {
+                "availability": "Free after 12 months",
+                "availabilityCode": "F12",
+                "documentStyle": "html",
+                "site": "intl-dmd.aspetjournals.org",
+                "url": "http://intl-dmd.aspetjournals.org/cgi/content/full/25/9/1072"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 188,
+          "hasReferences": "N",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "N",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "1997-11-05",
+          "dateOfCreation": "1997-10-06",
+          "dateOfRevision": "2022-03-18",
+          "firstPublicationDate": "1997-09-01",
+          "firstIndexDate": "2008-01-29",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "8886601",
+          "source": "MED",
+          "pmid": "8886601",
+          "doi": "10.1016/s0090-9556(25)07486-0",
+          "title": "Metabolism of fentanyl, a synthetic opioid analgesic, by human liver microsomes. Role of CYP3A4.",
+          "authorString": "Feierman DE, Lasker JM.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Feierman DE",
+                "lastName": "Feierman",
+                "firstName": "D E",
+                "initials": "DE",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Mount Sinai School of Medicine, New York, NY 10029, USA."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Lasker JM",
+                "lastName": "Lasker",
+                "firstName": "J M",
+                "initials": "JM"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics"
+            ]
+          },
+          "journalInfo": {
+            "issue": "9",
+            "volume": "24",
+            "journalIssueId": 983264,
+            "dateOfPublication": "1996 Sep",
+            "monthOfPublication": 9,
+            "yearOfPublication": 1996,
+            "journal": {
+              "medlineAbbreviation": "Drug Metab Dispos",
+              "title": "Drug metabolism and disposition: the biological fate of chemicals",
+              "essn": "1521-009X",
+              "issn": "0090-9556",
+              "isoabbreviation": "Drug Metab Dispos",
+              "nlmid": "9421550"
+            },
+            "printPublicationDate": "1996-09-01"
+          },
+          "pubYear": "1996",
+          "pageInfo": "932-939",
+          "abstractText": "The microsomal metabolism of fentanyl, a synthetic opioid commonly used in anesthesia, was investigated in human liver. Incubation of fentanyl with human hepatic microsomes fortified with NADPH resulted in the formation of a single major metabolite, namely norfentanyl, as determined by GC/MS. No evidence was obtained for the formation of either desproprionylfentanyl or N-phenylpropionamide, the latter arising via N-dealkylation of the fentanyl amide nitrogen. Kinetic analysis of microsomal fentanyl oxidation revealed a single K(m) of 117 microM and a Vmax of 3.86 nmol of norfentanyl formed/min/nmol of cytochrome P450 (P450). Studies using chemical inhibitors of human P450 enzymes revealed that only agents known to inhibit CYP3A4 (e.g. ketoconazole and erythromycin) were capable of strongly inhibiting (> or = 90%) microsomal fentanyl oxidation. Marked inhibition (> 90%) of norfentanyl formation by liver microsomes was also observed with polyclonal antibodies to CYP3A4, whereas antibodies to other human P450s were without effect. Furthermore, rates of norfentanyl production by 10 individual human liver samples were highly correlated (r2 = 0.876, F = 56.46 p < 0.001) with immunochemically determined levels of CYP3A4 present in the samples but not with levels of CYP2C8, CYP2C9, CYP2C19, or CYP2E1. Our results indicate that CYP3A4 is the major catalyst involved in fentanyl oxidation to norfentanyl in human liver. Alterations in CYP3A4 levels or activity, as well as the concomitant administration of other therapeutic agents metabolized by this P450 enzyme, could lead to marked perturbations in fentanyl disposition and, hence, analgesic response.",
+          "affiliation": "Department of Anesthesiology, Mount Sinai School of Medicine, New York, NY 10029, USA.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, U.S. Gov't, P.H.S.",
+              "Research Support, Non-U.S. Gov't",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIDDK NIH HHS",
+                "acronym": "DK",
+                "grantId": "DK62274",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIAAA NIH HHS",
+                "acronym": "AA",
+                "grantId": "AA07842",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Microsomes, Liver",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "EN",
+                      "qualifierName": "enzymology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Tolbutamide",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Ketoconazole",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Fentanyl",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AA",
+                      "qualifierName": "analogs & derivatives"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Theophylline",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AA",
+                      "qualifierName": "analogs & derivatives"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 Enzyme System",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Aryl Hydrocarbon Hydroxylases"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP1A2",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Steroid Hydroxylases",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Steroid 16-alpha-Hydroxylase"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Mixed Function Oxygenases",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AI",
+                      "qualifierName": "antagonists & inhibitors"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Kinetics"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP3A"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Gas Chromatography-Mass Spectrometry"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 Enzyme Inhibitors"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP2C9"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP2C8"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "CYP3A protein, human",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "CYP2C8 protein, human",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Mixed Function Oxygenases",
+                "registryNumber": "EC 1.-"
+              },
+              {
+                "name": "Cytochrome P-450 Enzyme System",
+                "registryNumber": "9035-51-2"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Steroid Hydroxylases",
+                "registryNumber": "EC 1.14.-"
+              },
+              {
+                "name": "Aryl Hydrocarbon Hydroxylases",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Steroid 16-alpha-Hydroxylase",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Cytochrome P-450 CYP1A2",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "cytochrome P-450 CYP3A",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "CYP1A2 protein, human",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "furafylline",
+                "registryNumber": "C2087G0XX3"
+              },
+              {
+                "name": "Tolbutamide",
+                "registryNumber": "982XCM1FOI"
+              },
+              {
+                "name": "Fentanyl",
+                "registryNumber": "UF599785JZ"
+              },
+              {
+                "name": "Ketoconazole",
+                "registryNumber": "R9400W927I"
+              },
+              {
+                "name": "Theophylline",
+                "registryNumber": "C137DTR5RG"
+              },
+              {
+                "name": "Cytochrome P-450 Enzyme Inhibitors",
+                "registryNumber": "0"
+              },
+              {
+                "name": "CYP2C9 protein, human",
+                "registryNumber": "EC 1.14.13.-"
+              },
+              {
+                "name": "Cytochrome P-450 CYP2C9",
+                "registryNumber": "EC 1.14.13.-"
+              },
+              {
+                "name": "Cytochrome P-450 CYP2C8",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "norfentanyl",
+                "registryNumber": "2MK6D8JV6J"
+              },
+              {
+                "name": "CYP3A4 protein, human",
+                "registryNumber": "EC 1.14.14.55"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "abs",
+                "site": "intl-dmd.aspetjournals.org",
+                "url": "http://intl-dmd.aspetjournals.org/cgi/content/abstract/24/9/932"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "OpenAlex",
+                "url": "https://doi.org/10.1016/s0090-9556(25)07486-0"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 119,
+          "hasReferences": "N",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "N",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "1997-02-12",
+          "dateOfCreation": "1996-09-01",
+          "dateOfRevision": "2022-03-17",
+          "firstPublicationDate": "1996-09-01",
+          "firstIndexDate": "2008-12-24",
+          "hasEvaluations": "N"
+        },
+        {
+          "id": "3013044",
+          "source": "MED",
+          "pmid": "3013044",
+          "title": "[Intra- and postoperative interactions between the 2 opioids fentanyl and buprenorphine].",
+          "authorString": "Müller H, Gerlach H, Gips H, Richter M, Börner U, Hempelmann G.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Müller H",
+                "lastName": "Müller",
+                "firstName": "H",
+                "initials": "H"
+              },
+              {
+                "fullName": "Gerlach H",
+                "lastName": "Gerlach",
+                "firstName": "H",
+                "initials": "H"
+              },
+              {
+                "fullName": "Gips H",
+                "lastName": "Gips",
+                "firstName": "H",
+                "initials": "H"
+              },
+              {
+                "fullName": "Richter M",
+                "lastName": "Richter",
+                "firstName": "M",
+                "initials": "M"
+              },
+              {
+                "fullName": "Börner U",
+                "lastName": "Börner",
+                "firstName": "U",
+                "initials": "U"
+              },
+              {
+                "fullName": "Hempelmann G",
+                "lastName": "Hempelmann",
+                "firstName": "G",
+                "initials": "G"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics"
+            ]
+          },
+          "journalInfo": {
+            "issue": "4",
+            "volume": "35",
+            "journalIssueId": 768912,
+            "dateOfPublication": "1986 Apr",
+            "monthOfPublication": 4,
+            "yearOfPublication": 1986,
+            "journal": {
+              "medlineAbbreviation": "Anaesthesist",
+              "title": "Der Anaesthesist",
+              "essn": "1432-055X",
+              "issn": "0003-2417",
+              "isoabbreviation": "Anaesthesist",
+              "nlmid": "0370525"
+            },
+            "printPublicationDate": "1986-04-01"
+          },
+          "pubYear": "1986",
+          "pageInfo": "219-225",
+          "abstractText": "In order to demonstrate pharmacokinetic and pharmacodynamic interactions between fentanyl and buprenorphine, 3 groups of patients (n = 30) were compared, receiving either fentanyl (0.005 mg/kg b.w.) or buprenorphine (0.01 mg/kg b.w.) or both opioids as analgesic during surgery for disc protrusion. For a period of 4 h haemodynamic parameters were monitored and blood samples were taken for determination of the following concentrations: ADH, ACTH, cortisol, glucose, unbound glycerol, fentanyl and buprenorphine. Blood gas analyses were performed up to 2 h postoperatively. Although in all groups haemodynamic parameters were constant, there was an increase in factors related to operative stress (cortisol, glucose, unbound glycerol, postoperative acidosis) after the combination of both opioids, while postoperative ventilatory parameters in this group were not improved by the partial agonist buprenorphine. Plasma levels were not affected by combined application, except for a slight elevation of buprenorphine concentrations during additional use of fentanyl. Buprenorphine, at least in higher dosages, seems to antagonize analgesia induced by fentanyl, although respiratory depression is even more pronounced. It may be assumed, that with partial agonists the relation of agonistic and antagonistic activity may be different, depending on the dosage used and on the respective pharmacologic effect observed during investigation.",
+          "publicationStatus": "ppublish",
+          "language": "ger",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Controlled Clinical Trial",
+              "Clinical Trial",
+              "Randomized Controlled Trial",
+              "Journal Article",
+              "English Abstract"
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Lumbar Vertebrae",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "SU",
+                      "qualifierName": "surgery"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Carbon Dioxide",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Oxygen",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Morphinans",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Buprenorphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Fentanyl",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Hydrocortisone",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Vasopressins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Anesthesia, General"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Random Allocation"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Acid-Base Equilibrium",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Blood Pressure",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Heart Rate",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Drug Interactions"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Kinetics"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Adrenocorticotropic Hormone",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BL",
+                      "qualifierName": "blood"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Intervertebral Disc Displacement",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "SU",
+                      "qualifierName": "surgery"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Vasopressins",
+                "registryNumber": "11000-17-2"
+              },
+              {
+                "name": "Morphinans",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Adrenocorticotropic Hormone",
+                "registryNumber": "9002-60-2"
+              },
+              {
+                "name": "Hydrocortisone",
+                "registryNumber": "WI4X0X7BPJ"
+              },
+              {
+                "name": "Oxygen",
+                "registryNumber": "S88TT14065"
+              },
+              {
+                "name": "Fentanyl",
+                "registryNumber": "UF599785JZ"
+              },
+              {
+                "name": "Carbon Dioxide",
+                "registryNumber": "142M471B3J"
+              },
+              {
+                "name": "Buprenorphine",
+                "registryNumber": "40D3SCR4GZ"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 6,
+          "hasReferences": "N",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "N",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "1986-07-07",
+          "dateOfCreation": "1986-04-01",
+          "dateOfRevision": "2013-11-21",
+          "firstPublicationDate": "1986-04-01",
+          "firstIndexDate": "2008-01-29",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

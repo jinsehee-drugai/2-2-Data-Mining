@@ -1,0 +1,93 @@
+{
+ "rs1045642": {
+  "consequences": [
+   "3_prime_UTR_variant",
+   "NMD_transcript_variant",
+   "missense_variant",
+   "non_coding_transcript_exon_variant",
+   "synonymous_variant",
+   "upstream_gene_variant"
+  ],
+  "sift": [
+   "deleterious_low_confidence"
+  ],
+  "polyphen": [
+   "probably_damaging"
+  ],
+  "protein_changing": true
+ },
+ "rs2032582": {
+  "consequences": [
+   "3_prime_UTR_variant",
+   "NMD_transcript_variant",
+   "missense_variant",
+   "non_coding_transcript_exon_variant"
+  ],
+  "sift": [
+   "deleterious_low_confidence",
+   "tolerated_low_confidence"
+  ],
+  "polyphen": [
+   "benign"
+  ],
+  "protein_changing": true
+ },
+ "rs1128503": {
+  "consequences": [
+   "3_prime_UTR_variant",
+   "NMD_transcript_variant",
+   "synonymous_variant",
+   "upstream_gene_variant"
+  ],
+  "sift": [],
+  "polyphen": [],
+  "protein_changing": false
+ },
+ "rs1799971": {
+  "consequences": [
+   "NMD_transcript_variant",
+   "intron_variant",
+   "missense_variant",
+   "non_coding_transcript_exon_variant"
+  ],
+  "sift": [
+   "deleterious",
+   "deleterious_low_confidence"
+  ],
+  "polyphen": [
+   "benign",
+   "possibly_damaging",
+   "probably_damaging"
+  ],
+  "protein_changing": true
+ },
+ "rs4680": {
+  "consequences": [
+   "NMD_transcript_variant",
+   "downstream_gene_variant",
+   "missense_variant",
+   "non_coding_transcript_exon_variant",
+   "upstream_gene_variant"
+  ],
+  "sift": [
+   "deleterious",
+   "tolerated",
+   "tolerated_low_confidence"
+  ],
+  "polyphen": [
+   "benign"
+  ],
+  "protein_changing": true
+ },
+ "rs2242480": {
+  "consequences": [
+   "NMD_transcript_variant",
+   "intron_variant",
+   "non_coding_transcript_variant",
+   "upstream_gene_variant"
+  ],
+  "sift": [],
+  "polyphen": [],
+  "protein_changing": false
+ }
+}

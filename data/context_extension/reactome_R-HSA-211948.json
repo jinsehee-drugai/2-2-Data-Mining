@@ -1,0 +1,409 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:37.634065+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-211948",
+  "status": 200,
+  "body": {
+    "dbId": 211948,
+    "displayName": "CYP3A4 can N-demethylate loperamide",
+    "stId": "R-HSA-211948",
+    "stIdVersion": "R-HSA-211948.2",
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 1,
+    "name": [
+      "CYP3A4 can N-demethylate loperamide"
+    ],
+    "releaseDate": "2008-06-30",
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 12045,
+        "displayName": "endoplasmic reticulum membrane",
+        "accession": "0005789",
+        "databaseName": "GO",
+        "definition": "\"The lipid bilayer surrounding the endoplasmic reticulum.\" [GOC:mah]",
+        "name": "endoplasmic reticulum membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005789",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 17957,
+        "displayName": "endoplasmic reticulum lumen",
+        "accession": "0005788",
+        "databaseName": "GO",
+        "definition": "\"The volume enclosed by the membranes of the endoplasmic reticulum.\" [ISBN:0198547684]",
+        "name": "endoplasmic reticulum lumen",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005788",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 213141,
+        "displayName": "Identification of cytochrome P450 isoforms involved in the metabolism of loperamide in human liver microsomes",
+        "title": "Identification of cytochrome P450 isoforms involved in the metabolism of loperamide in human liver microsomes",
+        "journal": "Eur J Clin Pharmacol",
+        "pages": "575-81",
+        "pubMedIdentifier": 15365656,
+        "volume": 60,
+        "year": 2004,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/15365656",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10790697,
+        "displayName": "CYP3A4 can N-demethylate loperamide",
+        "stId": "R-GGA-211948",
+        "stIdVersion": "R-GGA-211948.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4 can N-demethylate loperamide"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          211948
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10706621,
+        "displayName": "CYP3A4 can N-demethylate loperamide",
+        "stId": "R-XTR-211948",
+        "stIdVersion": "R-XTR-211948.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4 can N-demethylate loperamide"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          211948
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10616328,
+        "displayName": "CYP3A4 can N-demethylate loperamide",
+        "stId": "R-DRE-211948",
+        "stIdVersion": "R-DRE-211948.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4 can N-demethylate loperamide"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          211948
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10507260,
+        "displayName": "CYP3A4 can N-demethylate loperamide",
+        "stId": "R-SSC-211948",
+        "stIdVersion": "R-SSC-211948.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4 can N-demethylate loperamide"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          211948
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10392005,
+        "displayName": "CYP3A4 can N-demethylate loperamide",
+        "stId": "R-BTA-211948",
+        "stIdVersion": "R-BTA-211948.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4 can N-demethylate loperamide"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          211948
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10284338,
+        "displayName": "CYP3A4 can N-demethylate loperamide",
+        "stId": "R-CFA-211948",
+        "stIdVersion": "R-CFA-211948.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4 can N-demethylate loperamide"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          211948
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10151770,
+        "displayName": "CYP3A4 can N-demethylate loperamide",
+        "stId": "R-RNO-211948",
+        "stIdVersion": "R-RNO-211948.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4 can N-demethylate loperamide"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          211948
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10025215,
+        "displayName": "CYP3A4 can N-demethylate loperamide",
+        "stId": "R-MMU-211948",
+        "stIdVersion": "R-MMU-211948.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4 can N-demethylate loperamide"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          211948
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "summation": [
+      {
+        "dbId": 213150,
+        "displayName": "The CYP3A family are the most abundantly expressed P450s in ...",
+        "text": "The CYP3A family are the most abundantly expressed P450s in human liver, accounting for around 50% of xenobiotic drug metabolism. CYP3A4 is the most abundant member of the family and possesses broad specificity to a range of xenobiotics. Loperamide (LOP), an antidiarrheal, is mainly metabolized to desmethylloperamide (DLOP) through the N-demethylation pathway. This initial N-demethylation is carried out by CYP3A4.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "category": "transition",
+    "catalystActivity": [
+      {
+        "dbId": 213172,
+        "displayName": "monooxygenase activity of Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "catalyzedEvent": [
+          211948
+        ],
+        "className": "CatalystActivity",
+        "schemaClass": "CatalystActivity"
+      }
+    ],
+    "input": [
+      {
+        "dbId": 213155,
+        "displayName": "LPAM [endoplasmic reticulum lumen]",
+        "stId": "R-ALL-213155",
+        "stIdVersion": "R-ALL-213155.4",
+        "maxDepth": 1,
+        "name": [
+          "LPAM",
+          "loperamide(1+)",
+          "loperamide"
+        ],
+        "consumedByEvent": [
+          211948
+        ],
+        "referenceType": "ReferenceMolecule",
+        "className": "Chemical Compound",
+        "inDisease": false,
+        "schemaClass": "SimpleEntity"
+      },
+      {
+        "dbId": 156540,
+        "displayName": "H+ [endoplasmic reticulum lumen]",
+        "stId": "R-ALL-156540",
+        "stIdVersion": "R-ALL-156540.3",
+        "maxDepth": 1,
+        "name": [
+          "H+",
+          "hydron"
+        ],
+        "consumedByEvent": [
+          211948
+        ],
+        "referenceType": "ReferenceMolecule",
+        "className": "Chemical Compound",
+        "inDisease": false,
+        "schemaClass": "SimpleEntity"
+      },
+      {
+        "dbId": 113601,
+        "displayName": "NADPH [endoplasmic reticulum lumen]",
+        "stId": "R-ALL-113601",
+        "stIdVersion": "R-ALL-113601.3",
+        "maxDepth": 1,
+        "name": [
+          "NADPH",
+          "NADPH(4-)",
+          "TPNH"
+        ],
+        "consumedByEvent": [
+          211948
+        ],
+        "referenceType": "ReferenceMolecule",
+        "className": "Chemical Compound",
+        "inDisease": false,
+        "schemaClass": "SimpleEntity"
+      },
+      {
+        "dbId": 113534,
+        "displayName": "O2 [endoplasmic reticulum lumen]",
+        "stId": "R-ALL-113534",
+        "stIdVersion": "R-ALL-113534.4",
+        "maxDepth": 1,
+        "name": [
+          "O2",
+          "dioxygen",
+          "Oxygen"
+        ],
+        "consumedByEvent": [
+          211948
+        ],
+        "referenceType": "ReferenceMolecule",
+        "className": "Chemical Compound",
+        "inDisease": false,
+        "schemaClass": "SimpleEntity"
+      }
+    ],
+    "output": [
+      {
+        "dbId": 213151,
+        "displayName": "N-demethylated loperamide [endoplasmic reticulum lumen]",
+        "stId": "R-ALL-213151",
+        "stIdVersion": "R-ALL-213151.3",
+        "maxDepth": 1,
+        "name": [
+          "N-demethylated loperamide",
+          "desmethyl loperamide"
+        ],
+        "producedByEvent": [
+          211948
+        ],
+        "referenceType": "ReferenceMolecule",
+        "className": "Chemical Compound",
+        "inDisease": false,
+        "schemaClass": "SimpleEntity"
+      },
+      {
+        "dbId": 113519,
+        "displayName": "H2O [endoplasmic reticulum lumen]",
+        "stId": "R-ALL-113519",
+        "stIdVersion": "R-ALL-113519.3",
+        "maxDepth": 1,
+        "name": [
+          "H2O",
+          "water"
+        ],
+        "producedByEvent": [
+          211948
+        ],
+        "referenceType": "ReferenceMolecule",
+        "className": "Chemical Compound",
+        "inDisease": false,
+        "schemaClass": "SimpleEntity"
+      },
+      {
+        "dbId": 113564,
+        "displayName": "NADP+ [endoplasmic reticulum lumen]",
+        "stId": "R-ALL-113564",
+        "stIdVersion": "R-ALL-113564.5",
+        "maxDepth": 1,
+        "name": [
+          "NADP+",
+          "NADP(3-)",
+          "NADP(+)",
+          "NADP",
+          "Nicotinamide adenine dinucleotide phosphate",
+          "beta-Nicotinamide adenine dinucleotide phosphate",
+          "TPN",
+          "Triphosphopyridine nucleotide"
+        ],
+        "producedByEvent": [
+          211948
+        ],
+        "referenceType": "ReferenceMolecule",
+        "className": "Chemical Compound",
+        "inDisease": false,
+        "schemaClass": "SimpleEntity"
+      }
+    ],
+    "className": "Reaction",
+    "schemaClass": "Reaction"
+  }
+}

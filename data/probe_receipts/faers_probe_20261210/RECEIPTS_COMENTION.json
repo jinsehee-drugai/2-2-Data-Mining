@@ -1,0 +1,303 @@
+{
+  "retrieved_utc": "2026-12-09T23:34:09+00:00",
+  "query": "(patient.drug.medicinalproduct:\"buprenorphine\"+OR+patient.drug.openfda.brand_name:\"buprenorphine\"+OR+patient.drug.openfda.generic_name:\"buprenorphine\"+OR+patient.drug.openfda.substance_name:\"buprenorphine\")+AND+(patient.drug.medicinalproduct:\"fentanyl\"+OR+patient.drug.openfda.brand_name:\"fentanyl\"+OR+patient.drug.openfda.generic_name:\"fentanyl\"+OR+patient.drug.openfda.substance_name:\"fentanyl\")",
+  "api_total": 4851,
+  "rows_saved": 4851,
+  "note": "원문은 약 613 MB 라 저장하지 않는다. 신고 1건당 한 줄로 줄여 CSV 로 남기고 각 페이지의 SHA-256 을 아래에 적는다. drugcharacterization 은 약물 항목마다 붙으며, 여기서는 부프레노르핀/펜타닐 항목에 붙은 코드만 따로 모았다. any_interacting 은 신고 안의 어떤 약이든 코드 3 인지다.",
+  "pages": [
+    {
+      "skip": 0,
+      "http_status": 200,
+      "sha256": "cdcbb53ebc79f40c0f6b2e92da219aba645e91a84fa5cb2fdf578bbdb5d99da1",
+      "bytes": 13252390
+    },
+    {
+      "skip": 100,
+      "http_status": 200,
+      "sha256": "659783678b5ad279b33ed8758d9e5ed6c7ab0f552ce7c2dae233e4f43bfdbfa9",
+      "bytes": 18743788
+    },
+    {
+      "skip": 200,
+      "http_status": 200,
+      "sha256": "ac3d2dc4db42b26b0e92e7586af17eb3fc09f8879dae1f2c8922a06859822afe",
+      "bytes": 10873703
+    },
+    {
+      "skip": 300,
+      "http_status": 200,
+      "sha256": "0cb7ddd032066ae265bfb50d18abea53e4a1c289391233c7f9dfafcb5cf4da3d",
+      "bytes": 8465679
+    },
+    {
+      "skip": 400,
+      "http_status": 200,
+      "sha256": "731adac79b4a24defd78c10cc8797033a67ba77ef6177a04caf55a9d5ea8e183",
+      "bytes": 6526958
+    },
+    {
+      "skip": 500,
+      "http_status": 200,
+      "sha256": "822a8d4ca6a760e7459457b95b5896d5050505e60444ba2a99d11a3fd1338796",
+      "bytes": 6608176
+    },
+    {
+      "skip": 600,
+      "http_status": 200,
+      "sha256": "184043392b0c02b5ba9cef68ac03495153393fe6e4600bdecdc2e30e615ba8bb",
+      "bytes": 12761891
+    },
+    {
+      "skip": 700,
+      "http_status": 200,
+      "sha256": "436bd61260bc8b862822bfbf527f0b35acae0c199d824031702858d7a8f9d6fe",
+      "bytes": 16904347
+    },
+    {
+      "skip": 800,
+      "http_status": 200,
+      "sha256": "b2c53b5f9a4c752d2565d79415fa2e2716bfada1da287df00a5d5f898b29bdef",
+      "bytes": 17446331
+    },
+    {
+      "skip": 900,
+      "http_status": 200,
+      "sha256": "7e6bf35cd576e25b118e8a3ce05ee50f872f6f0d9c314e68ced3c4e5043f5ff4",
+      "bytes": 12991637
+    },
+    {
+      "skip": 1000,
+      "http_status": 200,
+      "sha256": "924d16c3e0892ff261b050387716790f1fbb12ef649ac7246da239c2283eb40c",
+      "bytes": 14532781
+    },
+    {
+      "skip": 1100,
+      "http_status": 200,
+      "sha256": "0853aa0f6693fc7d3564d572a0afb2edc6d9f8b2871fe83b59c7c6670e18c570",
+      "bytes": 6740148
+    },
+    {
+      "skip": 1200,
+      "http_status": 200,
+      "sha256": "3f4bb96a129548b6891f06e8338a6539ab317e7a5f6ffd00ce618ca08882a696",
+      "bytes": 7209725
+    },
+    {
+      "skip": 1300,
+      "http_status": 200,
+      "sha256": "01802f92f100a6ef361c94345a6c48e3ab5f6638058c45a9769c993f7cf9de53",
+      "bytes": 6963129
+    },
+    {
+      "skip": 1400,
+      "http_status": 200,
+      "sha256": "3feb9927c0060423824c5d45d4be9855897656e51bf67ff5f86c199057e16b55",
+      "bytes": 8107148
+    },
+    {
+      "skip": 1500,
+      "http_status": 200,
+      "sha256": "8e2684352543adb994c6629845b2254db8d8b77c370a0ff5e03e70aaea3f9122",
+      "bytes": 3859949
+    },
+    {
+      "skip": 1600,
+      "http_status": 200,
+      "sha256": "34e638ae0b74e20485aaacd752cce91b619a1d56fb92c39138116696b04360e4",
+      "bytes": 5535429
+    },
+    {
+      "skip": 1700,
+      "http_status": 200,
+      "sha256": "735ce2e5d0c3b40ffc011a6f83894efce244cc0001730ba489d4332a0e5f3ea4",
+      "bytes": 7734473
+    },
+    {
+      "skip": 1800,
+      "http_status": 200,
+      "sha256": "7edd3267eff9f1b32149c70b8b8cb90af389eaa6a2e5356664bd06efa37f8887",
+      "bytes": 5692996
+    },
+    {
+      "skip": 1900,
+      "http_status": 200,
+      "sha256": "066da724191ec7a773615b45b1136bf8173d34038ef91a299dc1273fe95c7427",
+      "bytes": 4303563
+    },
+    {
+      "skip": 2000,
+      "http_status": 200,
+      "sha256": "e6e418f7b3e9f96780f3e208bd5bb04073fb02643411496d7683c8dfb738c5ee",
+      "bytes": 5860350
+    },
+    {
+      "skip": 2100,
+      "http_status": 200,
+      "sha256": "a6b0d1d3e18c46d3f7a6b6fd8e42561d0c43c784ad5cc7ed5ac6c2914dfc1a51",
+      "bytes": 8800638
+    },
+    {
+      "skip": 2200,
+      "http_status": 200,
+      "sha256": "92796f0b60f964ad7dc5c34d033d1744a1caebeea5849f399cf48e51fb778bf7",
+      "bytes": 7552848
+    },
+    {
+      "skip": 2300,
+      "http_status": 200,
+      "sha256": "232be2f30b60d86b83378eb7eeb36435a961c39163062ff7d0860c13b166fd6c",
+      "bytes": 6160834
+    },
+    {
+      "skip": 2400,
+      "http_status": 200,
+      "sha256": "63a7a8bfe1ca1e4f461f0776313394880b479552958a3d180c2dab94c7db4924",
+      "bytes": 11137589
+    },
+    {
+      "skip": 2500,
+      "http_status": 200,
+      "sha256": "30c25f7b147ea085054061a209e1697b486b542936c091b1e4d7bc1603ffa686",
+      "bytes": 17333070
+    },
+    {
+      "skip": 2600,
+      "http_status": 200,
+      "sha256": "d70cb5e5fb99e4f6241dceeda956c54ca6b9eade70f6147d0e971477956449a6",
+      "bytes": 6997031
+    },
+    {
+      "skip": 2700,
+      "http_status": 200,
+      "sha256": "867e8a56798a0e33c8eef0b4602ab55bd24a1273a76a1a02861ee0472a296342",
+      "bytes": 15198977
+    },
+    {
+      "skip": 2800,
+      "http_status": 200,
+      "sha256": "b23237cc4d5e3db2ba723caa37a8a5a3072b29683088e3620fc87259b77c73e6",
+      "bytes": 8724311
+    },
+    {
+      "skip": 2900,
+      "http_status": 200,
+      "sha256": "e79df49efeb1dc8aee409594d99adcbc6ca0c882d979320f19f1ff60e0f1e875",
+      "bytes": 5359781
+    },
+    {
+      "skip": 3000,
+      "http_status": 200,
+      "sha256": "243122d03b30bd8f58cc249d544b6b10f0c69fef1f2691157d878bca2aa035a2",
+      "bytes": 5640275
+    },
+    {
+      "skip": 3100,
+      "http_status": 200,
+      "sha256": "4e2e0c0faa65009c7cfe5ed63e1c47b2c2ebc0d97f3eafc7e630783cd4e2c693",
+      "bytes": 7866444
+    },
+    {
+      "skip": 3200,
+      "http_status": 200,
+      "sha256": "491094d28ee4e3b292a011a8c0c5e12457f75cb8a0330921ea6e3ef3c4f3459c",
+      "bytes": 4638342
+    },
+    {
+      "skip": 3300,
+      "http_status": 200,
+      "sha256": "b8222c2beefc1b80c3aa577a5e2209070aa640c61cdd5aad92019fb4f1cf1120",
+      "bytes": 4416716
+    },
+    {
+      "skip": 3400,
+      "http_status": 200,
+      "sha256": "f2b2295757940b7c9c1c384957717f39f36b8068d1bc5494db44310e47d6ae91",
+      "bytes": 4598445
+    },
+    {
+      "skip": 3500,
+      "http_status": 200,
+      "sha256": "b32b91301e703d24153e75dea0675f6c513059f4057c09f5ab24e6c2f9979d2d",
+      "bytes": 4945148
+    },
+    {
+      "skip": 3600,
+      "http_status": 200,
+      "sha256": "23a4899a031ac4b4bebdfd3663897460fdd42905333d8d5c0368eb444e8d2c28",
+      "bytes": 4629278
+    },
+    {
+      "skip": 3700,
+      "http_status": 200,
+      "sha256": "2d314afb6988fe0c1c5e39f13b32c67a7b600f8df3dce35a0b249bd854b41c45",
+      "bytes": 7402364
+    },
+    {
+      "skip": 3800,
+      "http_status": 200,
+      "sha256": "1e3f3ac187b8d9cf09ae64f514face33dda7d2a40a6916320c85ff117b38904a",
+      "bytes": 14326487
+    },
+    {
+      "skip": 3900,
+      "http_status": 200,
+      "sha256": "97df7030f5e8a792df81e8f071f6659fac92336931d563adcf7b244ae82aa206",
+      "bytes": 12228851
+    },
+    {
+      "skip": 4000,
+      "http_status": 200,
+      "sha256": "c2b5fa5e54611ec5afc6ffa35d8e9e845359bb2bc496ad8b92895432ed8dcd1a",
+      "bytes": 17823612
+    },
+    {
+      "skip": 4100,
+      "http_status": 200,
+      "sha256": "8133d0ee2a6a1ab74f846fe068aed82e3448ce302e6e90cd23a171a4e80ec81a",
+      "bytes": 12663156
+    },
+    {
+      "skip": 4200,
+      "http_status": 200,
+      "sha256": "cf78e89d9d4b569b15a7e71f6f6016901dbeacbaed01302603ad601824c59e83",
+      "bytes": 11885124
+    },
+    {
+      "skip": 4300,
+      "http_status": 200,
+      "sha256": "4a5d32f8d9b607485fbaeca02a05152b0959b022a4f092eb27bd229c6c22617d",
+      "bytes": 16387888
+    },
+    {
+      "skip": 4400,
+      "http_status": 200,
+      "sha256": "89e458c3ebe51c993e413084057578356ed3fc359bc8ba6df99382de9b2a35ef",
+      "bytes": 9845820
+    },
+    {
+      "skip": 4500,
+      "http_status": 200,
+      "sha256": "c5e9ee2077877268bc409f795e8d4c977f40533da318d10dac8aef7be4dbc129",
+      "bytes": 15534928
+    },
+    {
+      "skip": 4600,
+      "http_status": 200,
+      "sha256": "40bfbcd17e8438239e182c3fa6c6e4e7ce038f26b47cbe44c7edb56708cb3cd3",
+      "bytes": 12697854
+    },
+    {
+      "skip": 4700,
+      "http_status": 200,
+      "sha256": "6e7b44178f9d150451d99681a5ecd1e7e0e5750cc87bc1a22e376a112ef7ef62",
+      "bytes": 13281387
+    },
+    {
+      "skip": 4800,
+      "http_status": 200,
+      "sha256": "f63d07104e24811d50d4c577a9f3c61ef72f7ec23b3750f6a4bcfec4f70da976",
+      "bytes": 8268739
+    }
+  ]
+}

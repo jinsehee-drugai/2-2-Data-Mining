@@ -1,0 +1,39 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:18.734432+00:00",
+  "url": "https://reactome.org/ContentService/data/query/111868",
+  "status": 200,
+  "body": {
+    "dbId": 111868,
+    "displayName": "G protein-coupled receptor activity of Opioid:MOR [plasma membrane]",
+    "activity": {
+      "dbId": 35,
+      "displayName": "G protein-coupled receptor activity",
+      "accession": "0004930",
+      "databaseName": "GO",
+      "definition": "\"Combining with an extracellular signal and transmitting the signal across the membrane by activating an associated G-protein; promotes the exchange of GDP for GTP on the alpha subunit of a heterotrimeric G-protein complex.\" [GOC:bf, Wikipedia:GPCR]",
+      "name": "G protein-coupled receptor activity",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0004930",
+      "className": "GO_MolecularFunction",
+      "schemaClass": "GO_MolecularFunction"
+    },
+    "physicalEntity": {
+      "dbId": 112039,
+      "displayName": "Opioid:MOR [plasma membrane]",
+      "stId": "R-HSA-112039",
+      "stIdVersion": "R-HSA-112039.1",
+      "maxDepth": 3,
+      "name": [
+        "Opioid:MOR"
+      ],
+      "speciesName": "Homo sapiens",
+      "catalystActivities": [
+        111868
+      ],
+      "inDisease": false,
+      "schemaClass": "Complex",
+      "className": "Complex"
+    },
+    "className": "CatalystActivity",
+    "schemaClass": "CatalystActivity"
+  }
+}

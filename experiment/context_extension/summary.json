@@ -1,0 +1,14 @@
+{
+  "genes": 8,
+  "possible_pairs": 28,
+  "functional_returned": 13,
+  "physical_returned": 4,
+  "functional_not_returned": 15,
+  "physical_not_returned": 24,
+  "reactome_release": 98,
+  "STRING_version": "12.5",
+  "direct_OPRM1_functional": 6,
+  "direct_OPRM1_physical": 2,
+  "score_request": 0,
+  "added_nodes": 0
+}

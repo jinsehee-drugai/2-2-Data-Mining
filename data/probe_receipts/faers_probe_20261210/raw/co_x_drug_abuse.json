@@ -1,0 +1,592 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 571
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10705486",
+      "primarysourcecountry": "US",
+      "occurcountry": "US",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20150721",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnessdeath": "1",
+      "receivedateformat": "102",
+      "receivedate": "20150112",
+      "receiptdateformat": "102",
+      "receiptdate": "20150112",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "US-PFIZER INC-2015007159",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "PFIZER",
+        "duplicatenumb": "US-PFIZER INC-2015007159"
+      },
+      "primarysource": {
+        "reportercountry": "US",
+        "qualification": "2",
+        "literaturereference": "MOWRY, J.. 2013 ANNUAL REPORT OF THE AMERICAN ASSOCIATION OF POISON CONTROL CENTERS^ NATIONAL POISON DATA SYSTEM (NPDS): 31ST ANNUAL REPORT. CLINICAL TOXICOLOGY. 2014;52:1032-1283"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "23",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "18.0",
+            "reactionmeddrapt": "Drug abuse",
+            "reactionoutcome": "5"
+          },
+          {
+            "reactionmeddraversionpt": "18.0",
+            "reactionmeddrapt": "Respiratory arrest",
+            "reactionoutcome": "5"
+          },
+          {
+            "reactionmeddraversionpt": "18.0",
+            "reactionmeddrapt": "Cardiac arrest",
+            "reactionoutcome": "5"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "BUPRENORPHINE/NALOXONE",
+            "drugdosagetext": "UNK",
+            "activesubstance": {
+              "activesubstancename": "BUPRENORPHINE\\NALOXONE"
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "FENTANYL.",
+            "drugdosagetext": "UNK",
+            "activesubstance": {
+              "activesubstancename": "FENTANYL"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA077449",
+                "ANDA202097",
+                "ANDA076258"
+              ],
+              "brand_name": [
+                "FENTANYL",
+                "FENTANYL SYSTEM"
+              ],
+              "generic_name": [
+                "FENTANYL"
+              ],
+              "manufacturer_name": [
+                "Aveva Drug Delivery Systems Inc.",
+                "INGENUS PHARMACEUTICALS, LLC",
+                "ALVOGEN",
+                "Mylan Pharmaceuticals Inc."
+              ],
+              "product_ndc": [
+                "3215-7701",
+                "3215-7702",
+                "3215-7703",
+                "3215-7704",
+                "3215-7705",
+                "3215-7706",
+                "3215-7707",
+                "3215-7708",
+                "50742-549",
+                "50742-550",
+                "50742-551",
+                "50742-552",
+                "50742-553",
+                "50742-554",
+                "50742-555",
+                "50742-556",
+                "47781-423",
+                "47781-424",
+                "47781-426",
+                "47781-427",
+                "47781-428",
+                "0378-9119",
+                "0378-9121",
+                "0378-9125",
+                "0378-9122",
+                "0378-9126",
+                "0378-9123",
+                "0378-9127",
+                "0378-9124"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "TRANSDERMAL"
+              ],
+              "substance_name": [
+                "FENTANYL"
+              ],
+              "rxcui": [
+                "197696",
+                "245134",
+                "245135",
+                "245136",
+                "577057",
+                "1603495",
+                "1603498",
+                "1603501"
+              ],
+              "spl_id": [
+                "4edfc77d-dee4-611b-e063-6294a90a47f8",
+                "4edfd739-fc61-0f08-e063-6394a90ae646",
+                "4b8493ea-0ce4-6949-e063-6294a90a8861",
+                "a6e21c86-57e5-4be5-b1bb-c894893991b2"
+              ],
+              "spl_set_id": [
+                "73897c38-e4ec-40bc-9f41-3359ee23a5a8",
+                "bf02ffd0-cc5d-446b-b648-378f6885052f",
+                "242759ef-cb6d-4e3e-9f8d-5e31efa1f289",
+                "2a2238e9-4b5d-c56d-8663-dd354ff9ae0c"
+              ],
+              "package_ndc": [
+                "3215-7701-01",
+                "3215-7701-05",
+                "3215-7702-01",
+                "3215-7702-05",
+                "3215-7703-01",
+                "3215-7703-05",
+                "3215-7704-01",
+                "3215-7704-05",
+                "3215-7705-01",
+                "3215-7705-05",
+                "3215-7706-01",
+                "3215-7706-05",
+                "3215-7707-01",
+                "3215-7707-05",
+                "3215-7708-01",
+                "3215-7708-05",
+                "50742-549-01",
+                "50742-549-05",
+                "50742-550-01",
+                "50742-550-05",
+                "50742-551-01",
+                "50742-551-05",
+                "50742-552-01",
+                "50742-552-05",
+                "50742-553-01",
+                "50742-553-05",
+                "50742-554-01",
+                "50742-554-05",
+                "50742-555-01",
+                "50742-555-05",
+                "50742-556-01",
+                "50742-556-05",
+                "47781-423-11",
+                "47781-423-47",
+                "47781-424-11",
+                "47781-424-47",
+                "47781-426-11",
+                "47781-426-47",
+                "47781-427-11",
+                "47781-427-47",
+                "47781-428-11",
+                "47781-428-47",
+                "0378-9119-16",
+                "0378-9119-98",
+                "0378-9121-16",
+                "0378-9121-98",
+                "0378-9125-16",
+                "0378-9125-98",
+                "0378-9122-16",
+                "0378-9122-98",
+                "0378-9126-16",
+                "0378-9126-98",
+                "0378-9123-16",
+                "0378-9123-98",
+                "0378-9127-16",
+                "0378-9127-98",
+                "0378-9124-16",
+                "0378-9124-98"
+              ],
+              "nui": [
+                "N0000175684",
+                "N0000175690"
+              ],
+              "pharm_class_moa": [
+                "Full Opioid Agonists [MoA]"
+              ],
+              "pharm_class_epc": [
+                "Opioid Agonist [EPC]"
+              ],
+              "unii": [
+                "UF599785JZ"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "HEROIN",
+            "drugdosagetext": "UNK",
+            "activesubstance": {
+              "activesubstancename": "DIACETYLMORPHINE"
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "ALPRAZOLAM.",
+            "drugauthorizationnumb": "018276",
+            "drugdosagetext": "UNK",
+            "activesubstance": {
+              "activesubstancename": "ALPRAZOLAM"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA074342",
+                "ANDA203346",
+                "ANDA090871",
+                "NDA018276",
+                "ANDA074174",
+                "ANDA078088",
+                "ANDA078561",
+                "ANDA078387",
+                "ANDA200739",
+                "NDA021434",
+                "ANDA074312",
+                "ANDA074112",
+                "ANDA074909",
+                "ANDA213204"
+              ],
+              "brand_name": [
+                "ALPRAZOLAM",
+                "XANAX",
+                "XANAX XR",
+                "ALPRAZOLAM XR"
+              ],
+              "generic_name": [
+                "ALPRAZOLAM"
+              ],
+              "manufacturer_name": [
+                "Actavis Pharma, Inc.",
+                "Aurobindo Pharma Limited",
+                "Mylan Pharmaceuticals Inc.",
+                "ANI Pharmaceuticals, Inc.",
+                "Par Health USA, LLC",
+                "Amneal Pharmaceuticals LLC",
+                "Natco Pharma USA LLC",
+                "PHARMACIA & UPJOHN COMPANY LLC",
+                "Viatris Specialty LLC",
+                "Hikma Pharmaceuticals USA Inc.",
+                "Sandoz Inc",
+                "Unichem Pharmaceuticals (USA), Inc."
+              ],
+              "product_ndc": [
+                "0228-2027",
+                "0228-2029",
+                "0228-2031",
+                "0228-2039",
+                "65862-676",
+                "65862-677",
+                "65862-678",
+                "65862-679",
+                "65862-454",
+                "65862-455",
+                "65862-456",
+                "65862-457",
+                "59762-3719",
+                "59762-3720",
+                "59762-3721",
+                "59762-3722",
+                "70954-508",
+                "70954-509",
+                "70954-510",
+                "70954-511",
+                "49884-110",
+                "49884-111",
+                "49884-213",
+                "49884-214",
+                "0228-4019",
+                "0228-4022",
+                "0228-4024",
+                "0228-4025",
+                "65162-809",
+                "65162-810",
+                "65162-812",
+                "65162-813",
+                "69339-199",
+                "69339-200",
+                "69339-201",
+                "69339-202",
+                "0009-0090",
+                "0009-0029",
+                "0009-0055",
+                "0009-0094",
+                "58151-505",
+                "58151-503",
+                "58151-504",
+                "58151-506",
+                "59762-0057",
+                "59762-0059",
+                "59762-0066",
+                "59762-0068",
+                "58151-452",
+                "58151-453",
+                "58151-454",
+                "58151-455",
+                "0054-3068",
+                "0781-1061",
+                "0781-1077",
+                "0781-1079",
+                "0781-1089",
+                "29300-360",
+                "29300-361",
+                "29300-362",
+                "29300-363"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "ALPRAZOLAM"
+              ],
+              "rxcui": [
+                "197321",
+                "197322",
+                "308047",
+                "308048",
+                "433798",
+                "433799",
+                "433800",
+                "433801",
+                "485413",
+                "485414",
+                "485415",
+                "485416",
+                "141927",
+                "141928",
+                "214003",
+                "214004",
+                "687022",
+                "687023",
+                "687024",
+                "687025",
+                "308050"
+              ],
+              "spl_id": [
+                "08d09d46-386d-4dc8-a0c1-5711261c6282",
+                "34762a70-9cf3-4d91-a4ea-6be73e8cfcf7",
+                "5c6a45e8-a0ed-42ef-a1ec-8dbad2ef0d1c",
+                "0deddc26-2764-4879-a0e4-a29fff246244",
+                "18a6f29f-7eb8-4aa2-8121-d554c59da191",
+                "38e94d5e-f7e2-4349-94f2-2fba605f5ae6",
+                "38c5b407-25a1-48f5-960e-87ef637b644c",
+                "4b2e21bc-ca1c-4ff5-a996-32f1e94d2a91",
+                "885d0fec-f1a6-42f4-8617-1d048cb15ee9",
+                "f5323eac-81d0-4096-ac15-2f25220c5c28",
+                "763e16da-feeb-4631-91c3-2694b1bb0f39",
+                "70f0098e-50b5-4e61-b4e0-141a55d92267",
+                "690b6f9b-ffce-4da0-bf82-11905b66d5b7",
+                "d7b8cdff-1337-4ef6-a5fb-654f1d655bfe",
+                "4c8c7366-aa3b-4124-9d64-67fb0ead6e15",
+                "a806e27a-19e4-4780-b622-d9c9a062b37f"
+              ],
+              "spl_set_id": [
+                "a23063c0-099a-4256-b95f-3a857bbf704b",
+                "d2fd0b3e-9b78-44d0-82a6-96d6c6238750",
+                "326fa31a-5420-429b-9f7f-170cb38f64bd",
+                "13930c94-d83a-414f-be35-b1fef35f738d",
+                "38428a1b-718c-49cc-94ae-2e3644ba6256",
+                "ff1630b4-2044-433c-96bc-0bb4ae8d42a0",
+                "5ceed721-2e65-4c81-bd84-f110b1ac9d2e",
+                "259387c1-e374-4bc2-9510-5f7f2c60d1a5",
+                "b3c55877-2538-4892-bdb1-d618c643d29c",
+                "388e249d-b9b6-44c3-9f8f-880eced0239f",
+                "c8990714-c2f5-4b0c-9f1c-91d77156d962",
+                "1338d1c9-7c75-42ed-95f3-9eb1b6fc51d3",
+                "bb5cf72e-3a41-41a8-9a38-80f974eca33f",
+                "b945ac6f-796e-41ef-85e9-61007e4a4e9a",
+                "d9b0e228-17cf-40d7-b62e-5050311c571c",
+                "e42f1683-bc3e-4bef-9305-ddf1aed65f86"
+              ],
+              "package_ndc": [
+                "0228-2027-10",
+                "0228-2027-50",
+                "0228-2027-96",
+                "0228-2029-10",
+                "0228-2029-50",
+                "0228-2029-96",
+                "0228-2031-10",
+                "0228-2031-50",
+                "0228-2031-96",
+                "0228-2039-10",
+                "65862-676-01",
+                "65862-676-05",
+                "65862-676-99",
+                "65862-677-01",
+                "65862-677-05",
+                "65862-677-99",
+                "65862-678-01",
+                "65862-678-05",
+                "65862-678-99",
+                "65862-679-01",
+                "65862-679-05",
+                "65862-679-99",
+                "65862-454-60",
+                "65862-454-99",
+                "65862-454-71",
+                "65862-455-60",
+                "65862-455-99",
+                "65862-455-71",
+                "65862-456-60",
+                "65862-456-99",
+                "65862-456-71",
+                "65862-457-60",
+                "65862-457-99",
+                "65862-457-71",
+                "59762-3719-1",
+                "59762-3719-3",
+                "59762-3719-4",
+                "59762-3720-1",
+                "59762-3720-3",
+                "59762-3720-4",
+                "59762-3721-1",
+                "59762-3721-3",
+                "59762-3721-4",
+                "59762-3722-1",
+                "59762-3722-3",
+                "70954-508-10",
+                "70954-508-20",
+                "70954-508-30",
+                "70954-509-10",
+                "70954-509-20",
+                "70954-509-30",
+                "70954-510-10",
+                "70954-510-20",
+                "70954-510-30",
+                "70954-511-10",
+                "70954-511-20",
+                "49884-110-74",
+                "49884-111-74",
+                "49884-213-74",
+                "49884-214-74",
+                "0228-4019-11",
+                "0228-4022-11",
+                "0228-4024-11",
+                "0228-4025-11",
+                "65162-809-03",
+                "65162-809-06",
+                "65162-809-50",
+                "65162-810-03",
+                "65162-810-06",
+                "65162-810-50",
+                "65162-812-03",
+                "65162-812-06",
+                "65162-812-50",
+                "65162-813-03",
+                "65162-813-06",
+                "65162-813-50",
+                "69339-199-01",
+                "69339-199-05",
+                "69339-199-10",
+                "69339-200-01",
+                "69339-200-05",
+                "69339-200-10",
+                "69339-201-01",
+                "69339-201-05",
+                "69339-201-10",
+                "69339-202-01",
+                "69339-202-05",
+                "69339-202-10",
+                "0009-0029-01",
+                "0009-0029-46",
+                "0009-0029-02",
+                "0009-0029-14",
+                "0009-0055-01",
+                "0009-0055-46",
+                "0009-0055-03",
+                "0009-0055-15",
+                "0009-0090-01",
+                "0009-0090-04",
+                "0009-0090-13",
+                "0009-0094-01",
+                "0009-0094-03",
+                "58151-503-91",
+                "58151-504-91",
+                "58151-505-91",
+                "58151-506-91",
+                "59762-0057-1",
+                "59762-0059-1",
+                "59762-0066-1",
+                "59762-0068-1",
+                "58151-452-01",
+                "58151-452-05",
+                "58151-453-01",
+                "58151-453-05",
+                "58151-454-01",
+                "58151-454-05",
+                "58151-455-01",
+                "0054-3068-44",
+                "0781-1061-01",
+                "0781-1061-05",
+                "0781-1061-10",
+                "0781-1077-01",
+                "0781-1077-05",
+                "0781-1077-10",
+                "0781-1079-01",
+                "0781-1079-05",
+                "0781-1079-10",
+                "0781-1089-01",
+                "0781-1089-05",
+                "29300-360-01",
+                "29300-360-05",
+                "29300-360-10",
+                "29300-361-01",
+                "29300-361-05",
+                "29300-361-10",
+                "29300-362-01",
+                "29300-362-05",
+                "29300-362-10",
+                "29300-363-01",
+                "29300-363-05",
+                "29300-363-10"
+              ],
+              "nui": [
+                "N0000175694",
+                "M0002356"
+              ],
+              "pharm_class_epc": [
+                "Benzodiazepine [EPC]"
+              ],
+              "pharm_class_cs": [
+                "Benzodiazepines [CS]"
+              ],
+              "unii": [
+                "YU55MQ3IZY"
+              ]
+            }
+          }
+        ],
+        "summary": {
+          "narrativeincludeclinical": "CASE EVENT DATE: 2013"
+        }
+      }
+    }
+  ]
+}

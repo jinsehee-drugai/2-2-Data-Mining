@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 20185
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10012140",
+      "primarysourcecountry": "US",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141002",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnessother": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140304",
+      "receiptdateformat": "102",
+      "receiptdate": "20140304",
+      "fulfillexpeditecriteria": "2",
+      "companynumb": "RB-59020-2013",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "RECKITT BENCKISER",
+        "duplicatenumb": "RB-59020-2013"
+      },
+      "primarysource": {
+        "reportercountry": "US"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Intentional drug misuse"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Drug dependence"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Convulsion"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Feeling abnormal"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Hyperhidrosis"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Vomiting"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Tremor"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Adverse event"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Wrong technique in drug usage process"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "SUBOXONE",
+            "drugauthorizationnumb": "020733",
+            "drugdosagetext": "DOSING DETAILS UNKNOWN",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "openfda": {
+              "application_number": [
+                "NDA022410"
+              ],
+              "brand_name": [
+                "SUBOXONE"
+              ],
+              "generic_name": [
+                "BUPRENORPHINE HYDROCHLORIDE, NALOXONE HYDROCHLORIDE"
+              ],
+              "manufacturer_name": [
+                "INDIVIOR INC."
+              ],
+              "product_ndc": [
+                "12496-1202",
+                "12496-1204",
+                "12496-1208",
+                "12496-1212"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "BUCCAL",
+                "SUBLINGUAL"
+              ],
+              "substance_name": [
+                "BUPRENORPHINE HYDROCHLORIDE",
+                "NALOXONE HYDROCHLORIDE"
+              ],
+              "rxcui": [
+                "1010600",
+                "1010603",
+                "1010604",
+                "1010606",
+                "1307056",
+                "1307058",
+                "1307061",
+                "1307063"
+              ],
+              "spl_id": [
+                "ad5a289a-6285-4b2d-b7ad-e4812169dd58"
+              ],
+              "spl_set_id": [
+                "8a5edcf9-828c-4f97-b671-268ab13a8ecd"
+              ],
+              "package_ndc": [
+                "12496-1202-1",
+                "12496-1202-3",
+                "12496-1204-1",
+                "12496-1204-3",
+                "12496-1208-1",
+                "12496-1208-3",
+                "12496-1212-1",
+                "12496-1212-3"
+              ],
+              "unii": [
+                "56W8MW3EN1",
+                "F850569PQR"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "HEROIN",
+            "drugdosagetext": "DOSING DETAILS UNKNOWN"
+          }
+        ]
+      }
+    }
+  ]
+}

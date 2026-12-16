@@ -1,0 +1,274 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:15.744427+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-167443",
+  "status": 200,
+  "body": {
+    "dbId": 167443,
+    "displayName": "Opioid peptide [extracellular region]",
+    "stId": "R-HSA-167443",
+    "stIdVersion": "R-HSA-167443.1",
+    "maxDepth": 2,
+    "name": [
+      "Opioid peptide"
+    ],
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 984,
+        "displayName": "extracellular region",
+        "accession": "0005576",
+        "databaseName": "GO",
+        "definition": "\"The space external to the outermost structure of a cell. For cells without external protective or external encapsulating structures this refers to space outside of the plasma membrane. This term covers the host cell environment outside an intracellular parasite.\" [GOC:curators]",
+        "name": "extracellular region",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005576",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "inferredTo": [
+      {
+        "dbId": 10010875,
+        "displayName": "Opioid peptide [extracellular region]",
+        "stId": "R-MMU-167443",
+        "stIdVersion": "R-MMU-167443.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid peptide"
+        ],
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          167443
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      },
+      {
+        "dbId": 10133049,
+        "displayName": "Opioid peptide [extracellular region]",
+        "stId": "R-RNO-167443",
+        "stIdVersion": "R-RNO-167443.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid peptide"
+        ],
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          167443
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      },
+      {
+        "dbId": 10270963,
+        "displayName": "Opioid peptide [extracellular region]",
+        "stId": "R-CFA-167443",
+        "stIdVersion": "R-CFA-167443.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid peptide"
+        ],
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          167443
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      },
+      {
+        "dbId": 10378328,
+        "displayName": "Opioid peptide [extracellular region]",
+        "stId": "R-BTA-167443",
+        "stIdVersion": "R-BTA-167443.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid peptide"
+        ],
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          167443
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      },
+      {
+        "dbId": 10492910,
+        "displayName": "Opioid peptide [extracellular region]",
+        "stId": "R-SSC-167443",
+        "stIdVersion": "R-SSC-167443.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid peptide"
+        ],
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          167443
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      },
+      {
+        "dbId": 10605611,
+        "displayName": "pomca [extracellular region]",
+        "stId": "R-DRE-167405",
+        "stIdVersion": "R-DRE-167405.1",
+        "maxDepth": 1,
+        "name": [
+          "pomca",
+          "POMC(237-267)",
+          "Q7ZT18"
+        ],
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          167443
+        ],
+        "endCoordinate": 267,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 237,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 10697032,
+        "displayName": "Opioid peptide [extracellular region]",
+        "stId": "R-XTR-167443",
+        "stIdVersion": "R-XTR-167443.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid peptide"
+        ],
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          167443
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      },
+      {
+        "dbId": 10778517,
+        "displayName": "Opioid peptide [extracellular region]",
+        "stId": "R-GGA-167443",
+        "stIdVersion": "R-GGA-167443.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid peptide"
+        ],
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          167443
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      },
+      {
+        "dbId": 10962547,
+        "displayName": "Ghost homologue of Opioid peptide [extracellular region]",
+        "stId": "R-CEL-167443",
+        "stIdVersion": "R-CEL-167443.1",
+        "maxDepth": 1,
+        "name": [
+          "Ghost homologue of Opioid peptide"
+        ],
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          167443
+        ],
+        "className": "Genes and Transcripts",
+        "inDisease": false,
+        "schemaClass": "GenomeEncodedEntity"
+      }
+    ],
+    "hasMember": [
+      {
+        "dbId": 167405,
+        "displayName": "POMC(237-267) [extracellular region]",
+        "stId": "R-HSA-167405",
+        "stIdVersion": "R-HSA-167405.1",
+        "maxDepth": 1,
+        "name": [
+          "POMC(237-267)",
+          "Beta-endorphin"
+        ],
+        "speciesName": "Homo sapiens",
+        "memberOf": [
+          167443
+        ],
+        "endCoordinate": 267,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 237,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 167437,
+        "displayName": "PDYN(226-230) [extracellular region]",
+        "stId": "R-HSA-167437",
+        "stIdVersion": "R-HSA-167437.1",
+        "maxDepth": 1,
+        "name": [
+          "PDYN(226-230)",
+          "Leu-enkephalin"
+        ],
+        "speciesName": "Homo sapiens",
+        "memberOf": [
+          167443
+        ],
+        "endCoordinate": 230,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 226,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 167407,
+        "displayName": "POMC(237-241) [extracellular region]",
+        "stId": "R-HSA-167407",
+        "stIdVersion": "R-HSA-167407.1",
+        "maxDepth": 1,
+        "name": [
+          "POMC(237-241)",
+          "Met-enkephalin"
+        ],
+        "speciesName": "Homo sapiens",
+        "memberOf": [
+          167443
+        ],
+        "endCoordinate": 241,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 237,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "className": "Set",
+    "inDisease": false,
+    "schemaClass": "DefinedSet"
+  }
+}

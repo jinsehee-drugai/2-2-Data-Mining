@@ -1,0 +1,13 @@
+query,http_status,returned_records,result,url
+437-38-7,200,139,tokenized irrelevant hits; not exact identity evidence,https://reactome.org/ContentService/search/query?query=437-38-7&species=Homo+sapiens&cluster=true&rows=100
+52485-79-7,200,37,tokenized irrelevant hits; not exact identity evidence,https://reactome.org/ContentService/search/query?query=52485-79-7&species=Homo+sapiens&cluster=true&rows=100
+buprenorphin,404,0,no entries for this query,https://reactome.org/ContentService/search/query?query=buprenorphin&species=Homo+sapiens&cluster=true&rows=100
+buprenorphine,404,0,no entries for this query,https://reactome.org/ContentService/search/query?query=buprenorphine&species=Homo+sapiens&cluster=true&rows=100
+CYP2C8,200,7,context search; inspect record roles,https://reactome.org/ContentService/search/query?query=CYP2C8&species=Homo+sapiens&cluster=true&rows=100
+CYP3A4,200,22,context search; inspect record roles,https://reactome.org/ContentService/search/query?query=CYP3A4&species=Homo+sapiens&cluster=true&rows=100
+fentanyl,404,0,no entries for this query,https://reactome.org/ContentService/search/query?query=fentanyl&species=Homo+sapiens&cluster=true&rows=100
+nor-buprenorphine,200,89,tokenized irrelevant hits; not exact identity evidence,https://reactome.org/ContentService/search/query?query=nor-buprenorphine&species=Homo+sapiens&cluster=true&rows=100
+norbuprenorphine,404,0,no entries for this query,https://reactome.org/ContentService/search/query?query=norbuprenorphine&species=Homo+sapiens&cluster=true&rows=100
+norfentanyl,404,0,no entries for this query,https://reactome.org/ContentService/search/query?query=norfentanyl&species=Homo+sapiens&cluster=true&rows=100
+opioid,200,40,context search; inspect record roles,https://reactome.org/ContentService/search/query?query=opioid&species=Homo+sapiens&cluster=true&rows=100
+OPRM1,200,9,context search; inspect record roles,https://reactome.org/ContentService/search/query?query=OPRM1&species=Homo+sapiens&cluster=true&rows=100

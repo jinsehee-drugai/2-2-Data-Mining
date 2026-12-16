@@ -1,0 +1,5 @@
+### OPRM1 network and channel evidence
+
+![OPRM1 detailed STRING evidence](../experiment/enhancement/oprm1_detail.png)
+
+Panels A and B separate functional associations from physical-subnetwork records for seven OPRM1 partners. The first column is the combined network score; the remaining columns retain all seven source channels: neighborhood, fusion, co-occurrence, coexpression, experiments, curated databases and text mining. NR marks an unreturned edge, whereas zero denotes no support in a channel of a returned edge. Both physical OPRM1 edges (OGFR and GNB2) have curated support and zero experimental-channel scores in this extract. GRK2 and GRK6 have no returned physical OPRM1 edge; VGF has neither type. Functional CHRNB2 support includes coexpression and text mining; ADRA2C has text-mining support only. Cell scores are not additive contributions to the combined score. The query scope and interpretive boundaries are specified in the STRING table and mechanistic-context section. Source: saved STRING 12.5 responses reconstructed by check_context.py; string_all_pairs.csv; oprm1_detail.csv. No new database query or independent experimental validation is implied.

@@ -1,0 +1,341 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:31.781472+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-112042",
+  "status": 200,
+  "body": {
+    "dbId": 112042,
+    "displayName": "Opioid binds MOR",
+    "stId": "R-HSA-112042",
+    "stIdVersion": "R-HSA-112042.2",
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 1,
+    "name": [
+      "Opioid binds MOR"
+    ],
+    "releaseDate": "2008-12-17",
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 984,
+        "displayName": "extracellular region",
+        "accession": "0005576",
+        "databaseName": "GO",
+        "definition": "\"The space external to the outermost structure of a cell. For cells without external protective or external encapsulating structures this refers to space outside of the plasma membrane. This term covers the host cell environment outside an intracellular parasite.\" [GOC:curators]",
+        "name": "extracellular region",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005576",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 876,
+        "displayName": "plasma membrane",
+        "accession": "0005886",
+        "databaseName": "GO",
+        "definition": "\"The membrane surrounding a cell that separates the cell from its external environment. It consists of a phospholipid bilayer and associated proteins.\" [ISBN:0716731363]",
+        "name": "plasma membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005886",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 167427,
+        "displayName": "Opioid dissociates from MOR",
+        "stId": "R-HSA-167427",
+        "stIdVersion": "R-HSA-167427.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Opioid dissociates from MOR"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          112042
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 374101,
+        "displayName": "Human mu opiate receptor. cDNA and genomic clones, pharmacologic characterization and chromosomal assignment",
+        "title": "Human mu opiate receptor. cDNA and genomic clones, pharmacologic characterization and chromosomal assignment",
+        "journal": "FEBS Lett",
+        "pages": "217-22",
+        "pubMedIdentifier": 7905839,
+        "volume": 338,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7905839",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10778521,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-GGA-112042",
+        "stIdVersion": "R-GGA-112042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          112042
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10697036,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-XTR-112042",
+        "stIdVersion": "R-XTR-112042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          112042
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10605617,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-DRE-112042",
+        "stIdVersion": "R-DRE-112042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          112042
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10492914,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-SSC-112042",
+        "stIdVersion": "R-SSC-112042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          112042
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10378332,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-BTA-112042",
+        "stIdVersion": "R-BTA-112042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          112042
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10270967,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-CFA-112042",
+        "stIdVersion": "R-CFA-112042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          112042
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10133053,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-RNO-112042",
+        "stIdVersion": "R-RNO-112042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          112042
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10010879,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-MMU-112042",
+        "stIdVersion": "R-MMU-112042.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          112042
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "summation": [
+      {
+        "dbId": 167414,
+        "displayName": "The binding of an opiate peptide to the mu opiate receptor s...",
+        "text": "The binding of an opiate peptide to the mu opiate receptor stabilises the receptor conformation in a state of high affinity, both for the ligand itself, and for the G-protein.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "category": "binding",
+    "input": [
+      {
+        "dbId": 60951,
+        "displayName": "OPRM1 [plasma membrane]",
+        "stId": "R-HSA-60951",
+        "stIdVersion": "R-HSA-60951.1",
+        "maxDepth": 1,
+        "name": [
+          "OPRM1",
+          "Mu-type opioid receptor",
+          "MOR-1"
+        ],
+        "speciesName": "Homo sapiens",
+        "consumedByEvent": [
+          112042
+        ],
+        "endCoordinate": 400,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 167443,
+        "displayName": "Opioid peptide [extracellular region]",
+        "stId": "R-HSA-167443",
+        "stIdVersion": "R-HSA-167443.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid peptide"
+        ],
+        "speciesName": "Homo sapiens",
+        "consumedByEvent": [
+          112042
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      }
+    ],
+    "output": [
+      {
+        "dbId": 112039,
+        "displayName": "Opioid:MOR [plasma membrane]",
+        "stId": "R-HSA-112039",
+        "stIdVersion": "R-HSA-112039.1",
+        "maxDepth": 3,
+        "name": [
+          "Opioid:MOR"
+        ],
+        "speciesName": "Homo sapiens",
+        "producedByEvent": [
+          112042
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      }
+    ],
+    "className": "Reaction",
+    "schemaClass": "Reaction"
+  }
+}

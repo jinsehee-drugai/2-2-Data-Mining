@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 11008
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10005385",
+      "primarysourcecountry": "US",
+      "occurcountry": "US",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141002",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnessother": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140312",
+      "receiptdateformat": "102",
+      "receiptdate": "20140312",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "US-RB-064444-14",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "RECKITT BENCKISER",
+        "duplicatenumb": "US-RB-064444-14"
+      },
+      "primarysource": {
+        "reportercountry": "US",
+        "qualification": "5"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "24",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Maternal exposure during pregnancy",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Foetal growth restriction",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Premature delivery",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Depressed mood",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Heart rate increased",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Convulsion",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Nausea",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Vomiting",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Lethargy",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Intentional underdose",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Wrong technique in drug usage process",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Drug withdrawal syndrome",
+            "reactionoutcome": "3"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Depression",
+            "reactionoutcome": "6"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "BUPRENORPHINE GENERIC",
+            "drugbatchnumb": "UNKNOWN",
+            "drugauthorizationnumb": "020732",
+            "drugstructuredosagenumb": "8",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosageform": "SUBLINGUAL TABLET",
+            "drugadministrationroute": "060",
+            "drugindication": "DRUG DEPENDENCE",
+            "drugstartdateformat": "610",
+            "drugstartdate": "201208",
+            "drugenddateformat": "610",
+            "drugenddate": "201306",
+            "actiondrug": "1"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "SUBOXONE FILM",
+            "drugbatchnumb": "UNKNOWN",
+            "drugauthorizationnumb": "022410",
+            "drugstructuredosagenumb": "8",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugdosagetext": "SUBOXONE FILM",
+            "drugadministrationroute": "060",
+            "drugstartdateformat": "610",
+            "drugstartdate": "201306",
+            "drugenddateformat": "602",
+            "drugenddate": "2014"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "SUBOXONE FILM",
+            "drugbatchnumb": "UNKNOWN",
+            "drugauthorizationnumb": "022410",
+            "drugstructuredosagenumb": "4",
+            "drugstructuredosageunit": "003",
+            "drugdosagetext": "SUBOXONE FILM; SELF TAPERING AND CUTTING",
+            "drugadministrationroute": "060",
+            "drugstartdateformat": "610",
+            "drugstartdate": "201402",
+            "drugenddateformat": "102",
+            "drugenddate": "20140227"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "SUBOXONE FILM",
+            "drugbatchnumb": "UNKNOWN",
+            "drugauthorizationnumb": "022410",
+            "drugdosagetext": "SUBOXONE FILM; TOOK ONE PIECE OF FILM",
+            "drugadministrationroute": "060",
+            "drugindication": "DRUG DEPENDENCE",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20140301",
+            "drugenddateformat": "102",
+            "drugenddate": "20140301"
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "WELLBUTRIN",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "DOSING DETAILS UNKNOWN",
+            "drugadministrationroute": "048",
+            "drugindication": "DEPRESSION",
+            "drugstartdateformat": "610",
+            "drugstartdate": "201308",
+            "drugenddateformat": "610",
+            "drugenddate": "201309",
+            "actiondrug": "1",
+            "openfda": {
+              "application_number": [
+                "NDA021515",
+                "NDA020358"
+              ],
+              "brand_name": [
+                "WELLBUTRIN XL",
+                "WELLBUTRIN SR"
+              ],
+              "generic_name": [
+                "BUPROPION HYDROCHLORIDE"
+              ],
+              "manufacturer_name": [
+                "Bausch Health US LLC",
+                "GlaxoSmithKline LLC"
+              ],
+              "product_ndc": [
+                "0187-0730",
+                "0187-0731",
+                "0173-0135",
+                "0173-0947",
+                "0173-0722"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "BUPROPION HYDROCHLORIDE"
+              ],
+              "rxcui": [
+                "993541",
+                "993545",
+                "993557",
+                "993564",
+                "993503",
+                "993511",
+                "993518",
+                "993528",
+                "993536",
+                "993537"
+              ],
+              "spl_id": [
+                "22308f71-fc56-430d-b559-bed47e17a46c",
+                "5ffc8b63-7d69-4f3a-bf05-a9c138724a91"
+              ],
+              "spl_set_id": [
+                "a435da9d-f6e8-4ddc-897d-8cd2bf777b21",
+                "cbc8c074-f080-4489-a5ae-207b5fadeba3"
+              ],
+              "package_ndc": [
+                "0187-0730-30",
+                "0187-0730-90",
+                "0187-0730-07",
+                "0187-0731-30",
+                "0187-0731-07",
+                "0173-0947-55",
+                "0173-0135-55",
+                "0173-0722-00"
+              ],
+              "unii": [
+                "ZG7E5POY8O"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "LEXAPRO",
+            "drugbatchnumb": "UNKNOWN",
+            "drugstructuredosagenumb": "20",
+            "drugstructuredosageunit": "003",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "804",
+            "drugadministrationroute": "048",
+            "drugindication": "DEPRESSION",
+            "drugstartdateformat": "602",
+            "drugstartdate": "2013",
+            "drugenddateformat": "610",
+            "drugenddate": "201402",
+            "actiondrug": "1"
+          }
+        ]
+      }
+    }
+  ]
+}

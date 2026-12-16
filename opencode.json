@@ -1,0 +1,43 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "build": {
+      "model": "upstage/solar-pro4",
+      "variant": "max"
+    }
+  },
+  "permission": {
+    "edit": {
+      "*": "deny",
+      "*\\report\\*": "allow",
+      "*\\stage*_done.md": "deny",
+      "*\\report\\draft_v?.md": "deny"
+    },
+    "skill": {
+      "*": "deny"
+    },
+    "webfetch": "deny",
+    "websearch": "deny",
+    "codesearch": "deny",
+    "external_directory": "deny",
+    "bash": {
+      "*": "deny",
+      "python experiment/*": "allow",
+      "python report/*": "allow",
+      "powershell -NoProfile -ExecutionPolicy Bypass -File experiment/export_pdf.ps1 *": "allow",
+      "ls": "allow",
+      "ls *": "allow",
+      "cat *": "allow",
+      "head *": "allow",
+      "tail *": "allow",
+      "wc *": "allow",
+      "grep *": "allow",
+      "mkdir *": "allow",
+      "cp -r report/draft_v1 report/draft_v2": "allow",
+      "cp -r report/draft_v2 report/draft_v3": "allow",
+      "echo *": "allow",
+      "*>*": "deny"
+    }
+  },
+  "model": "upstage/solar-pro4"
+}

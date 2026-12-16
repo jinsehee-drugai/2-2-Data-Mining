@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28"
+  },
+  "results": [
+    {
+      "term": "DRUG DEPENDENCE",
+      "count": 1435
+    },
+    {
+      "term": "OVERDOSE",
+      "count": 1365
+    },
+    {
+      "term": "DEPENDENCE",
+      "count": 988
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME",
+      "count": 668
+    },
+    {
+      "term": "PAIN",
+      "count": 652
+    },
+    {
+      "term": "DEATH",
+      "count": 610
+    },
+    {
+      "term": "DRUG ABUSE",
+      "count": 571
+    },
+    {
+      "term": "EMOTIONAL DISTRESS",
+      "count": 502
+    },
+    {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "count": 399
+    },
+    {
+      "term": "ANXIETY",
+      "count": 343
+    },
+    {
+      "term": "DEPRESSION",
+      "count": 248
+    },
+    {
+      "term": "FOETAL EXPOSURE DURING PREGNANCY",
+      "count": 225
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME NEONATAL",
+      "count": 213
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 185
+    },
+    {
+      "term": "NAUSEA",
+      "count": 172
+    },
+    {
+      "term": "VOMITING",
+      "count": 171
+    },
+    {
+      "term": "CONSTIPATION",
+      "count": 156
+    },
+    {
+      "term": "WITHDRAWAL SYNDROME",
+      "count": 149
+    },
+    {
+      "term": "LEARNING DISABILITY",
+      "count": 143
+    },
+    {
+      "term": "DISABILITY",
+      "count": 141
+    },
+    {
+      "term": "OFF LABEL USE",
+      "count": 140
+    },
+    {
+      "term": "MATERNAL EXPOSURE DURING PREGNANCY",
+      "count": 139
+    },
+    {
+      "term": "MENTAL DISORDER",
+      "count": 129
+    },
+    {
+      "term": "DEVELOPMENTAL DELAY",
+      "count": 125
+    },
+    {
+      "term": "DRUG DIVERSION",
+      "count": 121
+    },
+    {
+      "term": "DRUG USE DISORDER",
+      "count": 117
+    },
+    {
+      "term": "ILL-DEFINED DISORDER",
+      "count": 114
+    },
+    {
+      "term": "DRUG INTERACTION",
+      "count": 112
+    },
+    {
+      "term": "INAPPROPRIATE SCHEDULE OF PRODUCT ADMINISTRATION",
+      "count": 108
+    },
+    {
+      "term": "FATIGUE",
+      "count": 105
+    },
+    {
+      "term": "SUICIDAL IDEATION",
+      "count": 104
+    },
+    {
+      "term": "HYPERHIDROSIS",
+      "count": 96
+    },
+    {
+      "term": "SOMNOLENCE",
+      "count": 96
+    },
+    {
+      "term": "SUBSTANCE ABUSE",
+      "count": 90
+    },
+    {
+      "term": "HEADACHE",
+      "count": 88
+    },
+    {
+      "term": "FALL",
+      "count": 84
+    },
+    {
+      "term": "INJURY",
+      "count": 81
+    },
+    {
+      "term": "INSOMNIA",
+      "count": 79
+    },
+    {
+      "term": "WRONG TECHNIQUE IN PRODUCT USAGE PROCESS",
+      "count": 75
+    },
+    {
+      "term": "DIZZINESS",
+      "count": 74
+    },
+    {
+      "term": "ROAD TRAFFIC ACCIDENT",
+      "count": 74
+    },
+    {
+      "term": "UNEVALUABLE EVENT",
+      "count": 73
+    },
+    {
+      "term": "AGITATION",
+      "count": 69
+    },
+    {
+      "term": "DIARRHOEA",
+      "count": 69
+    },
+    {
+      "term": "CONFUSIONAL STATE",
+      "count": 66
+    },
+    {
+      "term": "INTENTIONAL PRODUCT MISUSE",
+      "count": 65
+    },
+    {
+      "term": "ASTHENIA",
+      "count": 63
+    },
+    {
+      "term": "LOSS OF CONSCIOUSNESS",
+      "count": 63
+    },
+    {
+      "term": "ACCIDENTAL OVERDOSE",
+      "count": 62
+    },
+    {
+      "term": "DISTURBANCE IN ATTENTION",
+      "count": 62
+    },
+    {
+      "term": "SUICIDE ATTEMPT",
+      "count": 62
+    },
+    {
+      "term": "EXPOSURE DURING PREGNANCY",
+      "count": 61
+    },
+    {
+      "term": "MALAISE",
+      "count": 60
+    },
+    {
+      "term": "MEMORY IMPAIRMENT",
+      "count": 60
+    },
+    {
+      "term": "WEIGHT DECREASED",
+      "count": 60
+    },
+    {
+      "term": "AMNESIA",
+      "count": 58
+    },
+    {
+      "term": "CONDITION AGGRAVATED",
+      "count": 58
+    },
+    {
+      "term": "SEDATION",
+      "count": 58
+    },
+    {
+      "term": "SEIZURE",
+      "count": 58
+    },
+    {
+      "term": "TREMOR",
+      "count": 58
+    },
+    {
+      "term": "BACK PAIN",
+      "count": 56
+    },
+    {
+      "term": "ABDOMINAL PAIN",
+      "count": 55
+    },
+    {
+      "term": "FEELING ABNORMAL",
+      "count": 54
+    },
+    {
+      "term": "CARDIAC ARREST",
+      "count": 53
+    },
+    {
+      "term": "CARDIAC DISORDER",
+      "count": 50
+    },
+    {
+      "term": "HOSPITALISATION",
+      "count": 50
+    },
+    {
+      "term": "GENERAL PHYSICAL HEALTH DETERIORATION",
+      "count": 48
+    },
+    {
+      "term": "ACUTE KIDNEY INJURY",
+      "count": 47
+    },
+    {
+      "term": "POST-TRAUMATIC STRESS DISORDER",
+      "count": 47
+    },
+    {
+      "term": "DYSPNOEA",
+      "count": 46
+    },
+    {
+      "term": "ILLNESS",
+      "count": 46
+    },
+    {
+      "term": "MENTAL IMPAIRMENT",
+      "count": 46
+    },
+    {
+      "term": "PRODUCT PRESCRIBING ISSUE",
+      "count": 45
+    },
+    {
+      "term": "DECREASED APPETITE",
+      "count": 44
+    },
+    {
+      "term": "DRUG DETOXIFICATION",
+      "count": 44
+    },
+    {
+      "term": "DRUG TOLERANCE",
+      "count": 44
+    },
+    {
+      "term": "PNEUMONIA",
+      "count": 44
+    },
+    {
+      "term": "EUPHORIC MOOD",
+      "count": 43
+    },
+    {
+      "term": "TOOTH LOSS",
+      "count": 43
+    },
+    {
+      "term": "DENTAL CARIES",
+      "count": 42
+    },
+    {
+      "term": "RESTLESSNESS",
+      "count": 42
+    },
+    {
+      "term": "HYPERTENSION",
+      "count": 41
+    },
+    {
+      "term": "PRODUCT USE IN UNAPPROVED INDICATION",
+      "count": 41
+    },
+    {
+      "term": "SLEEP DISORDER",
+      "count": 41
+    },
+    {
+      "term": "SUBSTANCE USE DISORDER",
+      "count": 41
+    },
+    {
+      "term": "PRURITUS",
+      "count": 40
+    },
+    {
+      "term": "HYPERAESTHESIA",
+      "count": 39
+    },
+    {
+      "term": "RESPIRATORY DEPRESSION",
+      "count": 39
+    },
+    {
+      "term": "CARDIO-RESPIRATORY ARREST",
+      "count": 38
+    },
+    {
+      "term": "PAIN IN EXTREMITY",
+      "count": 38
+    },
+    {
+      "term": "ANGER",
+      "count": 37
+    },
+    {
+      "term": "ARTHRALGIA",
+      "count": 37
+    },
+    {
+      "term": "PULMONARY OEDEMA",
+      "count": 37
+    },
+    {
+      "term": "PYREXIA",
+      "count": 37
+    },
+    {
+      "term": "HYPOTENSION",
+      "count": 36
+    },
+    {
+      "term": "INTENTIONAL OVERDOSE",
+      "count": 36
+    },
+    {
+      "term": "RASH",
+      "count": 36
+    },
+    {
+      "term": "SEROTONIN SYNDROME",
+      "count": 36
+    },
+    {
+      "term": "SUBSTANCE USE",
+      "count": 36
+    },
+    {
+      "term": "BALANCE DISORDER",
+      "count": 35
+    }
+  ]
+}

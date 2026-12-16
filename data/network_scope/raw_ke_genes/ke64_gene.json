@@ -1,0 +1,4 @@
+
+{ "head": { "link": [], "vars": ["g"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "g": { "type": "uri", "value": "https://identifiers.org/hgnc/10760" }} ] } }

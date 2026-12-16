@@ -1,0 +1,81 @@
+sample,GSM,region,donor_index,diagnosis,Sex,race,age,pmi,avgph,rpf_rin,tissuestoragetime_month,mannerofdeath,causeofdeath
+HN1,GSM5298637,NAC,1,OUD,Female,White,35,10.95,6.11,7.1,149.0,Accidental,Combined Drug Overdose
+HN2,GSM5298638,NAC,2,OUD,Male,White,39,20.8,6.42,7.3,44.3,Accidental,Combined Drug Overdose
+HN3,GSM5298639,NAC,3,OUD,Female,White,48,23.75,6.16,7.1,45.7,Accidental,Combined Drug Overdose
+HN4,GSM5298640,NAC,4,OUD,Male,White,40,21.083333,6.51,7.6,167.5,Accidental,Combined Drug Overdose
+HN5,GSM5298641,NAC,5,OUD,Male,White,53,14.5,6.33,7.1,148.4,Accidental,Combined Drug Overdose
+HN6,GSM5298643,NAC,6,OUD,Female,White,54,12.533333,6.88,8.8,24.1,Accidental,Fentanyl Overdose
+HN7,GSM5298645,NAC,7,OUD,Male,White,46,12.55,6.55,8.5,79.5,Accidental,Heroin Overdose
+HN8,GSM5298646,NAC,8,OUD,Female,Black or African-American,55,22.7,6.33,7.7,45.9,Accidental,Combined Drug Overdose
+HN9,GSM5298648,NAC,9,OUD,Male,White,55,7.683333,6.5,7.8,23.2,Accidental,Combined Drug Overdose
+HN10,GSM5298650,NAC,10,OUD,Female,White,59,15.066666,6.26,7.0,44.9,Accidental,Combined Drug Overdose
+HN11,GSM5298651,NAC,11,OUD,Female,White,35,11.783333,6.49,9.1,111.4,Accidental,Combined Drug Overdose
+HN12,GSM5298653,NAC,12,OUD,Male,White,42,18.483333,6.5,8.1,95.2,Accidental,Combined Drug Overdose
+HN13,GSM5298655,NAC,13,OUD,Female,White,43,19.483333,6.29,7.6,176.5,Accidental,Combined Drug Overdose
+HN14,GSM5298657,NAC,14,OUD,Male,White,41,16.283333,6.68,7.2,168.0,Accidental,Combined Drug Overdose
+HN15,GSM5298658,NAC,15,OUD,Female,White,45,11.216666,6.32,7.1,71.0,Accidental,Combined Drug Overdose
+HN16,GSM5298660,NAC,16,OUD,Male,White,44,19.9,6.63,7.5,107.1,Accidental,Combined Drug Overdose
+HN17,GSM5298662,NAC,17,OUD,Female,White,49,23.366666,6.42,8.1,183.5,Accidental,Combined Drug Overdose
+HN18,GSM5298663,NAC,18,OUD,Male,White,45,20.35,6.23,7.6,143.4,Accidental,Combined Drug Overdose
+HN19,GSM5298665,NAC,19,OUD,Female,White,52,10.333333,6.51,8.4,196.8,Accidental,Combined Drug Overdose
+HN20,GSM5298667,NAC,20,OUD,Male,White,58,7.583333,6.33,8.9,32.6,Accidental,Combined Drug Overdose
+HN21,GSM5298668,NAC,21,CONT,Female,Black or African-American,39,13.53,6.84,8.2,63.9,Undetermined,Undetermined
+HN22,GSM5298670,NAC,22,CONT,Male,Black or African-American,37,17.97,6.88,7.5,23.1,Natural,Cardiac Tamponade
+HN23,GSM5298672,NAC,23,CONT,Female,Black or African-American,54,13.7,6.34,8.7,46.8,Natural,Cardiovascular Disease
+HN24,GSM5298674,NAC,24,CONT,Male,Black or African-American,39,21.52,6.58,8.7,127.2,Natural,Pulmonary Embolism
+HN25,GSM5298676,NAC,25,CONT,Male,White,54,20.97,6.54,9.0,182.7,Natural,Cardiovascular Disease
+HN26,GSM5298677,NAC,26,CONT,Female,White,55,13.42,6.17,7.0,41.7,Natural,Cardiovascular Disease
+HN27,GSM5298679,NAC,27,CONT,Male,White,46,11.7,6.85,8.6,97.0,Natural,Cardiovascular Disease
+HN28,GSM5298680,NAC,28,CONT,Female,White,55,19.55,6.88,7.9,33.7,Natural,Coronary Artery Dissection
+HN29,GSM5298682,NAC,29,CONT,Male,White,54,8.4,6.71,8.5,57.0,Natural,Cardiovascular Disease
+HN30,GSM5298684,NAC,30,CONT,Female,Black or African-American,58,10.43,6.68,8.3,27.3,Natural,Cardiovascular Disease
+HN31,GSM5298685,NAC,31,CONT,Female,White,23,8.53,6.95,7.8,197.2,Natural,Endocardial Fibroelastosis
+HN32,GSM5298687,NAC,32,CONT,Male,White,42,14.6,6.7,8.3,30.1,Natural,Cardiac Tamponade
+HN33,GSM5298690,NAC,33,CONT,Female,Black or African-American,43,14.1,7.0,7.0,267.4,Natural,Chronic Obstructive Pulmonary Disease
+HN34,GSM5298698,NAC,34,CONT,Male,White,39,24.2,7.15,8.4,224.2,Natural,Cardiomyopathy
+HN35,GSM5298700,NAC,35,CONT,Female,White,50,28.4,6.52,7.8,22.4,Natural,Subarachnoid Hemorrhage
+HN36,GSM5298701,NAC,36,CONT,Male,White,40,23.42,6.28,7.9,20.0,Natural,Pulmonary Embolism
+HN37,GSM5298703,NAC,37,CONT,Female,Black or African-American,53,13.1,6.14,7.1,165.8,Natural,Congestive Heart Failure
+HN38,GSM5298705,NAC,38,CONT,Male,White,46,21.58,6.75,7.8,45.0,Accidental,Drowning
+HN39,GSM5298707,NAC,39,CONT,Female,White,59,5.88,5.88,7.0,61.6,Accidental,Blunt Force Trauma
+HN40,GSM5298708,NAC,40,CONT,Male,White,60,9.6,6.79,9.0,270.2,Accidental,Aspiration
+HBA1,GSM5298711,DLPFC,1,OUD,Female,White,35,10.95,6.11,7.1,149.0,Accidental,Combined Drug Overdose
+HBA2,GSM5298712,DLPFC,2,OUD,Male,White,39,20.8,6.42,7.3,44.3,Accidental,Combined Drug Overdose
+HBA3,GSM5298714,DLPFC,3,OUD,Female,White,48,23.75,6.16,7.1,45.7,Accidental,Combined Drug Overdose
+HBA4,GSM5298716,DLPFC,4,OUD,Male,White,40,21.083333,6.51,7.6,167.5,Accidental,Combined Drug Overdose
+HBA5,GSM5298718,DLPFC,5,OUD,Male,White,53,14.5,6.33,7.1,148.4,Accidental,Combined Drug Overdose
+HBA6,GSM5298719,DLPFC,6,OUD,Female,White,54,12.533333,6.88,8.8,24.1,Accidental,Fentanyl Overdose
+HBA7,GSM5298721,DLPFC,7,OUD,Male,White,46,12.55,6.55,8.5,79.5,Accidental,Heroin Overdose
+HBA8,GSM5298722,DLPFC,8,OUD,Female,Black or African-American,55,22.7,6.33,7.7,45.9,Accidental,Combined Drug Overdose
+HBA9,GSM5298724,DLPFC,9,OUD,Male,White,55,7.683333,6.5,7.8,23.2,Accidental,Combined Drug Overdose
+HBA10,GSM5298726,DLPFC,10,OUD,Female,White,59,15.066666,6.26,7.0,44.9,Accidental,Combined Drug Overdose
+HBA11,GSM5298727,DLPFC,11,OUD,Female,White,35,11.783333,6.49,9.1,111.4,Accidental,Combined Drug Overdose
+HBA12,GSM5298729,DLPFC,12,OUD,Male,White,42,18.483333,6.5,8.1,95.2,Accidental,Combined Drug Overdose
+HBA13,GSM5298731,DLPFC,13,OUD,Female,White,43,19.483333,6.29,7.6,176.5,Accidental,Combined Drug Overdose
+HBA14,GSM5298732,DLPFC,14,OUD,Male,White,41,16.283333,6.68,7.2,168.0,Accidental,Combined Drug Overdose
+HBA15,GSM5298734,DLPFC,15,OUD,Female,White,45,11.216666,6.32,7.1,71.0,Accidental,Combined Drug Overdose
+HBA16,GSM5298735,DLPFC,16,OUD,Male,White,44,19.9,6.63,7.5,107.1,Accidental,Combined Drug Overdose
+HBA17,GSM5298736,DLPFC,17,OUD,Female,White,49,23.366666,6.42,8.1,183.5,Accidental,Combined Drug Overdose
+HBA18,GSM5298737,DLPFC,18,OUD,Male,White,45,20.35,6.23,7.6,143.4,Accidental,Combined Drug Overdose
+HBA19,GSM5298738,DLPFC,19,OUD,Female,White,52,10.333333,6.51,8.4,196.8,Accidental,Combined Drug Overdose
+HBA20,GSM5298739,DLPFC,20,OUD,Male,White,58,7.583333,6.33,8.9,32.6,Accidental,Combined Drug Overdose
+HBA21,GSM5298740,DLPFC,21,CONT,Female,Black or African-American,39,13.53,6.84,8.2,63.9,Undetermined,Undetermined
+HBA22,GSM5298741,DLPFC,22,CONT,Male,Black or African-American,37,17.97,6.88,7.5,23.1,Natural,Cardiac Tamponade
+HBA23,GSM5298742,DLPFC,23,CONT,Female,Black or African-American,54,13.7,6.34,8.7,46.8,Natural,Cardiovascular Disease
+HBA24,GSM5298743,DLPFC,24,CONT,Male,Black or African-American,39,21.52,6.58,8.7,127.2,Natural,Pulmonary Embolism
+HBA25,GSM5298744,DLPFC,25,CONT,Male,White,54,20.97,6.54,9.0,182.7,Natural,Cardiovascular Disease
+HBA26,GSM5298745,DLPFC,26,CONT,Female,White,55,13.42,6.17,7.0,41.7,Natural,Cardiovascular Disease
+HBA27,GSM5298746,DLPFC,27,CONT,Male,White,46,11.7,6.85,8.6,97.0,Natural,Cardiovascular Disease
+HBA28,GSM5298747,DLPFC,28,CONT,Female,White,55,19.55,6.88,7.9,33.7,Natural,Coronary Artery Dissection
+HBA29,GSM5298748,DLPFC,29,CONT,Male,White,54,8.4,6.71,8.5,57.0,Natural,Cardiovascular Disease
+HBA30,GSM5298749,DLPFC,30,CONT,Female,Black or African-American,58,10.43,6.68,8.3,27.3,Natural,Cardiovascular Disease
+HBA31,GSM5298750,DLPFC,31,CONT,Female,White,23,8.53,6.95,7.8,197.2,Natural,Endocardial Fibroelastosis
+HBA32,GSM5298751,DLPFC,32,CONT,Male,White,42,14.6,6.7,8.3,30.1,Natural,Cardiac Tamponade
+HBA33,GSM5298752,DLPFC,33,CONT,Female,Black or African-American,43,14.1,7.0,7.0,267.4,Natural,Chronic Obstructive Pulmonary Disease
+HBA34,GSM5298753,DLPFC,34,CONT,Male,White,39,24.2,7.15,8.4,224.2,Natural,Cardiomyopathy
+HBA35,GSM5298754,DLPFC,35,CONT,Female,White,50,28.4,6.52,7.8,22.4,Natural,Subarachnoid Hemorrhage
+HBA36,GSM5298755,DLPFC,36,CONT,Male,White,40,23.42,6.28,7.9,20.0,Natural,Pulmonary Embolism
+HBA37,GSM5298756,DLPFC,37,CONT,Female,Black or African-American,53,13.1,6.14,7.1,165.8,Natural,Congestive Heart Failure
+HBA38,GSM5298757,DLPFC,38,CONT,Male,White,46,21.58,6.75,7.8,45.0,Accidental,Drowning
+HBA39,GSM5298758,DLPFC,39,CONT,Female,White,59,5.88,5.88,7.0,61.6,Accidental,Blunt Force Trauma
+HBA40,GSM5298759,DLPFC,40,CONT,Male,White,60,9.6,6.79,9.0,270.2,Accidental,Aspiration

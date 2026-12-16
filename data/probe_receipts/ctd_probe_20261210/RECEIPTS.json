@@ -1,0 +1,54 @@
+{
+ "retrieved_utc": "2026-12-10T01:19:44+00:00",
+ "requests": [
+  {
+   "tag": "chem_genes_buprenorphine",
+   "url": "https://ctdbase.org/tools/batchQuery.go?inputType=chem&inputTerms=D002047&report=genes_curated&format=csv&action=Download",
+   "http_status": 200,
+   "bytes": 2173,
+   "sha256": "d0d9b06065e141b9d8c7aa1477e845404a501a324a005eb9f88785bd7038edc8"
+  },
+  {
+   "tag": "chem_genes_fentanyl",
+   "url": "https://ctdbase.org/tools/batchQuery.go?inputType=chem&inputTerms=D005283&report=genes_curated&format=csv&action=Download",
+   "http_status": 200,
+   "bytes": 9399,
+   "sha256": "89e664f52e49cf38ba06974693fff594344d86ad7c1085e577292c09378a659f"
+  },
+  {
+   "tag": "chem_diseases_buprenorphine",
+   "url": "https://ctdbase.org/tools/batchQuery.go?inputType=chem&inputTerms=D002047&report=diseases_curated&format=csv&action=Download",
+   "http_status": 200,
+   "bytes": 9058,
+   "sha256": "cc3972b7c1c0340376df8cbe8558ea3a62f0404c7fa8bde787b4d9da199bdf34"
+  },
+  {
+   "tag": "chem_diseases_fentanyl",
+   "url": "https://ctdbase.org/tools/batchQuery.go?inputType=chem&inputTerms=D005283&report=diseases_curated&format=csv&action=Download",
+   "http_status": 200,
+   "bytes": 16075,
+   "sha256": "88307e8ef5a7c9a6db7a03297c3f6d7267cb7dd38453ea5233126d81b7c11eeb"
+  },
+  {
+   "tag": "chem_pathways_buprenorphine",
+   "url": "https://ctdbase.org/tools/batchQuery.go?inputType=chem&inputTerms=D002047&report=pathways_enriched&format=csv&action=Download",
+   "http_status": 200,
+   "bytes": 14917,
+   "sha256": "804af36283f1480bb9c7f2b28df74a2e0e66ea944f9833b596c93e26f928c487"
+  },
+  {
+   "tag": "chem_pathways_fentanyl",
+   "url": "https://ctdbase.org/tools/batchQuery.go?inputType=chem&inputTerms=D005283&report=pathways_enriched&format=csv&action=Download",
+   "http_status": 200,
+   "bytes": 22873,
+   "sha256": "157b78582d6a871d570e2bdca8b98cb9b7ff65c2d741f94c29be0feb234c81cb"
+  },
+  {
+   "tag": "gene_diseases",
+   "url": "https://ctdbase.org/tools/batchQuery.go?inputType=gene&inputTerms=OPRM1%7CGRK2%7CGRK6%7CGNB2%7COGFR%7CVGF%7CCHRNB2%7CADRA2C%7CCYP3A4%7CCYP2C8&report=diseases_curated&format=csv&action=Download",
+   "http_status": 200,
+   "bytes": 7855,
+   "sha256": "b549ab69ccdd4d2234615f66e4ea9e829160c07353da79d8eb548622a1e22acd"
+  }
+ ]
+}

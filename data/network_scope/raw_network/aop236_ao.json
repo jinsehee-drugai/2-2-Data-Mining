@@ -1,0 +1,4 @@
+
+{ "head": { "link": [], "vars": ["t"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "t": { "type": "literal", "value": "Anti-depressant Activity" }} ] } }

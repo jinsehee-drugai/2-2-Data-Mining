@@ -1,0 +1,252 @@
+[
+ {
+  "ingd_code_1": "I004202",
+  "ingd_name_1": "아미오다론",
+  "ingd_ename_1": "Amiodarone",
+  "ingd_code_2": "I006008",
+  "ingd_name_2": "펜타닐",
+  "ingd_ename_2": "Fentanyl",
+  "severity": "01",
+  "diname": "Antiarrhythmic Agents(Amiodarone)/Opioid Analgesics(Fentanyl)"
+ },
+ {
+  "ingd_code_1": "I004203",
+  "ingd_name_1": "아미오다론염산염",
+  "ingd_ename_1": "Amiodarone Hydrochloride",
+  "ingd_code_2": "I006008",
+  "ingd_name_2": "펜타닐",
+  "ingd_ename_2": "Fentanyl",
+  "severity": "01",
+  "diname": "Antiarrhythmic Agents(Amiodarone)/Opioid Analgesics(Fentanyl)"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I004363",
+  "ingd_name_2": "아타자나비어황산염",
+  "ingd_ename_2": "Atazanavir Sulfate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I004695",
+  "ingd_name_2": "시메티딘",
+  "ingd_ename_2": "Cimetidine",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Histamine H₂ Antagonists(Cimetidine)"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I004696",
+  "ingd_name_2": "시메티딘염산염",
+  "ingd_ename_2": "Cimetidine Hydrochloride",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Histamine H₂ Antagonists(Cimetidine)"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I012137",
+  "ingd_name_2": "다루나비르에탄올레이트",
+  "ingd_ename_2": "Darunavir Ethanolate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I001520",
+  "ingd_name_2": "플루코나졸",
+  "ingd_ename_2": "Fluconazole",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Azole Antifungal Agents"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I001605",
+  "ingd_name_2": "포스암프레나버칼슘",
+  "ingd_ename_2": "Fosamprenavir Calcium",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I004913",
+  "ingd_name_2": "인디나버황산염",
+  "ingd_ename_2": "Indinavir Sulfate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I005051",
+  "ingd_name_2": "이트라코나졸",
+  "ingd_ename_2": "Itraconazole",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Azole Antifungal Agents"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I005080",
+  "ingd_name_2": "케토코나졸",
+  "ingd_ename_2": "Ketoconazole",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Azole Antifungal Agents"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I002494",
+  "ingd_name_2": "넬피나비르메실산염",
+  "ingd_ename_2": "Nelfinavir Mesilate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I003537",
+  "ingd_name_2": "리파부틴",
+  "ingd_ename_2": "Rifabutin",
+  "severity": "02",
+  "diname": "Opioid Analgesics(Fentanyl)/Rifamycins"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I003538",
+  "ingd_name_2": "리팜피신",
+  "ingd_ename_2": "Rifampicin",
+  "severity": "02",
+  "diname": "Opioid Analgesics(Fentanyl)/Rifamycins"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I003540",
+  "ingd_name_2": "리파펜틴",
+  "ingd_ename_2": "Rifapentine",
+  "severity": "02",
+  "diname": "Opioid Analgesics(Fentanyl)/Rifamycins"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I003557",
+  "ingd_name_2": "리토나버",
+  "ingd_ename_2": "Ritonavir",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I003640",
+  "ingd_name_2": "사퀴나버",
+  "ingd_ename_2": "Saquinavir",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I003641",
+  "ingd_name_2": "사퀴나버메실산염",
+  "ingd_ename_2": "Saquinavir Mesylate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I005513",
+  "ingd_name_2": "티프라나비어",
+  "ingd_ename_2": "Tipranavir",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I006008",
+  "ingd_name_1": "펜타닐",
+  "ingd_ename_1": "Fentanyl",
+  "ingd_code_2": "I005813",
+  "ingd_name_2": "보리코나졸",
+  "ingd_ename_2": "Voriconazole",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Azole Antifungal Agents"
+ },
+ {
+  "ingd_code_1": "I002202",
+  "ingd_name_1": "메토헥시탈",
+  "ingd_ename_1": "Methohexital",
+  "ingd_code_2": "I006008",
+  "ingd_name_2": "펜타닐",
+  "ingd_ename_2": "Fentanyl",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ },
+ {
+  "ingd_code_1": "I002203",
+  "ingd_name_1": "소듐메토헥시탈",
+  "ingd_ename_1": "Methohexital Sodium",
+  "ingd_code_2": "I006008",
+  "ingd_name_2": "펜타닐",
+  "ingd_ename_2": "Fentanyl",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ },
+ {
+  "ingd_code_1": "I005417",
+  "ingd_name_1": "티아밀랄나트륨",
+  "ingd_ename_1": "Thiamylal Sodium",
+  "ingd_code_2": "I006008",
+  "ingd_name_2": "펜타닐",
+  "ingd_ename_2": "Fentanyl",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ },
+ {
+  "ingd_code_1": "I009822",
+  "ingd_name_1": "치오펜탈",
+  "ingd_ename_1": "Thiopental",
+  "ingd_code_2": "I006008",
+  "ingd_name_2": "펜타닐",
+  "ingd_ename_2": "Fentanyl",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ },
+ {
+  "ingd_code_1": "I005430",
+  "ingd_name_1": "티오펜탈나트륨",
+  "ingd_ename_1": "Thiopental Sodium",
+  "ingd_code_2": "I006008",
+  "ingd_name_2": "펜타닐",
+  "ingd_ename_2": "Fentanyl",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ }
+]

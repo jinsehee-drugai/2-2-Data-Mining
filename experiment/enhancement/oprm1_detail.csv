@@ -1,0 +1,15 @@
+partner,network,returned,score,nscore,fscore,pscore,ascore,escore,dscore,tscore
+OGFR,functional,1,0.94,0.0,0.0,0.0,0.0,0.0,0.9,0.434
+OGFR,physical,1,0.9,0.0,0.0,0.0,0.0,0.0,0.9,0.0
+VGF,functional,0,,,,,,,,
+VGF,physical,0,,,,,,,,
+CHRNB2,functional,1,0.429,0.0,0.0,0.0,0.089,0.0,0.0,0.399
+CHRNB2,physical,0,,,,,,,,
+ADRA2C,functional,1,0.165,0.0,0.0,0.0,0.0,0.0,0.0,0.165
+ADRA2C,physical,0,,,,,,,,
+GNB2,functional,1,0.687,0.0,0.0,0.0,0.0,0.096,0.65,0.091
+GNB2,physical,1,0.5,0.0,0.0,0.0,0.0,0.0,0.5,0.0
+GRK2,functional,1,0.96,0.0,0.0,0.0,0.0,0.28,0.9,0.494
+GRK2,physical,0,,,,,,,,
+GRK6,functional,1,0.945,0.0,0.0,0.0,0.0,0.0,0.9,0.476
+GRK6,physical,0,,,,,,,,

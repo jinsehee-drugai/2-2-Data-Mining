@@ -1,0 +1,21 @@
+gene,pathway,present,entry_ids,grouped_entry,entry_gene_ids
+OPRM1,hsa04080,1,125,1,hsa:11054 hsa:4985 hsa:4986 hsa:4987 hsa:4988 hsa:79627
+OPRM1,hsa05032,1,53;78;95;182;271,0,hsa:4988 || hsa:4988 || hsa:4988 || hsa:4988 || hsa:4988
+OGFR,hsa04080,1,125,1,hsa:11054 hsa:4985 hsa:4986 hsa:4987 hsa:4988 hsa:79627
+OGFR,hsa05032,0,,0,
+VGF,hsa04080,1,312,0,hsa:7425
+VGF,hsa05032,0,,0,
+CHRNB2,hsa04080,1,242,1,hsa:1134 hsa:1135 hsa:1136 hsa:1137 hsa:1138 hsa:1139 hsa:1140 hsa:1141 hsa:1142 hsa:1143 hsa:1144 hsa:1145 hsa:1146 hsa:55584 hsa:57053 hsa:8973 hsa:89832
+CHRNB2,hsa05032,0,,0,
+ADRA2C,hsa04080,1,143,1,hsa:146 hsa:147 hsa:148 hsa:150 hsa:151 hsa:152 hsa:153 hsa:154 hsa:155
+ADRA2C,hsa05032,0,,0,
+GNB2,hsa04080,0,,0,
+GNB2,hsa05032,1,167;280;333;336;339;342;345,1,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235 || hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235 || hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235 || hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235 || hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235 || hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235 || hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235
+GRK2,hsa04080,0,,0,
+GRK2,hsa05032,1,379,1,hsa:156 hsa:157 hsa:2868 hsa:2869 hsa:2870
+GRK6,hsa04080,0,,0,
+GRK6,hsa05032,1,379,1,hsa:156 hsa:157 hsa:2868 hsa:2869 hsa:2870
+CYP3A4,hsa04080,0,,0,
+CYP3A4,hsa05032,0,,0,
+CYP2C8,hsa04080,0,,0,
+CYP2C8,hsa05032,0,,0,

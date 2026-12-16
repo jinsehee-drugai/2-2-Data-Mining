@@ -1,0 +1,39 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:20.356922+00:00",
+  "url": "https://reactome.org/ContentService/data/query/213172",
+  "status": 200,
+  "body": {
+    "dbId": 213172,
+    "displayName": "monooxygenase activity of Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+    "activity": {
+      "dbId": 9021,
+      "displayName": "monooxygenase activity",
+      "accession": "0004497",
+      "databaseName": "GO",
+      "definition": "\"Catalysis of the incorporation of one atom of molecular oxygen (O2) into the substrate and the reduction of the other atom of O2 to water.\" [PMID:1444267]",
+      "name": "monooxygenase activity",
+      "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0004497",
+      "className": "GO_MolecularFunction",
+      "schemaClass": "GO_MolecularFunction"
+    },
+    "physicalEntity": {
+      "dbId": 3229233,
+      "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+      "stId": "R-HSA-3229233",
+      "stIdVersion": "R-HSA-3229233.1",
+      "maxDepth": 2,
+      "name": [
+        "Cytochrome P450 (CYPIIIA4 based)"
+      ],
+      "speciesName": "Homo sapiens",
+      "catalystActivities": [
+        213172
+      ],
+      "className": "Set",
+      "inDisease": false,
+      "schemaClass": "CandidateSet"
+    },
+    "className": "CatalystActivity",
+    "schemaClass": "CatalystActivity"
+  }
+}

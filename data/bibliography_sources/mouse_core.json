@@ -1,0 +1,346 @@
+{
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.7554%2FeLife.52694&format=json&resultType=core",
+  "response": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "DOI:10.7554/eLife.52694",
+      "resultType": "core",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "32073401",
+          "source": "MED",
+          "pmid": "32073401",
+          "pmcid": "PMC7077984",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC7077984"
+            ]
+          },
+          "doi": "10.7554/elife.52694",
+          "title": "Opioids depress breathing through two small brainstem sites.",
+          "authorString": "Bachmutsky I, Wei XP, Kish E, Yackle K.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Bachmutsky I",
+                "lastName": "Bachmutsky",
+                "firstName": "Iris",
+                "initials": "I",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Physiology, University of California-San Francisco, San Francisco, United States."
+                    },
+                    {
+                      "affiliation": "Neuroscience Graduate Program, University of California-San Francisco, San Francisco, United States."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Wei XP",
+                "lastName": "Wei",
+                "firstName": "Xin Paul",
+                "initials": "XP",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Physiology, University of California-San Francisco, San Francisco, United States."
+                    },
+                    {
+                      "affiliation": "Biomedical Sciences Graduate Program, University of California-San Francisco, San Francisco, United States."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Kish E",
+                "lastName": "Kish",
+                "firstName": "Eszter",
+                "initials": "E",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Physiology, University of California-San Francisco, San Francisco, United States."
+                    },
+                    {
+                      "affiliation": "Neuroscience Graduate Program, University of California-San Francisco, San Francisco, United States."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Yackle K",
+                "lastName": "Yackle",
+                "firstName": "Kevin",
+                "initials": "K",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-1870-2759"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Physiology, University of California-San Francisco, San Francisco, United States."
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0003-1870-2759"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "supporting_data",
+              "recommended_reviews",
+              "related_data"
+            ]
+          },
+          "journalInfo": {
+            "volume": "9",
+            "journalIssueId": 2907566,
+            "dateOfPublication": "2020 Feb",
+            "monthOfPublication": 2,
+            "yearOfPublication": 2020,
+            "journal": {
+              "medlineAbbreviation": "Elife",
+              "title": "eLife",
+              "essn": "2050-084X",
+              "issn": "2050-084X",
+              "isoabbreviation": "Elife",
+              "nlmid": "101579614"
+            },
+            "printPublicationDate": "2020-02-01"
+          },
+          "pubYear": "2020",
+          "pageInfo": "e52694",
+          "abstractText": "The rates of opioid overdose in the United States quadrupled between 1999 and 2017, reaching a staggering 130 deaths per day. This health epidemic demands innovative solutions that require uncovering the key brain areas and cell types mediating the cause of overdose- opioid-induced respiratory depression. Here, we identify two primary changes to murine breathing after administering opioids. These changes implicate the brainstem's breathing circuitry which we confirm by locally eliminating the µ-Opioid receptor. We find the critical brain site is the preBötzinger Complex, where the breathing rhythm originates, and use genetic tools to reveal that just 70-140 neurons in this region are responsible for its sensitivity to opioids. Future characterization of these neurons may lead to novel therapies that prevent respiratory depression while sparing analgesia.",
+          "affiliation": "Department of Physiology, University of California-San Francisco, San Francisco, United States.",
+          "publicationStatus": "epublish",
+          "language": "eng",
+          "pubModel": "Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "research-article",
+              "Journal Article",
+              "Research Support, N.I.H., Extramural"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIH HHS",
+                "acronym": "OD",
+                "grantId": "DP5 OD023116",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIH Office of the Director",
+                "grantId": "DP5-OD023116",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIGMS NIH HHS",
+                "acronym": "GM",
+                "grantId": "T32 GM007618",
+                "orderIn": 0
+              },
+              {
+                "agency": "University of California, San Francisco",
+                "grantId": "Program for Breakthrough Biomedical Research",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Brain Stem",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PH",
+                      "qualifierName": "physiology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Animals"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Mice"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Respiratory Insufficiency",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "CI",
+                      "qualifierName": "chemically induced"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "AE",
+                      "qualifierName": "adverse effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Plethysmography, Whole Body"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Respiration",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "keywordList": {
+            "keyword": [
+              "Mouse",
+              "Medicine",
+              "Neuroscience",
+              "Breathing",
+              "Central Pattern Generator",
+              "Prebötzinger Complex",
+              "Human Biology",
+              "Opioid Respiratory Depression"
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.7554/eLife.52694"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC7077984"
+              },
+              {
+                "availability": "Open access",
+                "availabilityCode": "OA",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC7077984?pdf=render"
+              }
+            ]
+          },
+          "commentCorrectionList": {
+            "commentCorrection": [
+              {
+                "source": "PPR",
+                "id": "PPR98957",
+                "type": "Preprint in",
+                "note": "CrossRef Pre-print loader",
+                "orderIn": 10002
+              }
+            ]
+          },
+          "isOpenAccess": "Y",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 128,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "Y",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "license": "cc by",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "Y",
+          "tmAccessionTypeList": {
+            "accessionType": [
+              "gen",
+              "doi"
+            ]
+          },
+          "dateOfCompletion": "2021-04-26",
+          "dateOfCreation": "2020-02-20",
+          "dateOfRevision": "2021-10-10",
+          "electronicPublicationDate": "2020-02-19",
+          "firstPublicationDate": "2020-02-19",
+          "firstIndexDate": "2020-02-20",
+          "fullTextReceivedDate": "2025-02-03",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

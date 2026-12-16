@@ -1,0 +1,104 @@
+{
+ "note": "재조회 2026-12-15. 제출 꾸러미 밖 폴더. KPIC 짝 0건, 식약처 1·2·3·0·0건이 2026-12-11 기록과 일치.",
+ "receipts": [
+  {
+   "tag": "식약처 DUR 병용금기 검색 부프레노르핀",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01?searchTypeCode=A&searchName=부프레노르핀",
+   "file": "raw/mfds_부프레노르핀.html",
+   "bytes": 93459,
+   "sha256": "9c8bc20588b15c1573d46e26792be3a2a3778d20fffb8fd9e0fd8bdd9ea6f006",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "총 1건 (2026-12-15 재조회, 2026-12-11 기록과 동일)"
+  },
+  {
+   "tag": "식약처 DUR 병용금기 검색 펜타닐",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01?searchTypeCode=A&searchName=펜타닐",
+   "file": "raw/mfds_펜타닐.html",
+   "bytes": 95399,
+   "sha256": "8d862ba972a5e95584fbf0241e941096b0e4b4722e5d13feed9e2711862491db",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "총 2건 (2026-12-15 재조회, 2026-12-11 기록과 동일)"
+  },
+  {
+   "tag": "식약처 DUR 병용금기 검색 모르핀",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01?searchTypeCode=A&searchName=모르핀",
+   "file": "raw/mfds_모르핀.html",
+   "bytes": 97383,
+   "sha256": "dd08947d51e623e8e193a50ecf9559f9b46b86a4652dcf2b402c99d20879b4fe",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "총 3건 (2026-12-15 재조회, 2026-12-11 기록과 동일)"
+  },
+  {
+   "tag": "식약처 DUR 병용금기 검색 날부핀",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01?searchTypeCode=A&searchName=날부핀",
+   "file": "raw/mfds_날부핀.html",
+   "bytes": 89707,
+   "sha256": "45612d70b32777d90daaaa690156ce4f2459afb6b99c2d5ebeca8f3cbab94bf1",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "총 0건 (2026-12-15 재조회, 2026-12-11 기록과 동일)"
+  },
+  {
+   "tag": "식약처 DUR 병용금기 검색 펜타조신",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01?searchTypeCode=A&searchName=펜타조신",
+   "file": "raw/mfds_펜타조신.html",
+   "bytes": 89710,
+   "sha256": "094e5bf1569a5564a0d2a9828845317593b16f6dccd9909696620d841c8ad4c2",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "총 0건 (2026-12-15 재조회, 2026-12-11 기록과 동일)"
+  },
+  {
+   "tag": "식약처 DUR 병용금기 전체 목록",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01?searchTypeCode=A",
+   "file": "raw/mfds_all.html",
+   "bytes": 112275,
+   "sha256": "be77a2ac34a58ffa44c337894b9739fcffd933abf9f6981adbcd851b8aa766b6",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "화면 표시 총 1,761건 (2026-12-11 정리 글의 4,930건과 숫자가 다름: 확인 필요)"
+  },
+  {
+   "tag": "식약처 상세 부프레노르핀-모르핀",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBAJ01/getInfo?searchName=부프레노르핀&searchTypeCode=A&durSeq=161&typeCode=A&ingrCode=D000017",
+   "file": "raw/mfds_detail_durSeq161.html",
+   "bytes": 87485,
+   "sha256": "d749fabf3a7f5293e9c0034bb648294c2a318e181f8115e61ef7c8ad8577ccf8",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "내용·비고 비어 있음, 고시일자 칸 없음"
+  },
+  {
+   "tag": "KPIC 상호작용 DB 성분 확인",
+   "url": "https://www.health.kr/api/drugInteraction?mode=byingd&codes=I005949,I006008",
+   "file": "raw/kpic_byingd_pair.json",
+   "bytes": 226,
+   "sha256": "cf8b94aef27ffde88eda5ef5ceadea990299e70e5790dd35f33444794333efe1",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "부프레노르핀 I005949, 펜타닐 I006008"
+  },
+  {
+   "tag": "KPIC 상호작용 DB 짝 조회",
+   "url": "https://www.health.kr/api/drugInteraction?mode=result&codes=I005949,I006008",
+   "file": "raw/kpic_pair_result.json",
+   "bytes": 2,
+   "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "빈 목록 [] = 총 0건 (화면: 해당 정보가 없습니다)"
+  },
+  {
+   "tag": "KPIC 부프레노르핀 단독 조회(요약본)",
+   "url": "https://www.health.kr/api/drugInteraction?mode=result&codes=I005949",
+   "file": "raw/kpic_bup_all_slim.json",
+   "bytes": 12864,
+   "sha256": "280c384f194d0a1c2e2dbe8f03d406fdc836f2ca834af71c854e86d923c17659",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "43건. 효과·기전·관리·참고문헌 문장은 저작권 고지 때문에 저장하지 않음"
+  },
+  {
+   "tag": "KPIC 펜타닐 단독 조회(요약본)",
+   "url": "https://www.health.kr/api/drugInteraction?mode=result&codes=I006008",
+   "file": "raw/kpic_fent_all_slim.json",
+   "bytes": 7162,
+   "sha256": "e92ab94afc64ac98b3de3628ce98b9a8c64f3cc9f9b847af1a4718af9e06f864",
+   "retrieved_utc_approx": "2026-12-14",
+   "note": "25건. 위와 같음"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:21.955371+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-3229233",
+  "status": 200,
+  "body": {
+    "dbId": 3229233,
+    "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+    "stId": "R-HSA-3229233",
+    "stIdVersion": "R-HSA-3229233.1",
+    "maxDepth": 2,
+    "name": [
+      "Cytochrome P450 (CYPIIIA4 based)"
+    ],
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 12045,
+        "displayName": "endoplasmic reticulum membrane",
+        "accession": "0005789",
+        "databaseName": "GO",
+        "definition": "\"The lipid bilayer surrounding the endoplasmic reticulum.\" [GOC:mah]",
+        "name": "endoplasmic reticulum membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005789",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "inferredTo": [
+      {
+        "dbId": 10025212,
+        "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "stId": "R-MMU-3229233",
+        "stIdVersion": "R-MMU-3229233.1",
+        "maxDepth": 3,
+        "name": [
+          "Cytochrome P450 (CYPIIIA4 based)"
+        ],
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          3229233
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10151767,
+        "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "stId": "R-RNO-3229233",
+        "stIdVersion": "R-RNO-3229233.1",
+        "maxDepth": 3,
+        "name": [
+          "Cytochrome P450 (CYPIIIA4 based)"
+        ],
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          3229233
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10284335,
+        "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "stId": "R-CFA-3229233",
+        "stIdVersion": "R-CFA-3229233.1",
+        "maxDepth": 3,
+        "name": [
+          "Cytochrome P450 (CYPIIIA4 based)"
+        ],
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          3229233
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10392002,
+        "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "stId": "R-BTA-3229233",
+        "stIdVersion": "R-BTA-3229233.1",
+        "maxDepth": 3,
+        "name": [
+          "Cytochrome P450 (CYPIIIA4 based)"
+        ],
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          3229233
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10507257,
+        "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "stId": "R-SSC-3229233",
+        "stIdVersion": "R-SSC-3229233.1",
+        "maxDepth": 3,
+        "name": [
+          "Cytochrome P450 (CYPIIIA4 based)"
+        ],
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          3229233
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10616325,
+        "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "stId": "R-DRE-3229233",
+        "stIdVersion": "R-DRE-3229233.1",
+        "maxDepth": 3,
+        "name": [
+          "Cytochrome P450 (CYPIIIA4 based)"
+        ],
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          3229233
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10706618,
+        "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "stId": "R-XTR-3229233",
+        "stIdVersion": "R-XTR-3229233.1",
+        "maxDepth": 3,
+        "name": [
+          "Cytochrome P450 (CYPIIIA4 based)"
+        ],
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          3229233
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10790694,
+        "displayName": "Cytochrome P450 (CYPIIIA4 based) [endoplasmic reticulum membrane]",
+        "stId": "R-GGA-3229233",
+        "stIdVersion": "R-GGA-3229233.1",
+        "maxDepth": 2,
+        "name": [
+          "Cytochrome P450 (CYPIIIA4 based)"
+        ],
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          3229233
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 2858999,
+        "displayName": "http://wiki.reactome.org/index.php/Catalyst_Sequence_Similarity_Project",
+        "title": "Catalyst Sequence Similarity Project",
+        "uniformResourceLocator": "http://wiki.reactome.org/index.php/Catalyst_Sequence_Similarity_Project",
+        "className": "URL",
+        "schemaClass": "URL"
+      }
+    ],
+    "summation": [
+      {
+        "dbId": 2858995,
+        "displayName": "This CandidateSet contains sequences identified by William P...",
+        "text": "This CandidateSet contains sequences identified by William Pearson's analysis of Reactome catalyst entities. Catalyst entity sequences were used to identify analagous sequences that shared overall homology and active site homology. Sequences in this Candidate set were identified in an April 24, 2012 analysis. Further candidates were identified by Ralf Stephan in a July 15, 2023 analysis.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "hasMember": [
+      {
+        "dbId": 52639,
+        "displayName": "CYP3A4 [endoplasmic reticulum membrane]",
+        "stId": "R-HSA-52639",
+        "stIdVersion": "R-HSA-52639.1",
+        "maxDepth": 1,
+        "name": [
+          "CYP3A4",
+          "Cytochrome P450 3A4 ",
+          "Quinine 3-monooxygenase",
+          "CYPIIIA4",
+          "Nifedipine oxidase",
+          "NF-25",
+          "P450-PCN1"
+        ],
+        "speciesName": "Homo sapiens",
+        "memberOf": [
+          3229233
+        ],
+        "endCoordinate": 503,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "hasCandidate": [
+      {
+        "dbId": 211030,
+        "displayName": "CYP3A7 [endoplasmic reticulum membrane]",
+        "stId": "R-HSA-211030",
+        "stIdVersion": "R-HSA-211030.1",
+        "maxDepth": 1,
+        "name": [
+          "CYP3A7",
+          "Cytochrome P450 3A7",
+          "CP37_HUMAN"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          3229233
+        ],
+        "endCoordinate": 503,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 211020,
+        "displayName": "CYP3A5 [endoplasmic reticulum membrane]",
+        "stId": "R-HSA-211020",
+        "stIdVersion": "R-HSA-211020.1",
+        "maxDepth": 1,
+        "name": [
+          "CYP3A5",
+          "Cytochrome P450 3A5",
+          "CP35_HUMAN"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          3229233
+        ],
+        "endCoordinate": 502,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 2980797,
+        "displayName": "CYP3A43 [endoplasmic reticulum membrane]",
+        "stId": "R-HSA-2980797",
+        "stIdVersion": "R-HSA-2980797.1",
+        "maxDepth": 1,
+        "name": [
+          "CYP3A43",
+          "Cytochrome P450 3A43",
+          "CP343_HUMAN"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          3229233
+        ],
+        "endCoordinate": 503,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      }
+    ],
+    "className": "Set",
+    "inDisease": false,
+    "schemaClass": "CandidateSet"
+  }
+}

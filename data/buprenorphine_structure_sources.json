@@ -1,0 +1,65 @@
+{
+  "sources": {
+    "pubchem_structures": {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/644073,9848990/property/SMILES,InChI,InChIKey,MolecularFormula,IUPACName/JSON",
+      "retrieved_utc": "2026-11-06T13:44:08.702569+00:00"
+    },
+    "chembl_candidate": {
+      "url": "https://www.ebi.ac.uk/chembl/api/data/molecule/CHEMBL511142.json",
+      "retrieved_utc": "2026-11-06T13:44:10.253369+00:00"
+    },
+    "candidate_key_lookup": {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/inchikey/RMRJXGBAOAMLHD-CTAPUXPBSA-N/cids/JSON",
+      "retrieved_utc": "2026-11-06T13:44:10.859075+00:00"
+    },
+    "class_key_lookup": {
+      "url": "https://www.ebi.ac.uk/chembl/api/data/molecule.json?molecule_structures__standard_inchi_key=RMRJXGBAOAMLHD-IHFGGWKQSA-N",
+      "retrieved_utc": "2026-11-06T13:44:12.136247+00:00"
+    },
+    "old_id_lookup": {
+      "url": "https://www.ebi.ac.uk/chembl/api/data/chembl_id_lookup/CHEMBL560511.json",
+      "retrieved_utc": "2026-11-06T13:44:13.243529+00:00"
+    },
+    "release": {
+      "url": "https://www.ebi.ac.uk/chembl/api/data/status.json",
+      "retrieved_utc": "2026-11-06T13:44:16.344824+00:00"
+    }
+  },
+  "pubchem": [
+    {
+      "CID": 644073,
+      "MolecularFormula": "C29H41NO4",
+      "SMILES": "C[C@]([C@H]1C[C@@]23CC[C@@]1([C@H]4[C@@]25CCN([C@@H]3CC6=C5C(=C(C=C6)O)O4)CC7CC7)OC)(C(C)(C)C)O",
+      "InChI": "InChI=1S/C29H41NO4/c1-25(2,3)26(4,32)20-15-27-10-11-29(20,33-5)24-28(27)12-13-30(16-17-6-7-17)21(27)14-18-8-9-19(31)23(34-24)22(18)28/h8-9,17,20-21,24,31-32H,6-7,10-16H2,1-5H3/t20-,21-,24-,26+,27-,28+,29-/m1/s1",
+      "InChIKey": "RMRJXGBAOAMLHD-IHFGGWKQSA-N",
+      "IUPACName": "(1S,2S,6R,14R,15R,16R)-5-(cyclopropylmethyl)-16-[(2S)-2-hydroxy-3,3-dimethylbutan-2-yl]-15-methoxy-13-oxa-5-azahexacyclo[13.2.2.12,8.01,6.02,14.012,20]icosa-8(20),9,11-trien-11-ol"
+    },
+    {
+      "CID": 9848990,
+      "MolecularFormula": "C29H41NO4",
+      "SMILES": "C[C@]([C@H]1C[C@@]23CC[C@]1([C@H]4[C@@]25CCN([C@@H]3CC6=C5C(=C(C=C6)O)O4)CC7CC7)OC)(C(C)(C)C)O",
+      "InChI": "InChI=1S/C29H41NO4/c1-25(2,3)26(4,32)20-15-27-10-11-29(20,33-5)24-28(27)12-13-30(16-17-6-7-17)21(27)14-18-8-9-19(31)23(34-24)22(18)28/h8-9,17,20-21,24,31-32H,6-7,10-16H2,1-5H3/t20-,21-,24-,26+,27-,28+,29+/m1/s1",
+      "InChIKey": "RMRJXGBAOAMLHD-CTAPUXPBSA-N",
+      "IUPACName": "(1S,2S,6R,14R,15S,16R)-5-(cyclopropylmethyl)-16-[(2S)-2-hydroxy-3,3-dimethylbutan-2-yl]-15-methoxy-13-oxa-5-azahexacyclo[13.2.2.12,8.01,6.02,14.012,20]icosa-8(20),9,11-trien-11-ol"
+    }
+  ],
+  "chembl": {
+    "id": "CHEMBL511142",
+    "pref_name": "BUPRENORPHINE",
+    "smiles": "CO[C@@]12CC[C@@]3(C[C@@H]1[C@](C)(O)C(C)(C)C)[C@H]1Cc4ccc(O)c5c4[C@@]3(CCN1CC1CC1)[C@H]2O5",
+    "inchi": "InChI=1S/C29H41NO4/c1-25(2,3)26(4,32)20-15-27-10-11-29(20,33-5)24-28(27)12-13-30(16-17-6-7-17)21(27)14-18-8-9-19(31)23(34-24)22(18)28/h8-9,17,20-21,24,31-32H,6-7,10-16H2,1-5H3/t20-,21-,24-,26+,27-,28+,29+/m1/s1",
+    "key": "RMRJXGBAOAMLHD-CTAPUXPBSA-N"
+  },
+  "reverse_pubchem_cids": [
+    9848990
+  ],
+  "exact_class_key_total": 0,
+  "old_chembl_id": {
+    "chembl_id": "CHEMBL560511",
+    "entity_type": "COMPOUND",
+    "last_active": 28,
+    "resource_url": "/chembl/api/data/molecule/CHEMBL560511",
+    "status": "INACTIVE"
+  },
+  "chembl_release": "ChEMBL_37"
+}

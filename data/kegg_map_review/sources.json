@@ -1,0 +1,21 @@
+{
+  "retrieved_utc": "2026-11-15T14:16:12.829884+00:00",
+  "files": {
+    "hsa04080.png": {
+      "url": "https://rest.kegg.jp/get/hsa04080/image",
+      "sha256": "8103c23e4e28e895bc2484bf2687a8d804c914a2bc13d4ebb1ec65aea8cdeb35"
+    },
+    "hsa04080.xml": {
+      "url": "https://rest.kegg.jp/get/hsa04080/kgml",
+      "sha256": "3e546ee78ca229090c4ca8421358e0a5b201bf8a24bf01634200fcffd16507ee"
+    },
+    "hsa05032.png": {
+      "url": "https://rest.kegg.jp/get/hsa05032/image",
+      "sha256": "4866e61f2aa3f4f5ddd27806a64531ef244a85b7a3d115de55613e8602ed9854"
+    },
+    "hsa05032.xml": {
+      "url": "https://rest.kegg.jp/get/hsa05032/kgml",
+      "sha256": "d70dbcb30b495c10db4e197e21bb8cf8c451e4c70a19ded3124d65daa672adf7"
+    }
+  }
+}

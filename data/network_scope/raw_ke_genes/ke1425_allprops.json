@@ -1,0 +1,19 @@
+
+{ "head": { "link": [], "vars": ["p", "o"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "p": { "type": "uri", "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" }	, "o": { "type": "uri", "value": "http://aopkb.org/aop_ontology#KeyEvent" }},
+    { "p": { "type": "uri", "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" }	, "o": { "type": "uri", "value": "http://purl.obolibrary.org/obo/AOPO_0000105" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/terms/created" }	, "o": { "type": "typed-literal", "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "value": "2017-06-08T12:02:02" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/terms/modified" }	, "o": { "type": "typed-literal", "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "value": "2017-06-08T12:02:02" }},
+    { "p": { "type": "uri", "value": "http://www.w3.org/2000/01/rdf-schema#label" }	, "o": { "type": "literal", "value": "KE 1425" }},
+    { "p": { "type": "uri", "value": "http://www.w3.org/2000/01/rdf-schema#seeAlso" }	, "o": { "type": "uri", "value": "https://identifiers.org/aop.events/1425" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/elements/1.1/identifier" }	, "o": { "type": "uri", "value": "https://identifiers.org/aop.events/1425" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/elements/1.1/source" }	, "o": { "type": "literal", "value": "AOPWiki" }},
+    { "p": { "type": "uri", "value": "http://aopkb.org/aop_ontology#has_biological_organization_level" }	, "o": { "type": "uri", "value": "http://purl.obolibrary.org/obo/AOPO_0300018" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/elements/1.1/title" }	, "o": { "type": "literal", "value": "Mu Opioid Receptor Agonism" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/terms/alternative" }	, "o": { "type": "literal", "value": "Mu Opioid Receptor Agonism" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/terms/isPartOf" }	, "o": { "type": "uri", "value": "https://identifiers.org/aop/233" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/terms/isPartOf" }	, "o": { "type": "uri", "value": "https://identifiers.org/aop/234" }},
+    { "p": { "type": "uri", "value": "http://xmlns.com/foaf/0.1/page" }	, "o": { "type": "uri", "value": "https://identifiers.org/aop.events/1425" }},
+    { "p": { "type": "uri", "value": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25664" }	, "o": { "type": "literal", "value": "Molecular" }},
+    { "p": { "type": "uri", "value": "http://purl.obolibrary.org/obo/AOPO_0100065" }	, "o": { "type": "uri", "value": "http://purl.obolibrary.org/obo/AOPO_0300018" }} ] } }

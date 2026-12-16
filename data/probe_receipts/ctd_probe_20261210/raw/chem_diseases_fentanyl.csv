@@ -1,0 +1,101 @@
+# Input,ChemicalName,ChemicalID,CasRN,DiseaseName,DiseaseID,DiseaseCategories,OmimIDs,PubMedIDs,DirectEvidence
+d005283,Fentanyl,D005283,437-38-7,"Acidosis, Respiratory",MESH:D000142,Metabolic disease|Respiratory tract disease,,2499224,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Acute Lung Injury,MESH:D055371,Respiratory tract disease,,42405552,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Amnesia,MESH:D000647,Mental disorder|Nervous system disease|Signs and symptoms,,5131458,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Anaphylaxis,MESH:D000707,Immune system disease,,17400983,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Apnea,MESH:D001049,Respiratory tract disease|Signs and symptoms,,15765343|16764215|16987347|1742831|19461299|19904081|2122773|4025853|4057297|526383|7645789|8466061|8986972,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Atrial Fibrillation,MESH:D001281,Cardiovascular disease|Pathology (process),,18980425,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Atrioventricular Block,MESH:D054537,Cardiovascular disease|Pathology (process),,7629934,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Bradycardia,MESH:D001919,Cardiovascular disease|Pathology (process),,10481417|11581460|14984867|1678901|17697771|18544179|1989731|2131881|2892519|3149155|481612|5131458|564641|7189340|7629934|7943823|8059057|8130053|9037435|9223206|9952103,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Brain Diseases,MESH:D001927,Nervous system disease,,17585604,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,"Cardiac Output, Low",MESH:D002303,Cardiovascular disease|Signs and symptoms,,19731845|19957053,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Cardiomyopathies,MESH:D009202,Cardiovascular disease,,3414990,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Catalepsy,MESH:D002375,Nervous system disease|Signs and symptoms,,16507184|19490038|35449307|35477798|3575168|35781|6119681|6132369|6141553|6771831|6891961|9920213,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Central Nervous System Diseases,MESH:D002493,Nervous system disease,,1742831,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Chest Pain,MESH:D002637,Signs and symptoms,,10960295,therapeutic
+d005283,Fentanyl,D005283,437-38-7,Chronobiology Disorders,MESH:D021081,Nervous system disease,,15978007,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Cognition Disorders,MESH:D003072,Mental disorder,,18761243|6838742,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Coma,MESH:D003128,Nervous system disease|Signs and symptoms,,17585604|19904081,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Confusion,MESH:D003221,Nervous system disease|Signs and symptoms,,10960295|17872872|8686825|9060031,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Consciousness Disorders,MESH:D003244,Mental disorder|Nervous system disease|Signs and symptoms,,14694924,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Constipation,MESH:D003248,Signs and symptoms,,11501851|15025835,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Cough,MESH:D003371,Respiratory tract disease|Signs and symptoms,,16987347|9698952,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Delirium,MESH:D003693,Mental disorder|Nervous system disease|Signs and symptoms,,11303498|12911367|1443681|18222628|18757161|21112467|4713950|7416527|7574070,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Dissociative Disorders,MESH:D004213,Mental disorder,,6838742,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Dizziness,MESH:D004244,Signs and symptoms,,20015921|7798415|8301822|8457049,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Drug-Related Side Effects and Adverse Reactions,MESH:D064420,Drug-related side effect,,9695458,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Dysgeusia,MESH:D004408,Nervous system disease|Signs and symptoms,,20800358,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Dyskinesias,MESH:D020820,Nervous system disease|Signs and symptoms,,526382,therapeutic
+d005283,Fentanyl,D005283,437-38-7,Dystonia,MESH:D004421,Nervous system disease|Signs and symptoms,,1742831,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Emphysema,MESH:D004646,Pathology (process),,42405552,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,"Epilepsy, Tonic-Clonic",MESH:D004830,Nervous system disease,,3918484,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Epistaxis,MESH:D004844,Ear-nose-throat disease|Pathology (process)|Respiratory tract disease|Signs and symptoms,,20800358,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Erythema,MESH:D004890,Signs and symptoms|Skin disease,,18181379,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Fetal Distress,MESH:D005316,Signs and symptoms,,7943823|9223206,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Fever,MESH:D005334,Signs and symptoms,,8087910,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Hallucinations,MESH:D006212,Nervous system disease|Signs and symptoms,,4562467|9060031,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Headache,MESH:D006261,Signs and symptoms,,11554966|18181379|20800358,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Heart Arrest,MESH:D006323,Cardiovascular disease,,10402818|2012270|2388795|2675664|7912446|8059057|8095729,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Horner Syndrome,MESH:D006732,Eye disease|Nervous system disease|Signs and symptoms,,10051945|17270429,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Hyperalgesia,MESH:D006930,Nervous system disease|Signs and symptoms,,10691234|11973202|14666255|16192778|17038211|17142651|17240843|17906213|18222628|18292686|18701828|18766156|19247760|19608840|19697012|20081245|9060031,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Hypercapnia,MESH:D006935,Signs and symptoms,,19819313|7194606|8956951|9037435,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Hyperglycemia,MESH:D006943,Metabolic disease,,42405552,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Hyperkinesis,MESH:D006948,Nervous system disease|Signs and symptoms,,216979|44745|6132369,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Hypertension,MESH:D006973,Cardiovascular disease,,12088970|17051990|18806051|1942511|3149155|4562467|6332925,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,"Hypertension, Pulmonary",MESH:D006976,Cardiovascular disease|Respiratory tract disease,,717752,therapeutic
+d005283,Fentanyl,D005283,437-38-7,Hypokinesia,MESH:D018476,Nervous system disease|Signs and symptoms,,19471184,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Hypotension,MESH:D007022,Cardiovascular disease,,10481417|10638892|11581460|15449752|15765343|15957693|15966388|16115962|1675391|16786914|17319428|17321923|18544179|19731845|19957053|2131881|2358560|3284271|3493358|481612|5131458|6411105|8053578|8067230|8130053|8590509|9037435|9249836|9771299,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,"Hypotension, Orthostatic",MESH:D007024,Cardiovascular disease|Nervous system disease,,10520911,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Hypothermia,MESH:D007035,Signs and symptoms,,19819313,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Hypoxia,MESH:D000860,Signs and symptoms,,10928600|15765343|19819313|2122773|2499224|9037435,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Inappropriate ADH Syndrome,MESH:D007177,Endocrine system disease|Metabolic disease|Nervous system disease,,12222557,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Intervertebral Disc Displacement,MESH:D007405,Musculoskeletal disease|Pathology (anatomical condition),,9794061,therapeutic
+d005283,Fentanyl,D005283,437-38-7,Intraoperative Awareness,MESH:D058926,Pathology (process),,3919524,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Labor Pain,MESH:D048949,Signs and symptoms,,10691221|10741192|11412729|11412732|12933419|14984867|15232517|17697771|19329014,therapeutic
+d005283,Fentanyl,D005283,437-38-7,Laryngismus,MESH:D007826,Ear-nose-throat disease|Respiratory tract disease,,10752838|19755623,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Long QT Syndrome,MESH:D008133,Cardiovascular disease|Congenital abnormality|Pathology (process),,16757186,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Migraine Disorders,MESH:D008881,Nervous system disease,,15623730,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Mucositis,MESH:D052016,Digestive system disease|Mouth disease,,19040334,therapeutic
+d005283,Fentanyl,D005283,437-38-7,Muscle Rigidity,MESH:D009127,Musculoskeletal disease|Nervous system disease|Signs and symptoms,,10654227|10675796|10752838|10928600|12885182|1758246|18950344|1931065|19471184|19755623|20118943|2077987|2304628|2499224|2556653|2564649|2644747|274086|3257727|3337659|3438022|3780697|6829933|6829964|6859587|6943947|7194606|7294381|7550544|8015726|8036282|8039989|8130053|8233045|8265680|8466061|8577396|8703464|8848244|8903304|8956951|9054252|9131668|9166335|9416730|9877042,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Muscle Spasticity,MESH:D009128,Musculoskeletal disease|Nervous system disease|Signs and symptoms,,2008943,therapeutic
+d005283,Fentanyl,D005283,437-38-7,Myocardial Ischemia,MESH:D017202,Cardiovascular disease,,7887099,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Myoclonus,MESH:D009207,Nervous system disease|Signs and symptoms,,1015219|10960295|14652121|1562337|17602048|17906213|18486797|24535067|526383|7027723|8644975|9060031,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Nasopharyngitis,MESH:D009304,Ear-nose-throat disease|Infection|Mouth disease|Respiratory tract disease,,20800358,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Nausea,MESH:D009325,Signs and symptoms,,10520911|11501851|12088970|15025617|15025835|18181379|20015921|20800358|7798415|9836029,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Necrosis,MESH:D009336,Pathology (process),,6711842,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Neurologic Manifestations,MESH:D009461,Nervous system disease|Signs and symptoms,,11004039|8694368,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Pain,MESH:D010146,Signs and symptoms,,10481417|10691234|11027906|11501851|11707788|11973202|12075649|12222557|12380661|12459700|1294918|14570661|15025835|15645768|16043000|16043013|16129988|16418084|17689623|17872872|17906213|18008122|18222628|18292686|19040334|19200067|19317728|19697012|19803312|19838028|19904081|20015921|20529380|20800358|20820150|2311157|2358560|35781|3919524|4025853|526382|6132369|6771831|7128786|7645789|8644975|8803381|8986972|9060031,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Paralysis,MESH:D010243,Nervous system disease|Signs and symptoms,,9180979,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Paresis,MESH:D010291,Nervous system disease|Signs and symptoms,,10960295|16786914,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Postoperative Complications,MESH:D011183,Pathology (process),,18806051,therapeutic
+d005283,Fentanyl,D005283,437-38-7,Postoperative Nausea and Vomiting,MESH:D020250,Pathology (process)|Signs and symptoms,,11300388|11359592|18544179|8301822|9352758,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Postoperative Pain,MESH:D010149,Pathology (process)|Signs and symptoms,,10051932|10490157|10520911|10642972|10691217|10764171|10992828|11270012|11300388|11359592|11554966|11732515|11782331|12492791|12766657|15025617|15564946|17000818|17006078|18028044|18181379|19138915|19229379|19329015|19471184|19634546|19843808|20005913|20084599|20833531|2961290|3328681|7549168|8067230|8160955|8301822|8457049|9352758|9404164|9583555|9698952|9836029|9856709,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Pruritus,MESH:D011537,Signs and symptoms|Skin disease,,10520911|10741192|11300388|11359592|14693593|15025617|17697771|7798415|8067230|9836029,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Psychomotor Agitation,MESH:D011595,Nervous system disease|Signs and symptoms,,9060031,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Psychotic Disorders,MESH:D011618,Mental disorder,,18486797,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Pulmonary Edema,MESH:D011654,Respiratory tract disease,,17400983|717752,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Radiculopathy,MESH:D011843,Nervous system disease,,9794061,therapeutic
+d005283,Fentanyl,D005283,437-38-7,"Reflex, Abnormal",MESH:D012021,Nervous system disease|Signs and symptoms,,9920213,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Renal Insufficiency,MESH:D051437,Urogenital disease (female)|Urogenital disease (male),,9549427,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Respiratory Insufficiency,MESH:D012131,Respiratory tract disease,,10475320|11581460|14694924|16764215|17914664|18544179|19461299|19755623|19819313|29669042|3257727|3337659|3938174|6110396|6129881|6784740|8986972|9037435|9698952,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Respiratory Tract Diseases,MESH:D012140,Respiratory tract disease,,15930401,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Seizures,MESH:D012640,Nervous system disease|Signs and symptoms,,10642972|11093997|12908689|15897677|1758248|2151504|2675664|2725188|6407366|6422799|6693516|6703383|7149296|9174307,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Sensation Disorders,MESH:D012678,Nervous system disease|Signs and symptoms,,12459700|19200067,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Serotonin Syndrome,MESH:D020230,Drug-related side effect,,18757161,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,"Sinus Arrest, Cardiac",MESH:D054138,Cardiovascular disease|Pathology (process),,16167799|1678901|22294,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Spasm,MESH:D013035,Nervous system disease|Signs and symptoms,,1119938|7196706,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Sphincter of Oddi Dysfunction,MESH:D046628,Digestive system disease,,1119938|6828978,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Spinal Cord Injuries,MESH:D013119,Nervous system disease|Wounds and injuries,,9794061,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Substance-Related Disorders,MESH:D019966,Mental disorder|Substance-related disorder,,9695458,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Substance Withdrawal Syndrome,MESH:D013375,Mental disorder|Substance-related disorder,,11765307|11779671|12659598|12793936|15298249|15861929|16634729|20005913|6625240|6794076|8570440,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Tachycardia,MESH:D013610,Cardiovascular disease|Pathology (process),,2604091|426993|4562467|6594955,marker/mechanism|therapeutic
+d005283,Fentanyl,D005283,437-38-7,Torsades de Pointes,MESH:D016171,Cardiovascular disease|Pathology (process),,10402818,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Tremor,MESH:D014202,Nervous system disease|Signs and symptoms,,3688511|9060031,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Trigeminal Nerve Diseases,MESH:D020433,Mouth disease|Nervous system disease,,17270429,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Trismus,MESH:D014313,Nervous system disease|Signs and symptoms,,15096252,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Unconsciousness,MESH:D014474,Nervous system disease|Signs and symptoms,,8466061,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Urinary Bladder Diseases,MESH:D001745,Urogenital disease (female)|Urogenital disease (male),,11581460,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Urinary Retention,MESH:D016055,Urogenital disease (female)|Urogenital disease (male),,10520911|11359592|11581460|9549427,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Urination Disorders,MESH:D014555,Urogenital disease (female)|Urogenital disease (male),,15025617,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,"Ventricular Dysfunction, Left",MESH:D018487,Cardiovascular disease,,3879290,marker/mechanism
+d005283,Fentanyl,D005283,437-38-7,Vomiting,MESH:D014839,Signs and symptoms,,10490157|11501851|12088970|15025835|15930401|18181379|20800358|7798415|8457049|8839521,marker/mechanism

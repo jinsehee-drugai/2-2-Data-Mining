@@ -1,0 +1,254 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 2194
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10011210",
+      "primarysourcecountry": "TR",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141002",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnesshospitalization": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140312",
+      "receiptdateformat": "102",
+      "receiptdate": "20140312",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "2014P1001837",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "WESTWARD",
+        "duplicatenumb": "2014P1001837"
+      },
+      "primarysource": {
+        "reportercountry": "TR",
+        "qualification": "3"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "26",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Loss of consciousness"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Sinus tachycardia"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Nervous system disorder"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Coma"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Respiratory arrest"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Incorrect dose administered"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Drug abuse"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Self-medication"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "FENTANYL",
+            "drugstructuredosagenumb": "400",
+            "drugstructuredosageunit": "004",
+            "openfda": {
+              "application_number": [
+                "ANDA077449",
+                "ANDA202097",
+                "ANDA076258"
+              ],
+              "brand_name": [
+                "FENTANYL",
+                "FENTANYL SYSTEM"
+              ],
+              "generic_name": [
+                "FENTANYL"
+              ],
+              "manufacturer_name": [
+                "Aveva Drug Delivery Systems Inc.",
+                "INGENUS PHARMACEUTICALS, LLC",
+                "ALVOGEN",
+                "Mylan Pharmaceuticals Inc."
+              ],
+              "product_ndc": [
+                "3215-7701",
+                "3215-7702",
+                "3215-7703",
+                "3215-7704",
+                "3215-7705",
+                "3215-7706",
+                "3215-7707",
+                "3215-7708",
+                "50742-549",
+                "50742-550",
+                "50742-551",
+                "50742-552",
+                "50742-553",
+                "50742-554",
+                "50742-555",
+                "50742-556",
+                "47781-423",
+                "47781-424",
+                "47781-426",
+                "47781-427",
+                "47781-428",
+                "0378-9119",
+                "0378-9121",
+                "0378-9125",
+                "0378-9122",
+                "0378-9126",
+                "0378-9123",
+                "0378-9127",
+                "0378-9124"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "TRANSDERMAL"
+              ],
+              "substance_name": [
+                "FENTANYL"
+              ],
+              "spl_id": [
+                "4edfc77d-dee4-611b-e063-6294a90a47f8",
+                "4edfd739-fc61-0f08-e063-6394a90ae646",
+                "4b8493ea-0ce4-6949-e063-6294a90a8861",
+                "a6e21c86-57e5-4be5-b1bb-c894893991b2"
+              ],
+              "spl_set_id": [
+                "73897c38-e4ec-40bc-9f41-3359ee23a5a8",
+                "bf02ffd0-cc5d-446b-b648-378f6885052f",
+                "242759ef-cb6d-4e3e-9f8d-5e31efa1f289",
+                "2a2238e9-4b5d-c56d-8663-dd354ff9ae0c"
+              ],
+              "package_ndc": [
+                "3215-7701-01",
+                "3215-7701-05",
+                "3215-7702-01",
+                "3215-7702-05",
+                "3215-7703-01",
+                "3215-7703-05",
+                "3215-7704-01",
+                "3215-7704-05",
+                "3215-7705-01",
+                "3215-7705-05",
+                "3215-7706-01",
+                "3215-7706-05",
+                "3215-7707-01",
+                "3215-7707-05",
+                "3215-7708-01",
+                "3215-7708-05",
+                "50742-549-01",
+                "50742-549-05",
+                "50742-550-01",
+                "50742-550-05",
+                "50742-551-01",
+                "50742-551-05",
+                "50742-552-01",
+                "50742-552-05",
+                "50742-553-01",
+                "50742-553-05",
+                "50742-554-01",
+                "50742-554-05",
+                "50742-555-01",
+                "50742-555-05",
+                "50742-556-01",
+                "50742-556-05",
+                "47781-423-11",
+                "47781-423-47",
+                "47781-424-11",
+                "47781-424-47",
+                "47781-426-11",
+                "47781-426-47",
+                "47781-427-11",
+                "47781-427-47",
+                "47781-428-11",
+                "47781-428-47",
+                "0378-9119-16",
+                "0378-9119-98",
+                "0378-9121-16",
+                "0378-9121-98",
+                "0378-9125-16",
+                "0378-9125-98",
+                "0378-9122-16",
+                "0378-9122-98",
+                "0378-9126-16",
+                "0378-9126-98",
+                "0378-9123-16",
+                "0378-9123-98",
+                "0378-9127-16",
+                "0378-9127-98",
+                "0378-9124-16",
+                "0378-9124-98"
+              ],
+              "nui": [
+                "N0000175684",
+                "N0000175690"
+              ],
+              "pharm_class_moa": [
+                "Full Opioid Agonists [MoA]"
+              ],
+              "pharm_class_epc": [
+                "Opioid Agonist [EPC]"
+              ],
+              "unii": [
+                "UF599785JZ"
+              ],
+              "rxcui": [
+                "197696",
+                "245134",
+                "245135",
+                "245136",
+                "577057",
+                "1603495",
+                "1603498",
+                "1603501"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "MEPERIDINE"
+          }
+        ]
+      }
+    }
+  ]
+}

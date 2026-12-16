@@ -1,0 +1,491 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 1365
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10803451",
+      "primarysourcecountry": "US",
+      "occurcountry": "US",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20150721",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnessdeath": "1",
+      "receivedateformat": "102",
+      "receivedate": "20150217",
+      "receiptdateformat": "102",
+      "receiptdate": "20150217",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "US-RECKITT BENCKISER PHARMACEUTICAL, INC-RB-66794-2014",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "RECKITT BENCKISER",
+        "duplicatenumb": "US-RECKITT BENCKISER PHARMACEUTICAL, INC-RB-66794-2014"
+      },
+      "primarysource": {
+        "reportercountry": "US",
+        "qualification": "5"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "18.0",
+            "reactionmeddrapt": "Overdose",
+            "reactionoutcome": "5"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "FENTANYL.",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "DOSING DETAILS UNKNOWN, OVERDOSED",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "drugenddateformat": "610",
+            "drugenddate": "201005",
+            "activesubstance": {
+              "activesubstancename": "FENTANYL"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA077449",
+                "ANDA202097",
+                "ANDA076258"
+              ],
+              "brand_name": [
+                "FENTANYL",
+                "FENTANYL SYSTEM"
+              ],
+              "generic_name": [
+                "FENTANYL"
+              ],
+              "manufacturer_name": [
+                "Aveva Drug Delivery Systems Inc.",
+                "INGENUS PHARMACEUTICALS, LLC",
+                "ALVOGEN",
+                "Mylan Pharmaceuticals Inc."
+              ],
+              "product_ndc": [
+                "3215-7701",
+                "3215-7702",
+                "3215-7703",
+                "3215-7704",
+                "3215-7705",
+                "3215-7706",
+                "3215-7707",
+                "3215-7708",
+                "50742-549",
+                "50742-550",
+                "50742-551",
+                "50742-552",
+                "50742-553",
+                "50742-554",
+                "50742-555",
+                "50742-556",
+                "47781-423",
+                "47781-424",
+                "47781-426",
+                "47781-427",
+                "47781-428",
+                "0378-9119",
+                "0378-9121",
+                "0378-9125",
+                "0378-9122",
+                "0378-9126",
+                "0378-9123",
+                "0378-9127",
+                "0378-9124"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "TRANSDERMAL"
+              ],
+              "substance_name": [
+                "FENTANYL"
+              ],
+              "rxcui": [
+                "197696",
+                "245134",
+                "245135",
+                "245136",
+                "577057",
+                "1603495",
+                "1603498",
+                "1603501"
+              ],
+              "spl_id": [
+                "4edfc77d-dee4-611b-e063-6294a90a47f8",
+                "4edfd739-fc61-0f08-e063-6394a90ae646",
+                "4b8493ea-0ce4-6949-e063-6294a90a8861",
+                "a6e21c86-57e5-4be5-b1bb-c894893991b2"
+              ],
+              "spl_set_id": [
+                "73897c38-e4ec-40bc-9f41-3359ee23a5a8",
+                "bf02ffd0-cc5d-446b-b648-378f6885052f",
+                "242759ef-cb6d-4e3e-9f8d-5e31efa1f289",
+                "2a2238e9-4b5d-c56d-8663-dd354ff9ae0c"
+              ],
+              "package_ndc": [
+                "3215-7701-01",
+                "3215-7701-05",
+                "3215-7702-01",
+                "3215-7702-05",
+                "3215-7703-01",
+                "3215-7703-05",
+                "3215-7704-01",
+                "3215-7704-05",
+                "3215-7705-01",
+                "3215-7705-05",
+                "3215-7706-01",
+                "3215-7706-05",
+                "3215-7707-01",
+                "3215-7707-05",
+                "3215-7708-01",
+                "3215-7708-05",
+                "50742-549-01",
+                "50742-549-05",
+                "50742-550-01",
+                "50742-550-05",
+                "50742-551-01",
+                "50742-551-05",
+                "50742-552-01",
+                "50742-552-05",
+                "50742-553-01",
+                "50742-553-05",
+                "50742-554-01",
+                "50742-554-05",
+                "50742-555-01",
+                "50742-555-05",
+                "50742-556-01",
+                "50742-556-05",
+                "47781-423-11",
+                "47781-423-47",
+                "47781-424-11",
+                "47781-424-47",
+                "47781-426-11",
+                "47781-426-47",
+                "47781-427-11",
+                "47781-427-47",
+                "47781-428-11",
+                "47781-428-47",
+                "0378-9119-16",
+                "0378-9119-98",
+                "0378-9121-16",
+                "0378-9121-98",
+                "0378-9125-16",
+                "0378-9125-98",
+                "0378-9122-16",
+                "0378-9122-98",
+                "0378-9126-16",
+                "0378-9126-98",
+                "0378-9123-16",
+                "0378-9123-98",
+                "0378-9127-16",
+                "0378-9127-98",
+                "0378-9124-16",
+                "0378-9124-98"
+              ],
+              "nui": [
+                "N0000175684",
+                "N0000175690"
+              ],
+              "pharm_class_moa": [
+                "Full Opioid Agonists [MoA]"
+              ],
+              "pharm_class_epc": [
+                "Opioid Agonist [EPC]"
+              ],
+              "unii": [
+                "UF599785JZ"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "MORPHINE",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "DOSING DETAILS UNKNOWN, OVERDOSED",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "drugenddateformat": "610",
+            "drugenddate": "201005",
+            "activesubstance": {
+              "activesubstancename": "MORPHINE"
+            },
+            "openfda": {
+              "brand_name": [
+                "OPIUM TINCTURE DEODORIZED",
+                "OPIUM"
+              ],
+              "generic_name": [
+                "MORPHINE"
+              ],
+              "manufacturer_name": [
+                "Edenbridge Pharmaceuticals, LLC",
+                "Genus Lifesciences Inc."
+              ],
+              "product_ndc": [
+                "42799-217",
+                "64950-258"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "MORPHINE"
+              ],
+              "rxcui": [
+                "830196"
+              ],
+              "spl_id": [
+                "46e15fdb-940a-7018-e063-6294a90a9cc1",
+                "b937d1d0-9ed8-4aa3-9e4a-cce02870e7e9"
+              ],
+              "spl_set_id": [
+                "e2a5697a-cc41-4cf1-b3a8-59b0268740d7",
+                "8a77894b-2137-4f46-8dff-5c7b773d4d16"
+              ],
+              "package_ndc": [
+                "42799-217-01",
+                "42799-217-02",
+                "64950-258-11"
+              ],
+              "nui": [
+                "N0000175684",
+                "N0000175690"
+              ],
+              "pharm_class_moa": [
+                "Full Opioid Agonists [MoA]"
+              ],
+              "pharm_class_epc": [
+                "Opioid Agonist [EPC]"
+              ],
+              "unii": [
+                "76I7G6D29C"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "SUBOXONE",
+            "drugbatchnumb": "UNKNOWN",
+            "drugauthorizationnumb": "020733",
+            "drugdosagetext": "DOSING DETAILS UNKNOWN",
+            "drugdosageform": "SUBLINGUAL TABLET",
+            "drugadministrationroute": "065",
+            "drugindication": "DRUG DEPENDENCE",
+            "actiondrug": "5",
+            "activesubstance": {
+              "activesubstancename": "BUPRENORPHINE HYDROCHLORIDE\\NALOXONE HYDROCHLORIDE"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA022410"
+              ],
+              "brand_name": [
+                "SUBOXONE"
+              ],
+              "generic_name": [
+                "BUPRENORPHINE HYDROCHLORIDE, NALOXONE HYDROCHLORIDE"
+              ],
+              "manufacturer_name": [
+                "INDIVIOR INC."
+              ],
+              "product_ndc": [
+                "12496-1202",
+                "12496-1204",
+                "12496-1208",
+                "12496-1212"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "BUCCAL",
+                "SUBLINGUAL"
+              ],
+              "substance_name": [
+                "BUPRENORPHINE HYDROCHLORIDE",
+                "NALOXONE HYDROCHLORIDE"
+              ],
+              "rxcui": [
+                "1010600",
+                "1010603",
+                "1010604",
+                "1010606",
+                "1307056",
+                "1307058",
+                "1307061",
+                "1307063"
+              ],
+              "spl_id": [
+                "ad5a289a-6285-4b2d-b7ad-e4812169dd58"
+              ],
+              "spl_set_id": [
+                "8a5edcf9-828c-4f97-b671-268ab13a8ecd"
+              ],
+              "package_ndc": [
+                "12496-1202-1",
+                "12496-1202-3",
+                "12496-1204-1",
+                "12496-1204-3",
+                "12496-1208-1",
+                "12496-1208-3",
+                "12496-1212-1",
+                "12496-1212-3"
+              ],
+              "unii": [
+                "56W8MW3EN1",
+                "F850569PQR"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "XANAX",
+            "drugdosagetext": "DOSING DETAILS UNKNOWN, PATIENT WAS MEDICALLY TAPERED",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "activesubstance": {
+              "activesubstancename": "ALPRAZOLAM"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA018276",
+                "NDA021434"
+              ],
+              "brand_name": [
+                "XANAX",
+                "XANAX XR"
+              ],
+              "generic_name": [
+                "ALPRAZOLAM"
+              ],
+              "manufacturer_name": [
+                "PHARMACIA & UPJOHN COMPANY LLC",
+                "Viatris Specialty LLC"
+              ],
+              "product_ndc": [
+                "0009-0090",
+                "0009-0029",
+                "0009-0055",
+                "0009-0094",
+                "58151-505",
+                "58151-503",
+                "58151-504",
+                "58151-506",
+                "58151-452",
+                "58151-453",
+                "58151-454",
+                "58151-455"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "ALPRAZOLAM"
+              ],
+              "rxcui": [
+                "141927",
+                "141928",
+                "197321",
+                "197322",
+                "214003",
+                "214004",
+                "308047",
+                "308048",
+                "433798",
+                "433799",
+                "433800",
+                "433801",
+                "687022",
+                "687023",
+                "687024",
+                "687025"
+              ],
+              "spl_id": [
+                "f5323eac-81d0-4096-ac15-2f25220c5c28",
+                "763e16da-feeb-4631-91c3-2694b1bb0f39",
+                "690b6f9b-ffce-4da0-bf82-11905b66d5b7"
+              ],
+              "spl_set_id": [
+                "388e249d-b9b6-44c3-9f8f-880eced0239f",
+                "c8990714-c2f5-4b0c-9f1c-91d77156d962",
+                "bb5cf72e-3a41-41a8-9a38-80f974eca33f"
+              ],
+              "package_ndc": [
+                "0009-0029-01",
+                "0009-0029-46",
+                "0009-0029-02",
+                "0009-0029-14",
+                "0009-0055-01",
+                "0009-0055-46",
+                "0009-0055-03",
+                "0009-0055-15",
+                "0009-0090-01",
+                "0009-0090-04",
+                "0009-0090-13",
+                "0009-0094-01",
+                "0009-0094-03",
+                "58151-503-91",
+                "58151-504-91",
+                "58151-505-91",
+                "58151-506-91",
+                "58151-452-01",
+                "58151-452-05",
+                "58151-453-01",
+                "58151-453-05",
+                "58151-454-01",
+                "58151-454-05",
+                "58151-455-01"
+              ],
+              "nui": [
+                "N0000175694",
+                "M0002356"
+              ],
+              "pharm_class_epc": [
+                "Benzodiazepine [EPC]"
+              ],
+              "pharm_class_cs": [
+                "Benzodiazepines [CS]"
+              ],
+              "unii": [
+                "YU55MQ3IZY"
+              ]
+            }
+          }
+        ],
+        "summary": {
+          "narrativeincludeclinical": "CASE EVENT DATE: 201005"
+        }
+      }
+    }
+  ]
+}

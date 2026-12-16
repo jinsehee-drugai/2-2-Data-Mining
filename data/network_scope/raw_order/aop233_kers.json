@@ -1,0 +1,7 @@
+
+{ "head": { "link": [], "vars": ["u", "d"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "u": { "type": "uri", "value": "https://identifiers.org/aop.events/1425" }	, "d": { "type": "uri", "value": "https://identifiers.org/aop.events/1426" }},
+    { "u": { "type": "uri", "value": "https://identifiers.org/aop.events/1426" }	, "d": { "type": "uri", "value": "https://identifiers.org/aop.events/1427" }},
+    { "u": { "type": "uri", "value": "https://identifiers.org/aop.events/1427" }	, "d": { "type": "uri", "value": "https://identifiers.org/aop.events/763" }},
+    { "u": { "type": "uri", "value": "https://identifiers.org/aop.events/763" }	, "d": { "type": "uri", "value": "https://identifiers.org/aop.events/1428" }} ] } }

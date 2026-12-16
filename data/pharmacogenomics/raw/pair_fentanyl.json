@@ -1,0 +1,3 @@
+[{"pairid":110335,"genesymbol":"ABCB1","drugid":"RxNorm:4337","guidelineid":null,"usedforrecommendation":false,"version":88,"cpiclevel":"C","clinpgxlevel":"3","pgxtesting":null,"citations":null,"removed":false,"removeddate":null,"removedreason":null}, 
+ {"pairid":418189,"genesymbol":"COMT","drugid":"RxNorm:4337","guidelineid":100416,"usedforrecommendation":false,"version":78,"cpiclevel":"C","clinpgxlevel":"3","pgxtesting":null,"citations":["33387367"],"removed":false,"removeddate":null,"removedreason":null}, 
+ {"pairid":110336,"genesymbol":"OPRM1","drugid":"RxNorm:4337","guidelineid":100416,"usedforrecommendation":false,"version":89,"cpiclevel":"C","clinpgxlevel":"3","pgxtesting":null,"citations":["33387367"],"removed":false,"removeddate":null,"removedreason":null}]

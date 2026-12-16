@@ -1,0 +1,36 @@
+db,key_group,id_in_en,id_in_ko,axes,status
+PubChem,substance,drug name to CID,약물 이름 → CID,identity;interaction,in_report
+INCB,substance,substance name,물질 이름,identity,in_report
+FDA UNII,substance,ingredient name,성분 이름,identity,queried_only
+IUPHAR/BPS,substance,ligand number 1670,리간드 번호 1670,identity,queried_only
+WHO ATC,substance,drug name to ATC code,약 이름 → ATC 코드,identity;psychiatric,in_report
+DailyMed,substance,ingredient name,성분 이름,interaction;psychiatric,queried_only
+openFDA,substance,drug name,약물 이름,interaction;psychiatric,in_report
+DDInter,substance,two drug names,약물 이름 두 개,interaction,in_report
+KPIC,substance,two ingredient codes,성분 코드 두 개,interaction,in_report
+MFDS DUR,substance,ingredient name,성분 이름,interaction,queried_only
+ChEMBL,substance,"target name, molecule ID",표적 이름·분자 ID,interaction,in_report
+CTD,substance,MeSH chemical ID,MeSH 물질 ID,interaction;psychiatric,in_report
+UniProt,protein,gene symbol to accession,유전자 기호 → accession,identity;interaction,in_report
+NCBI Gene,protein,Gene ID 4988,Gene ID 4988,identity,queried_only
+BindingDB,protein,four UniProt accessions,UniProt accession 4개,interaction,in_report
+RCSB PDB,protein,"UniProt, ligand code",UniProt·리간드 코드,interaction,in_report
+KEGG,protein,pathway and drug IDs,경로·약물 번호,interaction;psychiatric,in_report
+Reactome,protein,UniProt accession,UniProt accession,interaction,in_report
+STRING,protein,gene symbol,유전자 기호,interaction,in_report
+GTEx,protein,gene symbol,유전자 기호,individual,queried_only
+Open Targets,protein,gene,유전자,psychiatric;individual,in_report
+Allen Brain,protein,gene symbol,유전자 기호,psychiatric,queried_only
+PsychENCODE,protein,Ensembl gene ID,Ensembl 유전자 ID,psychiatric;individual,queried_only
+Ensembl VEP,variant,rsID,rsID,individual,in_report
+NCBI dbSNP,variant,rsID,rsID,individual,queried_only
+gnomAD,variant,gene and variant,유전자·변이,individual,in_report
+AOP-Wiki,record,event and pathway numbers,사건·경로 번호,interaction;psychiatric,in_report
+GEO,record,series number,GSE 번호,psychiatric;individual,in_report
+ClinicalTrials.gov,record,NCT number,NCT 번호,psychiatric;individual,in_report
+Dryad / Zenodo,record,DOI,DOI,individual,in_report
+ClinPGx,record,drug accession,약물 accession,psychiatric;individual,in_report
+PubMed / PMC,record,"PMID, PMCID",PMID·PMCID,identity;interaction,in_report
+Europe PMC,record,search terms,검색어,interaction,in_report
+EBI OLS,record,term IRI,용어 IRI,identity;psychiatric,queried_only
+PGC,record,summary-statistics listing,요약통계 목록,psychiatric,queried_only

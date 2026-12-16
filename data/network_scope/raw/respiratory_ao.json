@@ -1,0 +1,8 @@
+
+{ "head": { "link": [], "vars": ["a", "at", "et"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "a": { "type": "uri", "value": "https://identifiers.org/aop/196" }	, "at": { "type": "literal", "value": "Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation" }	, "et": { "type": "literal", "value": "Increased Respiratory irritability and Chronic Cough, " }},
+    { "a": { "type": "uri", "value": "https://identifiers.org/aop/377" }	, "at": { "type": "literal", "value": "Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)" }	, "et": { "type": "literal", "value": "Multi Organ Failure involving Acute Respiratory Distress Syndrome" }},
+    { "a": { "type": "uri", "value": "https://identifiers.org/aop/39" }	, "at": { "type": "literal", "value": "Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response" }	, "et": { "type": "literal", "value": "Increase, Allergic Respiratory Hypersensitivity Response" }},
+    { "a": { "type": "uri", "value": "https://identifiers.org/aop/481" }	, "at": { "type": "literal", "value": "AOPs of amorphous silica nanoparticles: ROS-mediated oxidative stress increased respiratory dysfunction and diseases." }	, "et": { "type": "literal", "value": "Increased incidence of respiratory disease" }},
+    { "a": { "type": "uri", "value": "https://identifiers.org/aop/481" }	, "at": { "type": "literal", "value": "AOPs of amorphous silica nanoparticles: ROS-mediated oxidative stress increased respiratory dysfunction and diseases." }	, "et": { "type": "literal", "value": "Dysfunction of respiratory system" }} ] } }

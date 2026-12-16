@@ -1,0 +1,67 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:15.190928+00:00",
+  "url": "https://version-12-5.string-db.org/api/json/network?identifiers=9606.ENSP00000394624%0D9606.ENSP00000290291%0D9606.ENSP00000249330%0D9606.ENSP00000357461%0D9606.ENSP00000386069%0D9606.ENSP00000305260%0D9606.ENSP00000312262%0D9606.ENSP00000347655&species=9606&required_score=0&add_nodes=0&network_type=physical&caller_identity=course_context_review",
+  "status": 200,
+  "body": [
+    {
+      "stringId_A": "9606.ENSP00000290291",
+      "stringId_B": "9606.ENSP00000394624",
+      "preferredName_A": "OGFR",
+      "preferredName_B": "OPRM1",
+      "ncbiTaxonId": "9606",
+      "score": 0.9,
+      "nscore": 0,
+      "fscore": 0,
+      "pscore": 0,
+      "ascore": 0,
+      "escore": 0,
+      "dscore": 0.9,
+      "tscore": 0
+    },
+    {
+      "stringId_A": "9606.ENSP00000305260",
+      "stringId_B": "9606.ENSP00000394624",
+      "preferredName_A": "GNB2",
+      "preferredName_B": "OPRM1",
+      "ncbiTaxonId": "9606",
+      "score": 0.5,
+      "nscore": 0,
+      "fscore": 0,
+      "pscore": 0,
+      "ascore": 0,
+      "escore": 0,
+      "dscore": 0.5,
+      "tscore": 0
+    },
+    {
+      "stringId_A": "9606.ENSP00000305260",
+      "stringId_B": "9606.ENSP00000386069",
+      "preferredName_A": "GNB2",
+      "preferredName_B": "ADRA2C",
+      "ncbiTaxonId": "9606",
+      "score": 0.504,
+      "nscore": 0,
+      "fscore": 0,
+      "pscore": 0,
+      "ascore": 0,
+      "escore": 0.05,
+      "dscore": 0.5,
+      "tscore": 0
+    },
+    {
+      "stringId_A": "9606.ENSP00000305260",
+      "stringId_B": "9606.ENSP00000312262",
+      "preferredName_A": "GNB2",
+      "preferredName_B": "GRK2",
+      "ncbiTaxonId": "9606",
+      "score": 0.554,
+      "nscore": 0,
+      "fscore": 0,
+      "pscore": 0,
+      "ascore": 0,
+      "escore": 0.554,
+      "dscore": 0,
+      "tscore": 0
+    }
+  ]
+}

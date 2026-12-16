@@ -1,0 +1,182 @@
+[
+ {
+  "subject": "101",
+  "group": "Healthy high",
+  "conc": 0.628661125,
+  "dose_mg": 0.238,
+  "conc_per_mg": 2.641,
+  "min_diff": -2.7138480000000005,
+  "drop_diff_pp": 14.776407487113374,
+  "discordant": "True"
+ },
+ {
+  "subject": "102",
+  "group": "Healthy high",
+  "conc": 0.3945375,
+  "dose_mg": 0.274,
+  "conc_per_mg": 1.44,
+  "min_diff": -5.824502000000001,
+  "drop_diff_pp": 25.98265673026743,
+  "discordant": "True"
+ },
+ {
+  "subject": "107",
+  "group": "Healthy high",
+  "conc": 0.558041125,
+  "dose_mg": 0.305,
+  "conc_per_mg": 1.83,
+  "min_diff": -8.452741,
+  "drop_diff_pp": 20.546983808740137,
+  "discordant": "True"
+ },
+ {
+  "subject": "108",
+  "group": "Healthy high",
+  "conc": 0.60904175,
+  "dose_mg": 0.318,
+  "conc_per_mg": 1.915,
+  "min_diff": -1.5820540000000003,
+  "drop_diff_pp": 32.832722686514934,
+  "discordant": "True"
+ },
+ {
+  "subject": "109",
+  "group": "Healthy high",
+  "conc": 0.58968125,
+  "dose_mg": 0.304,
+  "conc_per_mg": 1.94,
+  "min_diff": -4.953853,
+  "drop_diff_pp": 34.17084237105384,
+  "discordant": "True"
+ },
+ {
+  "subject": "105",
+  "group": "Healthy low",
+  "conc": 0.257654,
+  "dose_mg": 0.125,
+  "conc_per_mg": 2.061,
+  "min_diff": -4.792472999999999,
+  "drop_diff_pp": -12.587868589468407,
+  "discordant": "False"
+ },
+ {
+  "subject": "111",
+  "group": "Healthy low",
+  "conc": 0.272925,
+  "dose_mg": 0.137,
+  "conc_per_mg": 1.992,
+  "min_diff": -0.7633719999999995,
+  "drop_diff_pp": 17.348501124275906,
+  "discordant": "True"
+ },
+ {
+  "subject": "112",
+  "group": "Healthy low",
+  "conc": 0.217929375,
+  "dose_mg": 0.118,
+  "conc_per_mg": 1.847,
+  "min_diff": -4.311644,
+  "drop_diff_pp": 5.079811052176204,
+  "discordant": "True"
+ },
+ {
+  "subject": "114",
+  "group": "Healthy low",
+  "conc": 0.28768625,
+  "dose_mg": 0.133,
+  "conc_per_mg": 2.163,
+  "min_diff": -5.389962000000001,
+  "drop_diff_pp": 23.016318626804477,
+  "discordant": "True"
+ },
+ {
+  "subject": "1104",
+  "group": "Healthy low",
+  "conc": 0.4271585,
+  "dose_mg": 0.132,
+  "conc_per_mg": 3.236,
+  "min_diff": -2.6828969,
+  "drop_diff_pp": -1.2942442808509895,
+  "discordant": "False"
+ },
+ {
+  "subject": "201",
+  "group": "Tolerant",
+  "conc": 0.850122625,
+  "dose_mg": 0.576,
+  "conc_per_mg": 1.476,
+  "min_diff": 1.4546430000000008,
+  "drop_diff_pp": 32.369572169730475,
+  "discordant": "False"
+ },
+ {
+  "subject": "202",
+  "group": "Tolerant",
+  "conc": 5.267277332,
+  "dose_mg": 3.269,
+  "conc_per_mg": 1.611,
+  "min_diff": -0.07591700000000046,
+  "drop_diff_pp": 37.47012748519749,
+  "discordant": "True"
+ },
+ {
+  "subject": "203",
+  "group": "Tolerant",
+  "conc": 7.57269975,
+  "dose_mg": 3.655,
+  "conc_per_mg": 2.072,
+  "min_diff": -3.880949,
+  "drop_diff_pp": 32.059832367729,
+  "discordant": "True"
+ },
+ {
+  "subject": "204",
+  "group": "Tolerant",
+  "conc": 5.51849775,
+  "dose_mg": 2.674,
+  "conc_per_mg": 2.064,
+  "min_diff": -5.219608999999999,
+  "drop_diff_pp": 37.39032959729195,
+  "discordant": "True"
+ },
+ {
+  "subject": "205",
+  "group": "Tolerant",
+  "conc": 1.31042775,
+  "dose_mg": 0.763,
+  "conc_per_mg": 1.717,
+  "min_diff": 5.695486000000001,
+  "drop_diff_pp": 33.74666758054741,
+  "discordant": "False"
+ },
+ {
+  "subject": "206",
+  "group": "Tolerant",
+  "conc": 1.8736605,
+  "dose_mg": 1.433,
+  "conc_per_mg": 1.308,
+  "min_diff": 5.543661000000002,
+  "drop_diff_pp": 27.09576956946332,
+  "discordant": "False"
+ },
+ {
+  "subject": "208",
+  "group": "Tolerant",
+  "conc": 2.301895375,
+  "dose_mg": 1.212,
+  "conc_per_mg": 1.899,
+  "min_diff": 11.871591,
+  "drop_diff_pp": 38.48401110397434,
+  "discordant": "False"
+ },
+ {
+  "subject": "1207",
+  "group": "Tolerant",
+  "conc": 2.669158875,
+  "dose_mg": 1.17,
+  "conc_per_mg": 2.281,
+  "min_diff": -9.141831999999999,
+  "drop_diff_pp": 0.7382961296619968,
+  "discordant": "True"
+ }
+]

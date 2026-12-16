@@ -1,0 +1,36 @@
+db,looked_at,evidence
+PubChem,structure and MeSH pharmacological class,rest/pug/compound/cid/#/property/InChIKey; pug_view heading=Toxicity
+INCB,narcotic-drug schedule listing,incb/en/narcotic-drugs/estimates/estimates.html
+FDA UNII,official ingredient identifier,uniisearch/api/srs/substances?name=
+IUPHAR/BPS,ligand record and affinity table,services/ligands/1670; DATA/interactions.csv
+WHO ATC,official drug classification code,atc_ddd_index/?code=N02AE01 / N07BC01 / N01AH01
+DailyMed,approved product label text,dailymed/services/v2/spls.json?drug_name=
+openFDA,post-market adverse-event counts and label,drug/event.json; drug/label.json
+DDInter,drug-drug interaction severity table,static/media/download/ bulk file
+KPIC,drug-drug interaction registry,"health.kr/api/drugInteraction?mode=result&codes=I005949,I006008; data/kpic_mfds/raw/kpic_pair_result.json"
+MFDS DUR,contraindicated-combination listing (DUR),nedrug.mfds.go.kr/pbp/CCBAJ01?searchTypeCode=A&searchName=; data/kpic_mfds/raw/mfds_*.html
+ChEMBL,measured binding and assay records,chembl/api/data/activity; target/search; molecule/search
+CTD,curated chemical-gene-disease rows,tools/batchQuery.go inputType=chem / gene / disease
+UniProt,protein annotation and sequence variants,uniprotkb/search?query=gene_exact
+NCBI Gene,gene summary and Gene ID,entrez/eutils/esummary.fcgi?db=gene
+BindingDB,measured affinities per receptor,rest/getLigandsByUniprots?uniprot=
+RCSB PDB,solved structures and bound ligands,rcsbsearch/v2/query; data.rcsb.org/graphql
+KEGG,pathway membership and drug record,rest.kegg.jp get/dr:D; link/pathway/hsa
+Reactome,curated reactions and participants,ContentService/data/mapping/UniProt
+STRING,protein association channels,api/json/network?identifiers=OPRM1
+GTEx,tissue eQTL counts,api/v2/association/singleTissueEqtl
+Open Targets,target-disease association scores,api/v4/graphql associatedDiseases
+Allen Brain,brain-region expression,raw/allenbrain_OPRM1.json and _probes.json
+PsychENCODE,brain eQTL and regulatory calls,raw/psychencode_DER08b_ourgenes.tsv
+Ensembl VEP,predicted variant consequence,vep/human/id/rs#?sift=1&polyphen=1
+NCBI dbSNP,variant record and clinical significance,variation/v0/refsnp/#; efetch db=snp
+gnomAD,population constraint metrics,gnomad.broadinstitute.org/api gnomad_constraint
+AOP-Wiki,adverse outcome pathway events and relationships,aopwiki.org/aops/#.json; SPARQL endpoint
+GEO,expression series and donor metadata,ftp geo/series/GSE#/suppl; eutils gds counts
+ClinicalTrials.gov,trial design eligibility and counts,api/v2/studies/NCT03747341; study counts
+Dryad / Zenodo,the respiratory experiment raw tables,zenodo record ADZV ADPC ADPP
+ClinPGx,clinical and variant annotations,v1/data/clinicalAnnotation; labelAnnotation
+PubMed / PMC,primary papers and full text,eutils esearch/efetch/esummary; pmcoa BioC
+Europe PMC,literature counts and supplementary files,europepmc/webservices/rest/search
+EBI OLS,disease and phenotype terms,ols4/api/ontologies/hp and mondo terms
+PGC,psychiatric summary-statistics listing,raw/pgc_downloads.html

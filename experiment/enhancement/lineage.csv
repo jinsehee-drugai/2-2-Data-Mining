@@ -1,0 +1,7 @@
+Output,Input columns,Calculation / mapping,Units,Original source
+respiratory_multiplicity.csv,"stage04_people.csv: pre_P,pre_B,min_P,min_B; group_results.csv",Drop=100*(1-min/pre); paired t; Holm/BH over six tests,pp; L/min; p/q,Moss PMID35085249; ADZV
+oud_model_summary.csv; oud_selected_sensitivity.csv,"oud_regional_de.csv.gz: region,symbol,adjusted/unadjusted_log2FC,p,FDR",Recompute BH over all genes; compare model hit sets,log2(1+CPM) coefficient; FDR,GSE174409; Seney PMID34380600
+gene_functions_evidence.csv,"context_extension/gene_functions.csv,id_crosswalk.csv; selected_sensitivity",Join by human gene symbol/accession; qualified manual role summary,coefficient; FDR; contextual roles,Saved UniProt/STRING/Reactome receipts
+assay_source_rows.csv,context_extension/single_drug_assay.csv; saved PMC HTML,Source transcription reconstructed by check_context.py; no pooling,% DAMGO; SEM,Saidak PMID16415903 Table1
+individual_contrasts.png,"stage04_people.csv: ID,group,drop_difference_pp,minimum_difference_L_min",One point per participant; zero reference lines,pp x L/min,Moss cohort; complete pairs
+database_links.png,"identity.csv, structure.csv, context_extension/id_crosswalk.csv,EVIDENCE.md","Typed schematic, NOT a measured causal network",identifiers and evidence types,Stored database receipts

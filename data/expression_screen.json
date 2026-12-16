@@ -1,0 +1,10 @@
+{
+  "geo_query": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=gds&term=%22buprenorphine%22%5BAll+Fields%5D+AND+%22fentanyl%22%5BAll+Fields%5D+AND+gse%5BETYP%5D&retmode=json&retmax=25",
+  "geo_hits": "0",
+  "geo_ids": [],
+  "metadata_source": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_pert_info.txt.gz",
+  "lincs_status": "ok",
+  "metadata_rows": 51383,
+  "perturbagens": [],
+  "interpretation": "Name hits only. No matched A/B/AB/control expression matrix verified. No differential-expression or FDR inference. Dataset-level co-mention is insufficient."
+}

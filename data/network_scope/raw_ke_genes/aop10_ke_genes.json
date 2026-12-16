@@ -1,0 +1,15 @@
+
+{ "head": { "link": [], "vars": ["e", "g"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/616" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/1698" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/64" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/10760" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/667" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/10760" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/667" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/1698" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/667" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/24827" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/667" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/4070" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/667" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/4090" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/667" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/4394" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/669" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/10760" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/682" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/4070" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/682" }	, "g": { "type": "uri", "value": "https://identifiers.org/hgnc/4584" }},
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/613" }} ] } }

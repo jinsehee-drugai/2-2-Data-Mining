@@ -1,0 +1,4 @@
+
+{ "head": { "link": [], "vars": ["e", "t"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "e": { "type": "uri", "value": "https://identifiers.org/aop.events/1425" }	, "t": { "type": "literal", "value": "Mu Opioid Receptor Agonism" }} ] } }

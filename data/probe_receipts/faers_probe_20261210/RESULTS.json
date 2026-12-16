@@ -1,0 +1,371 @@
+{
+  "data_last_updated": "2026-10-28",
+  "retrieved_utc": "2026-12-09T22:56:54+00:00",
+  "totals": {
+    "bup": 135543,
+    "fen": 141936,
+    "co": 4851,
+    "all_reports_with_a_reaction": 21054156
+  },
+  "proportions": {
+    "RESPIRATORY DEPRESSION": {
+      "bup": {
+        "reports": 495,
+        "pct_of_set": 0.37
+      },
+      "fen": {
+        "reports": 1319,
+        "pct_of_set": 0.93
+      },
+      "co": {
+        "reports": 39,
+        "pct_of_set": 0.8
+      },
+      "all_faers": 12274
+    },
+    "RESPIRATORY ARREST": {
+      "bup": {
+        "reports": 270,
+        "pct_of_set": 0.2
+      },
+      "fen": {
+        "reports": 2194,
+        "pct_of_set": 1.55
+      },
+      "co": {
+        "reports": 33,
+        "pct_of_set": 0.68
+      },
+      "all_faers": 27583
+    },
+    "HYPOVENTILATION": {
+      "bup": {
+        "reports": 28,
+        "pct_of_set": 0.02
+      },
+      "fen": {
+        "reports": 223,
+        "pct_of_set": 0.16
+      },
+      "co": {
+        "reports": 4,
+        "pct_of_set": 0.08
+      },
+      "all_faers": 3261
+    },
+    "RESPIRATORY FAILURE": {
+      "bup": {
+        "reports": 225,
+        "pct_of_set": 0.17
+      },
+      "fen": {
+        "reports": 1612,
+        "pct_of_set": 1.14
+      },
+      "co": {
+        "reports": 21,
+        "pct_of_set": 0.43
+      },
+      "all_faers": 73012
+    },
+    "APNOEA": {
+      "bup": {
+        "reports": 54,
+        "pct_of_set": 0.04
+      },
+      "fen": {
+        "reports": 498,
+        "pct_of_set": 0.35
+      },
+      "co": {
+        "reports": 3,
+        "pct_of_set": 0.06
+      },
+      "all_faers": 7793
+    },
+    "DRUG WITHDRAWAL SYNDROME": {
+      "bup": {
+        "reports": 11008,
+        "pct_of_set": 8.12
+      },
+      "fen": {
+        "reports": 4208,
+        "pct_of_set": 2.96
+      },
+      "co": {
+        "reports": 668,
+        "pct_of_set": 13.77
+      },
+      "all_faers": 87840
+    },
+    "OVERDOSE": {
+      "bup": {
+        "reports": 15830,
+        "pct_of_set": 11.68
+      },
+      "fen": {
+        "reports": 9057,
+        "pct_of_set": 6.38
+      },
+      "co": {
+        "reports": 1365,
+        "pct_of_set": 28.14
+      },
+      "all_faers": 215942
+    },
+    "DEATH": {
+      "bup": {
+        "reports": 14647,
+        "pct_of_set": 10.81
+      },
+      "fen": {
+        "reports": 8299,
+        "pct_of_set": 5.85
+      },
+      "co": {
+        "reports": 610,
+        "pct_of_set": 12.57
+      },
+      "all_faers": 862371
+    },
+    "DRUG DEPENDENCE": {
+      "bup": {
+        "reports": 20185,
+        "pct_of_set": 14.89
+      },
+      "fen": {
+        "reports": 6702,
+        "pct_of_set": 4.72
+      },
+      "co": {
+        "reports": 1435,
+        "pct_of_set": 29.58
+      },
+      "all_faers": 160951
+    },
+    "DEPENDENCE": {
+      "bup": {
+        "reports": 3389,
+        "pct_of_set": 2.5
+      },
+      "fen": {
+        "reports": 4462,
+        "pct_of_set": 3.14
+      },
+      "co": {
+        "reports": 988,
+        "pct_of_set": 20.37
+      },
+      "all_faers": 54876
+    },
+    "DRUG ABUSE": {
+      "bup": {
+        "reports": 5629,
+        "pct_of_set": 4.15
+      },
+      "fen": {
+        "reports": 12939,
+        "pct_of_set": 9.12
+      },
+      "co": {
+        "reports": 571,
+        "pct_of_set": 11.77
+      },
+      "all_faers": 83327
+    }
+  },
+  "disproportionality": {
+    "buprenorphine x RESPIRATORY DEPRESSION": {
+      "a": 495,
+      "b": 135048,
+      "c": 11779,
+      "d": 20906834,
+      "prr": 6.486,
+      "ror": 6.506,
+      "ror_ci": [
+        5.945,
+        7.119
+      ],
+      "chi2": 2205.4,
+      "signal": true
+    },
+    "fentanyl x RESPIRATORY DEPRESSION": {
+      "a": 1319,
+      "b": 140617,
+      "c": 10955,
+      "d": 20901265,
+      "prr": 17.739,
+      "ror": 17.896,
+      "ror_ci": [
+        16.899,
+        18.953
+      ],
+      "chi2": 18606.6,
+      "signal": true
+    },
+    "buprenorphine x RESPIRATORY ARREST": {
+      "a": 270,
+      "b": 135273,
+      "c": 27313,
+      "d": 20891300,
+      "prr": 1.526,
+      "ror": 1.527,
+      "ror_ci": [
+        1.354,
+        1.721
+      ],
+      "chi2": 48.5,
+      "signal": false
+    },
+    "fentanyl x RESPIRATORY ARREST": {
+      "a": 2194,
+      "b": 139742,
+      "c": 25389,
+      "d": 20886831,
+      "prr": 12.732,
+      "ror": 12.916,
+      "ror_ci": [
+        12.361,
+        13.496
+      ],
+      "chi2": 21860.5,
+      "signal": true
+    },
+    "buprenorphine x HYPOVENTILATION": {
+      "a": 28,
+      "b": 135515,
+      "c": 3233,
+      "d": 20915380,
+      "prr": 1.337,
+      "ror": 1.337,
+      "ror_ci": [
+        0.921,
+        1.939
+      ],
+      "chi2": 2.4,
+      "signal": false
+    },
+    "fentanyl x HYPOVENTILATION": {
+      "a": 223,
+      "b": 141713,
+      "c": 3038,
+      "d": 20909182,
+      "prr": 10.815,
+      "ror": 10.83,
+      "ror_ci": [
+        9.452,
+        12.409
+      ],
+      "chi2": 1850.8,
+      "signal": true
+    },
+    "buprenorphine x RESPIRATORY FAILURE": {
+      "a": 225,
+      "b": 135318,
+      "c": 72787,
+      "d": 20845826,
+      "prr": 0.477,
+      "ror": 0.476,
+      "ror_ci": [
+        0.418,
+        0.543
+      ],
+      "chi2": 129.0,
+      "signal": false
+    },
+    "fentanyl x RESPIRATORY FAILURE": {
+      "a": 1612,
+      "b": 140324,
+      "c": 71400,
+      "d": 20840820,
+      "prr": 3.326,
+      "ror": 3.353,
+      "ror_ci": [
+        3.191,
+        3.524
+      ],
+      "chi2": 2573.8,
+      "signal": true
+    },
+    "buprenorphine x APNOEA": {
+      "a": 54,
+      "b": 135489,
+      "c": 7739,
+      "d": 20910874,
+      "prr": 1.077,
+      "ror": 1.077,
+      "ror_ci": [
+        0.824,
+        1.407
+      ],
+      "chi2": 0.3,
+      "signal": false
+    },
+    "fentanyl x APNOEA": {
+      "a": 498,
+      "b": 141438,
+      "c": 7295,
+      "d": 20904925,
+      "prr": 10.058,
+      "ror": 10.09,
+      "ror_ci": [
+        9.213,
+        11.05
+      ],
+      "chi2": 3804.2,
+      "signal": true
+    }
+  },
+  "comention_top_reactions": [
+    {
+      "term": "DRUG DEPENDENCE",
+      "reports": 1435,
+      "pct": 29.58
+    },
+    {
+      "term": "OVERDOSE",
+      "reports": 1365,
+      "pct": 28.14
+    },
+    {
+      "term": "DEPENDENCE",
+      "reports": 988,
+      "pct": 20.37
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME",
+      "reports": 668,
+      "pct": 13.77
+    },
+    {
+      "term": "PAIN",
+      "reports": 652,
+      "pct": 13.44
+    },
+    {
+      "term": "DEATH",
+      "reports": 610,
+      "pct": 12.57
+    },
+    {
+      "term": "DRUG ABUSE",
+      "reports": 571,
+      "pct": 11.77
+    },
+    {
+      "term": "EMOTIONAL DISTRESS",
+      "reports": 502,
+      "pct": 10.35
+    },
+    {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "reports": 399,
+      "pct": 8.23
+    },
+    {
+      "term": "ANXIETY",
+      "reports": 343,
+      "pct": 7.07
+    }
+  ]
+}

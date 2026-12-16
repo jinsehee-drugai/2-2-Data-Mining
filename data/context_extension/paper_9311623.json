@@ -1,0 +1,291 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:39.794457+00:00",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A9311623+AND+SRC%3AMED&format=json&resultType=core",
+  "status": 200,
+  "body": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "EXT_ID:9311623 AND SRC:MED",
+      "internalQuery": "EXT_ID:9311623 AND SRC:MED",
+      "resultType": "CORE",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "9311623",
+          "source": "MED",
+          "pmid": "9311623",
+          "title": "Fentanyl metabolism by human hepatic and intestinal cytochrome P450 3A4: implications for interindividual variability in disposition, efficacy, and drug interactions.",
+          "authorString": "Labroo RB, Paine MF, Thummel KE, Kharasch ED.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Labroo RB",
+                "lastName": "Labroo",
+                "firstName": "R B",
+                "initials": "RB",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, University of Washington, Seattle 98195, USA."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Paine MF",
+                "lastName": "Paine",
+                "firstName": "M F",
+                "initials": "MF"
+              },
+              {
+                "fullName": "Thummel KE",
+                "lastName": "Thummel",
+                "firstName": "K E",
+                "initials": "KE"
+              },
+              {
+                "fullName": "Kharasch ED",
+                "lastName": "Kharasch",
+                "firstName": "E D",
+                "initials": "ED"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics"
+            ]
+          },
+          "journalInfo": {
+            "issue": "9",
+            "volume": "25",
+            "journalIssueId": 1076931,
+            "dateOfPublication": "1997 Sep",
+            "monthOfPublication": 9,
+            "yearOfPublication": 1997,
+            "journal": {
+              "medlineAbbreviation": "Drug Metab Dispos",
+              "title": "Drug metabolism and disposition: the biological fate of chemicals",
+              "essn": "1521-009X",
+              "issn": "0090-9556",
+              "nlmid": "9421550",
+              "isoabbreviation": "Drug Metab Dispos"
+            },
+            "printPublicationDate": "1997-09-01"
+          },
+          "pubYear": "1997",
+          "pageInfo": "1072-1080",
+          "abstractText": "The synthetic opioid fentanyl undergoes extensive metabolism in humans. Systemic elimination occurs primarily by hepatic metabolism. When administered as a lozenge for oral transmucosal absorption, swallowed fentanyl is subject to first pass metabolism in the liver and possibly small intestine. Little is known, however, about the identity and formation of human fentanyl metabolites. This investigation identified routes of human liver microsomal fentanyl metabolism and their relative importance, tested the hypothesis that fentanyl is metabolized by human duodenal microsomes, and identified the predominantly responsible cytochrome P450 isoforms. A GC/MS assay using deuterated internal standards was developed for fentanyl metabolites. Piperidine N-dealkylation to norfentanyl was the predominant pathway of liver microsomal metabolism. Amide hydrolysis to despropionylfentanyl and alkyl hydroxylation to hydroxyfentanyl were comparatively minor pathways. Hydroxynorfentanyl was identified as a minor, secondary metabolite arising from N-dealkylation of hydroxyfentanyl. Liver microsomal norfentanyl formation was significantly inhibited by the mechanism-based P450 3A4 inhibitor troleandomycin and the P450 3A4 substrate and competitive inhibitor midazolam, and was significantly correlated with P450 3A4 protein content and catalytic activity. Of six expressed human P450 isoforms (P450s 1A2, 2B6, 2C9, 2D6, 2E1, and 3A4), only P450 3A4 exhibited significant fentanyl dealkylation to norfentanyl. These results indicate the predominant role of P450 3A4 in the primary route of hepatic fentanyl metabolism. Human duodenal microsomes also catalyzed fentanyl metabolism to norfentanyl; the average rate was approximately half that of hepatic metabolism. Rates of duodenal norfentanyl formation were diminished by troleandomycin and midazolam, and were significantly correlated with P450 3A4 activity, suggesting a prominent role for P450 3A4. These results demonstrate that human intestinal as well as liver microsomes catalyze fentanyl metabolism, and N-dealkylation by P450 3A4 is the predominant route in both organs. The fraction of fentanyl lozenge that is swallowed likely undergoes significant intestinal, as well as hepatic, first-pass metabolism. Intestinal and hepatic first-pass metabolism, as well as systemic metabolism, may be subject to individual variability in P450 3A4 expression and to drug interactions involving P450 3A4.",
+          "affiliation": "Department of Anesthesiology, University of Washington, Seattle 98195, USA.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Comparative Study",
+              "Research Support, U.S. Gov't, P.H.S.",
+              "Research Support, Non-U.S. Gov't",
+              "Research Support, U.S. Gov't, Non-P.H.S.",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIGMS NIH HHS",
+                "acronym": "GM",
+                "grantId": "GM32165",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Duodenum",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Microsomes",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Microsomes, Liver",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Fentanyl",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 Enzyme System",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Mixed Function Oxygenases",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP3A"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "CYP3A protein, human",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Mixed Function Oxygenases",
+                "registryNumber": "EC 1.-"
+              },
+              {
+                "name": "Cytochrome P-450 Enzyme System",
+                "registryNumber": "9035-51-2"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "cytochrome P-450 CYP3A",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Fentanyl",
+                "registryNumber": "UF599785JZ"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "abs",
+                "site": "intl-dmd.aspetjournals.org",
+                "url": "http://intl-dmd.aspetjournals.org/cgi/content/abstract/25/9/1072"
+              },
+              {
+                "availability": "Free after 12 months",
+                "availabilityCode": "F12",
+                "documentStyle": "html",
+                "site": "intl-dmd.aspetjournals.org",
+                "url": "http://intl-dmd.aspetjournals.org/cgi/content/full/25/9/1072"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 188,
+          "hasReferences": "N",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "N",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "1997-11-05",
+          "dateOfCreation": "1997-10-06",
+          "dateOfRevision": "2022-03-18",
+          "firstPublicationDate": "1997-09-01",
+          "firstIndexDate": "2008-01-29",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

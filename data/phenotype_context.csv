@@ -1,0 +1,2 @@
+﻿query,label,HPO,iri,source,relation
+Hypoventilation,Hypoventilation,HP:0002791,http://purl.obolibrary.org/obo/HP_0002791,https://www.ebi.ac.uk/ols4/api/search?q=Hypoventilation&ontology=hp&rows=1,Related descriptive vocabulary only; the observed experimental endpoint has its own definition. Not a participant diagnosis or a causal gene-condition edge.

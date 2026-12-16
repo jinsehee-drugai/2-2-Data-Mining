@@ -1,0 +1,527 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:08.920897+00:00",
+  "url": "https://reactome.org/ContentService/search/query?query=CYP3A4&species=Homo+sapiens&cluster=true&rows=100",
+  "status": 200,
+  "body": {
+    "results": [
+      {
+        "entries": [
+          {
+            "dbId": "52639",
+            "stId": "R-HSA-52639",
+            "id": "R-HSA-52639",
+            "name": "<span class=\"highlighting\" >CYP3A4</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "<span class=\"highlighting\" >CYP3A4</span>",
+            "referenceIdentifier": "P08684",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P08684",
+            "disease": false
+          },
+          {
+            "dbId": "2980797",
+            "stId": "R-HSA-2980797",
+            "id": "R-HSA-2980797",
+            "name": "CYP3A43",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "CYP3A43",
+            "referenceIdentifier": "Q9HB55",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q9HB55",
+            "disease": false
+          }
+        ],
+        "typeName": "Protein",
+        "entriesCount": 2,
+        "rowCount": 2
+      },
+      {
+        "entries": [
+          {
+            "dbId": "9678766",
+            "stId": "R-HSA-9678766",
+            "id": "R-HSA-9678766",
+            "name": "<span class=\"highlighting\" >CYP3A4</span> binds <span class=\"highlighting\" >CYP3A4</span> inhibitors",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "These compounds are inhibitors of cytochrome P450 3A enzymes (von Moltke et al. 1999, Yeo & Yeo 2001, Xu et al. 2010, Temesgen 2013, Greenblatt & Harmatz 2015). Cytochrome P450 3A4 (<span class=\"highlighting\" >CYP3A4</span>) is the most broadly active drug-metabolizing enzyme in humans. It oxidizes and clears over half of all administered pharmaceuticals due to its promiscuity. By inhibiting <span class=\"highlighting\" >CYP3A4</span>, these drugs can enhance bioavailability and prolong the plasma half-life of antiretroviral drugs such as those used to treat HIV infection.",
+            "compartmentNames": [
+              "cytosol",
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "211948",
+            "stId": "R-HSA-211948",
+            "id": "R-HSA-211948",
+            "name": "<span class=\"highlighting\" >CYP3A4</span> can N-demethylate loperamide",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The CYP3A family are the most abundantly expressed P450s in human liver, accounting for around 50% of xenobiotic drug metabolism. <span class=\"highlighting\" >CYP3A4</span> is the most abundant member of the family and possesses broad specificity to a range of xenobiotics. Loperamide (LOP), an antidiarrheal, is mainly metabolized to desmethylloperamide (DLOP) through the N-demethylation pathway. This initial N-demethylation is carried out by <span class=\"highlighting\" >CYP3A4</span>.",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "endoplasmic reticulum lumen"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005788"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9758674",
+            "stId": "R-HSA-9758674",
+            "id": "R-HSA-9758674",
+            "name": "<span class=\"highlighting\" >CYP3A4</span> oxidizes PREDN,PREDL",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Prednisolone (PREDL) strongly induces the expression of cytochrome P450 3A4 (<span class=\"highlighting\" >CYP3A4</span>) in hepatic cells (Sumida et al, 2000; Usui et al, 2002). Co-application of the <span class=\"highlighting\" >CYP3A4</span> inhibitor ketoconazole with predisolone decreased urinary output of the metabolite 6beta-hydroxyprednisolone (6βOH-PREDL) significantly (Zürcher et al, 1989). As <span class=\"highlighting\" >CYP3A4</span> also hydroxylates cortisol to the 6betaOH-product (Peng et al, 2011) it is probable that <span class=\"highlighting\" >CYP3A4</span> oxidizes PREDN to 6βOH-PREDN, and PREDL to 6βOH-PREDL.",
+            "compartmentNames": [
+              "cytosol",
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9756169",
+            "stId": "R-HSA-9756169",
+            "id": "R-HSA-9756169",
+            "name": "<span class=\"highlighting\" >CYP3A4</span> monooxygenates ATV to 2-OH-ATV",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Atorvastatin (ATV) is hydroxylated to hydroxy-metabolites, predominantly by cytochrome P450 3A4 (<span class=\"highlighting\" >CYP3A4</span>) (Fujino et al. 2004, Park et al. 2008). Here, ATV hydroxylation to 2-hydroxyatorvastatin (2-OH-ATV, aka ortho-hydroxyatorvastatin) is described.",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9756162",
+            "stId": "R-HSA-9756162",
+            "id": "R-HSA-9756162",
+            "name": "<span class=\"highlighting\" >CYP3A4</span> monooxygenates ATV to 4-OH-ATV",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Atorvastatin (ATV) is hydroxylated to hydroxy-metabolites, predominantly by cytochrome P450 3A4 (<span class=\"highlighting\" >CYP3A4</span>) (Fujino et al. 2004, Park et al. 2008). Here, ATV hydroxylation to 4-hydroxyatorvastatin (4-OH-ATV, aka para-hydroxyatorvastatin) is described.",
+            "compartmentNames": [
+              "cytosol",
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9756180",
+            "stId": "R-HSA-9756180",
+            "id": "R-HSA-9756180",
+            "name": "<span class=\"highlighting\" >CYP3A4</span> monooxygenates ATVL to 4-OH-ATVL",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Atorvastatin lactone (ATVL) is hydroxylated to hydroxy-metabolites, predominantly by cytochrome P450 3A4 (<span class=\"highlighting\" >CYP3A4</span>) (Park et al. 2008). Statin lactones are metabolized to a much higher extent than their acid forms by CYP enzymes, suggesting that metabolism of the lactone is the relevant pathway for atorvastatin elimination (Jacobsen et al. 2000, Fujino et al. 2004, Filppula et al. 2021). Described here is the formation of 4-hydroxyatorvastatin lactone (4-OH-ATVL).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9756138",
+            "stId": "R-HSA-9756138",
+            "id": "R-HSA-9756138",
+            "name": "<span class=\"highlighting\" >CYP3A4</span> monooxygenates ATVL to 2-OH-ATVL",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Atorvastatin lactone (ATVL) is hydroxylated to hydroxy-metabolites, predominantly by cytochrome P450 3A4 (<span class=\"highlighting\" >CYP3A4</span>) (Park et al. 2008). Statin lactones are metabolized to a much higher extent than their acid forms by CYP enzymes, suggesting that metabolism of the lactone is the relevant pathway for atorvastatin elimination (Jacobsen et al. 2000, Fujino et al. 2004, Filppula et al. 2021). Described here is the formation of 2-hydroxyatorvastatin lactone (2-OH-ATVL).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9680865",
+            "stId": "R-HSA-9680865",
+            "id": "R-HSA-9680865",
+            "name": "<span class=\"highlighting\" >CYP3A4</span>, CYP2B6 bind ritonavir",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Ritonavir binds and inhibits Cytochrome P450 3A4 (<span class=\"highlighting\" >CYP3A4</span>), the most broadly active drug metabolizing enzyme in humans. <span class=\"highlighting\" >CYP3A4</span> oxidizes and clears over half of all administered pharmaceuticals due to its promiscuity, including antiretroviral drugs such as those used to treat HIV infection (Ernest et al. 2005). Ritonavir can thereby enhance bioavailability and prolong the plasma half life of antiretroviral drugs (Kharasch et al. 2008, Greenblatt & Harmatz 2015).<br><br>Ritonavir treatment is currently being investigated for patients with COVID-19 (many clinical trials, example registration nos. ChiCTR2000029603, ChiCTR2000029539, NCT04261270, NCT04255017) (Martinez 2020, Ortega et al. 2020, Cao et al. 2020, Deng et al. 2020, Harrison 2020). It turns out however that the best use of ritonavir is in combination with the SARS-CoV-2 nsp5 inhibitor nirmatrelvir, the combination approved and sold as Paxlovid (NCT04960202).",
+            "compartmentNames": [
+              "cytosol",
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "211959",
+            "stId": "R-HSA-211959",
+            "id": "R-HSA-211959",
+            "name": "CYP3A43 6b-hydroxylates TEST",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "CYP3A43 belongs to the cytochrome P450 3A family, of which <span class=\"highlighting\" >CYP3A4</span> is the most active member in the biotransformation of xenobiotics. Testosterone (TEST) metabolites are a major determinant of prostate growth and differentiation. CYP3A43, which is expressed in the prostate, exhibits minor 6-beta-hydroxylation activity towards TEST suggesting CYP3A43 may be involved in the etiology of prostate cancer (Domanski et al. 2001, Zeigler-Johnson et al. 2004).",
+            "compartmentNames": [
+              "smooth endoplasmic reticulum"
+            ],
+            "compartmentAccession": [
+              "0005790"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "213175",
+            "stId": "R-HSA-213175",
+            "id": "R-HSA-213175",
+            "name": "CYP3A4,5 oxidise AFB1 to AFXBO",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Aflatoxins are produced by the fungal molds Aspergillus flavus and Aspergillus parasiticus. Dietary contamination accounts for adverse health problems including liver cancer therby classifying aflatoxins as Group 1 carcinogens in humans. The B1 form of aflatoxin (AFB1) is especially carcinogenic in a number of species including humans.<br>AFB1 requires microsomal oxidation to produce epoxides which are the cause of their toxic and carcinogenic effects. In humans, both <span class=\"highlighting\" >CYP3A4</span> and CYP3A5 are able to produce epoxide stereoisomers of AFB1, the most potent being aflatoxin B1 exo-8,9-oxide (AFXBO) (Gallagher et al. 1996).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "endoplasmic reticulum lumen"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005788"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5423664",
+            "stId": "R-HSA-5423664",
+            "id": "R-HSA-5423664",
+            "name": "CYP3A4,5 hydroxylates AFB1 to AFQ1",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Metabolites that are formed from aflatoxin B1 (AFB1) include AFQ1, AFM1 and AFP1 (Gallagher et al. 1996). These metabolites and other naturally occurring aflatoxins (G1, B2 and G2) are poorer substrates for epoxidation and, consequently, are less mutagenic, carcinogenic and toxic than AFB1. AFB1 metabolites can be useful biomarkers of human exposure to aflatoxins and AFM1, AFQ1 and AFP1 have all been detected in human urine samples (Groopman et al. 1985). Cytochrome P450 3A4 and 3A5 are the predominant enzymes involved in AFQ1 (3-hydroxy aflatoxin) production (Raney et al. 1992).",
+            "compartmentNames": [
+              "cytosol",
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5423672",
+            "stId": "R-HSA-5423672",
+            "id": "R-HSA-5423672",
+            "name": "CYP1A2, 3A4 oxidise AFB1 to AFNBO",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Aflatoxin B1 (AFB1) requires microsomal oxidation to produce epoxides which cause the toxic and carcinogenic effects. In humans, cytochrome P450 enzymes produce epoxide stereoisomers of AFB1, the most potent being aflatoxin exo-8,9-oxide (AFNBO). <span class=\"highlighting\" >CYP3A4</span> and CYP1A2 can also produce aflatoxin B1-endo-8,9-epoxide (Raney et al. 1992, Ueng et al. 1995).",
+            "compartmentNames": [
+              "cytosol",
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "156526",
+            "stId": "R-HSA-156526",
+            "id": "R-HSA-156526",
+            "name": "CYP1A2,3A4,3A5,2A13 oxidise AFB1 to AFXBO",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Aflatoxin B1 (AFB1) requires microsomal oxidation to produce epoxides which cause the toxic and carcinogenic effects. In humans, cytochrome P450 enzymes produce epoxide stereoisomers of AFB1, the most potent being aflatoxin exo-8,9-oxide (AFXBO). This conversion is carried out by at least four P450s; 1A2, 3A4, 3A5 and 2A13. <span class=\"highlighting\" >CYP3A4</span> mainly produces the exo form whereas CYP1A2 produces a racemic mixture of exo and endo forms (Gallagher et al. 1996, He et al. 2006).",
+            "compartmentNames": [
+              "cytosol",
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9753285",
+            "stId": "R-HSA-9753285",
+            "id": "R-HSA-9753285",
+            "name": "CYP2E1 monooxygenates APAP to NAPQI",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "A small percentage (5-15%) of acetaminophen (APAP) is converted to the reactive metabolite N-acetyl-p-benzoquinone imine (NAPQI) primarily by cytochrome P450 CYP2E1 (Manyike et al. 2000). Other P450s such as CYP1A2 and <span class=\"highlighting\" >CYP3A4</span> may also be capable of mediating this transformation (Thummel et al. 1993, Zaher et al. 1998). In human volunteers, increasing therapeutic doses of APAP were found to increase the turnover of glutathione (GSH) (Lauterburg & Mitchell 1987) and APAP-protein adducts could be measured from APAP overdose patients (Davern et al. 2006). Cysteine residues in proteins are the major targets for covalent modification by NAPQI, the primary cause of APAP-induced hepatotoxicity (Streeter et al. 1984). APAP-induced hepatotoxicity occurs when APAP is taken as an acute oral dose exceeding 150 mg/kg in children and 7.5 grams in adults within 24 hours. Acutely increased levels of APAP saturates Phase II glucuronidation and sulfation detoxification pathways in the liver, shifting APAP to Phase I oxidation and producing high levels of NAPQI. Excess NAPQI overwhelms the glutathione conjugation pathway leading to glutathione store depletion in the liver. Excess NAPQI leads to increased oxidative stress with the formation of toxic free radicals which bind to cellular proteins forming APAP protein adducts leading to DNA fragmentation, especially in the mitochondria (Yoon et al. 2016).<br><br>The antituberculosis drug isoniazid can induce CYP2E1, which increases APAP oxidation, promotes GSH depletion and NAPQI formation and ultimately leads to increased hepatotoxicity (Epstein et al. 1991, Zand et al. 1993).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Reaction",
+        "entriesCount": 14,
+        "rowCount": 14
+      },
+      {
+        "entries": [
+          {
+            "dbId": "9679000",
+            "stId": "R-HSA-9679000",
+            "id": "R-HSA-9679000",
+            "name": "<span class=\"highlighting\" >CYP3A4</span>:<span class=\"highlighting\" >CYP3A4</span> inhibitors",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9680864",
+            "stId": "R-HSA-9680864",
+            "id": "R-HSA-9680864",
+            "name": "<span class=\"highlighting\" >CYP3A4</span>,CYP2B6:ritinovir",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Complex",
+        "entriesCount": 2,
+        "rowCount": 2
+      },
+      {
+        "entries": [
+          {
+            "dbId": "9680941",
+            "stId": "R-HSA-9680941",
+            "id": "R-HSA-9680941",
+            "name": "<span class=\"highlighting\" >CYP3A4</span>, CYP2B6",
+            "type": "Set",
+            "exactType": "DefinedSet",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5423680",
+            "stId": "R-HSA-5423680",
+            "id": "R-HSA-5423680",
+            "name": "CYP3A4,5",
+            "type": "Set",
+            "exactType": "DefinedSet",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Set",
+        "entriesCount": 2,
+        "rowCount": 2
+      },
+      {
+        "entries": [
+          {
+            "dbId": "9754706",
+            "stId": "R-HSA-9754706",
+            "id": "R-HSA-9754706",
+            "name": "Atorvastatin ADME",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Atorvastatin (ATV, brand name Lipitor), is a lipid-lowering drug of the statin class of medications. It inhibits the endogenous production of cholesterol in the liver, thereby lowering abnormally high cholesterol and lipid levels, and ultimately reducing the risk of cardiovascular disease. Statins inhibit the enzyme hydroxymethylglutaryl-coenzyme A reductase (HMGCR) , which catalyzes the critical step in cholesterol biosynthesis of HMG-CoA conversion to mevalonic acid. Statins are the most commonly prescribed medication for treating abnormal lipid levels (Malhotra & Goa 2001). ATV and its hydroxy-metabolites collectively inhibit HMGCR to reduce circulating low-density lipoprotein cholesterol. <br><br>ATV is transported in the blood almost exclusively bound to plasma proteins (>98%) (Lennernas 2003), and  is subject to pre‑systemic clearance at the gastrointestinal tract and to first‑pass hepatic clearance, which explains its low systemic bioavailability (~12%) (Garcia et al. 2003). Organic anion transporters OATP1B1, OATP1B3 and OATP2B1, encoded by SLCO1B1, SLCO1B3, and SLCO2B1, respectively  are expressed on the sinusoidal membrane of hepatocytes and can facilitate the liver uptake of drugs such as ATV (Kalliokoski & Niemi 2009).<br><br>In hepatocytes (and to a lesser extent, the GI tract), ATV can be hydroxylated by cytochrome P450 3A4 (<span class=\"highlighting\" >CYP3A4</span>) to hydroxy-metabolites, or undergo lactonization via an unstable acyl glucuronide intermediate to ATV lactone (ATVL) mediated by UGT1A3 and 1A1. ATVL may also be hydroxylated by <span class=\"highlighting\" >CYP3A4</span> to hydroxylactone-metabolites. The lactone metabolites are inactive against HMGCR, but can be hydrolyzed via paraoxonases (PONs) to their corresponding hydroxy acids, which are active against HMGCR. Elimination of ATV and its metabolites is principally biliary with apparently no significant enterohepatic recirculation. Half-life (t1/2) is approximately 14 h for atorvastatin and 20–30 h for its metabolites (Schachter 2005).",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "9679191",
+            "stId": "R-HSA-9679191",
+            "id": "R-HSA-9679191",
+            "name": "Potential therapeutics for SARS",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The search for drugs to prevent or reduce the severity of human infection with SARS-CoV-1 or SARS-CoV-2 has centered on ones that are effective in treatment of human infections with other RNA viruses or in diminishing cytokine storms and other pathologies due to destructive host reactions. The interactions of a large number of these candidate drugs with their known viral and human protein targets are annotated, as are some drugs that inhibit Cytochrome P450 (CYP) oxidoreductases to prolong the plasma half-lives of antiviral drugs. In addition, effects of these drugs on unrelated essential human proteins, that might limit their use in vivo, are annotated.<p>A notable success of this search is a combination treatment, Paxlovid (NCT04960202), involving ritonavir, an inhibitor of <span class=\"highlighting\" >CYP3A4</span> and CYP2B6 oxidoreductases, and nirmatrelvir, an inhibitor of SARS-CoV-2 3CLp protease, to block steps in maturation of viral replicase proteins (Hashemian et al. 2023).",
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": true
+          }
+        ],
+        "typeName": "Pathway",
+        "entriesCount": 2,
+        "rowCount": 2
+      }
+    ],
+    "rowCount": 22,
+    "numberOfGroups": 5,
+    "numberOfMatches": 22
+  }
+}

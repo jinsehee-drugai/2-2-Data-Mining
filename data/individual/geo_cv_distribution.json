@@ -1,0 +1,182 @@
+{
+ "NAC": {
+  "n_genes": 17580,
+  "n_oud": 20,
+  "cv_median": 22.4,
+  "cv_percentiles": {
+   "1": 6.6,
+   "5": 8.8,
+   "10": 10.6,
+   "25": 14.7,
+   "50": 22.4,
+   "75": 34.0,
+   "90": 47.6,
+   "95": 58.5,
+   "99": 86.2
+  },
+  "genes": {
+   "OPRM1": {
+    "cv": 30.7,
+    "median_cpm": 125.89,
+    "top_pct_all": 30.8,
+    "top_pct_matched": 7.6,
+    "band_n": 1634
+   },
+   "OPRK1": {
+    "cv": 26.4,
+    "median_cpm": 55.63,
+    "top_pct_all": 40.0,
+    "top_pct_matched": 16.3,
+    "band_n": 2490
+   },
+   "OPRD1": {
+    "cv": 20.6,
+    "median_cpm": 17.7,
+    "top_pct_all": 55.1,
+    "top_pct_matched": 45.9,
+    "band_n": 2674
+   },
+   "OPRL1": {
+    "cv": 32.1,
+    "median_cpm": 3.03,
+    "top_pct_all": 28.2,
+    "top_pct_matched": 51.5,
+    "band_n": 2049
+   },
+   "ARRB2": {
+    "cv": 11.5,
+    "median_cpm": 17.35,
+    "top_pct_all": 86.8,
+    "top_pct_matched": 89.8,
+    "band_n": 2671
+   },
+   "ABCB1": {
+    "cv": 25.5,
+    "median_cpm": 43.18,
+    "top_pct_all": 42.1,
+    "top_pct_matched": 19.9,
+    "band_n": 2682
+   },
+   "CYP3A4": {
+    "status": "검정집합에 없음(저발현 탈락 또는 미대응)"
+   },
+   "CYP3A5": {
+    "status": "검정집합에 없음(저발현 탈락 또는 미대응)"
+   },
+   "UGT2B7": {
+    "status": "검정집합에 없음(저발현 탈락 또는 미대응)"
+   },
+   "CHRNB2": {
+    "cv": 15.9,
+    "median_cpm": 51.98,
+    "top_pct_all": 70.8,
+    "top_pct_matched": 47.7,
+    "band_n": 2542
+   },
+   "PDYN": {
+    "cv": 53.0,
+    "median_cpm": 243.39,
+    "top_pct_all": 7.0,
+    "top_pct_matched": 0.6,
+    "band_n": 786
+   },
+   "COMT": {
+    "cv": 15.9,
+    "median_cpm": 28.33,
+    "top_pct_all": 71.1,
+    "top_pct_matched": 56.4,
+    "band_n": 2775
+   }
+  }
+ },
+ "DLPFC": {
+  "n_genes": 16977,
+  "n_oud": 20,
+  "cv_median": 16.8,
+  "cv_percentiles": {
+   "1": 5.2,
+   "5": 7.0,
+   "10": 8.2,
+   "25": 11.2,
+   "50": 16.8,
+   "75": 26.2,
+   "90": 37.0,
+   "95": 45.5,
+   "99": 74.6
+  },
+  "genes": {
+   "OPRM1": {
+    "cv": 16.6,
+    "median_cpm": 82.57,
+    "top_pct_all": 50.5,
+    "top_pct_matched": 15.3,
+    "band_n": 2015
+   },
+   "OPRK1": {
+    "cv": 15.3,
+    "median_cpm": 18.79,
+    "top_pct_all": 55.6,
+    "top_pct_matched": 45.5,
+    "band_n": 2496
+   },
+   "OPRD1": {
+    "cv": 11.1,
+    "median_cpm": 41.55,
+    "top_pct_all": 75.8,
+    "top_pct_matched": 58.5,
+    "band_n": 2624
+   },
+   "OPRL1": {
+    "cv": 31.8,
+    "median_cpm": 3.11,
+    "top_pct_all": 15.3,
+    "top_pct_matched": 29.9,
+    "band_n": 1934
+   },
+   "ARRB2": {
+    "cv": 9.8,
+    "median_cpm": 25.5,
+    "top_pct_all": 82.5,
+    "top_pct_matched": 81.8,
+    "band_n": 2586
+   },
+   "ABCB1": {
+    "cv": 26.4,
+    "median_cpm": 39.82,
+    "top_pct_all": 24.6,
+    "top_pct_matched": 6.1,
+    "band_n": 2647
+   },
+   "CYP3A4": {
+    "status": "검정집합에 없음(저발현 탈락 또는 미대응)"
+   },
+   "CYP3A5": {
+    "status": "검정집합에 없음(저발현 탈락 또는 미대응)"
+   },
+   "UGT2B7": {
+    "status": "검정집합에 없음(저발현 탈락 또는 미대응)"
+   },
+   "CHRNB2": {
+    "cv": 13.1,
+    "median_cpm": 62.06,
+    "top_pct_all": 65.7,
+    "top_pct_matched": 33.6,
+    "band_n": 2345
+   },
+   "PDYN": {
+    "cv": 34.7,
+    "median_cpm": 3.5,
+    "top_pct_all": 12.0,
+    "top_pct_matched": 21.6,
+    "band_n": 1956
+   },
+   "COMT": {
+    "cv": 14.6,
+    "median_cpm": 21.53,
+    "top_pct_all": 58.5,
+    "top_pct_matched": 46.1,
+    "band_n": 2528
+   }
+  }
+ }
+}

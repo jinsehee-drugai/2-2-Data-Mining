@@ -1,0 +1,193 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:10.827094+00:00",
+  "url": "https://reactome.org/ContentService/search/query?query=CYP2C8&species=Homo+sapiens&cluster=true&rows=100",
+  "status": 200,
+  "body": {
+    "results": [
+      {
+        "entries": [
+          {
+            "dbId": "211009",
+            "stId": "R-HSA-211009",
+            "id": "R-HSA-211009",
+            "name": "<span class=\"highlighting\" >CYP2C8</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "<span class=\"highlighting\" >CYP2C8</span>",
+            "referenceIdentifier": "P10632",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P10632",
+            "disease": false
+          }
+        ],
+        "typeName": "Protein",
+        "entriesCount": 1,
+        "rowCount": 1
+      },
+      {
+        "entries": [
+          {
+            "dbId": "211910",
+            "stId": "R-HSA-211910",
+            "id": "R-HSA-211910",
+            "name": "<span class=\"highlighting\" >CYP2C8</span> inactivates paclitaxel by 6alpha-hydroxylation",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Paclitaxel (Taxol) is a naturally occurring member of the taxane family of antitumor drugs. It acts by stabilizing microtubules. Paclitaxel is inactivated in human liver by <span class=\"highlighting\" >CYP2C8</span>, which catalyzes 6alpha-hydroxylation of paclitaxel.",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "endoplasmic reticulum lumen"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005788"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "2161899",
+            "stId": "R-HSA-2161899",
+            "id": "R-HSA-2161899",
+            "name": "Arachidonate is epoxidated to 8,9-EET by CYP(5)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Several cytochrome P450s (CYPs) convert arachidonate to 8,9-epoxyeicosatrienoate (8,9-EET). The CYPs and their references are: CYP1A1, CYP1A2, CYP1B1 (Choudhary et al. 2004); <span class=\"highlighting\" >CYP2C8</span>, CYP2C9 (Rifkind et al. 1995); CYP2C19 (Bylund et al. 1998, Rifkind et al. 1995); CYP2J2 (Wu et al. 1996).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9915997",
+            "stId": "R-HSA-9915997",
+            "id": "R-HSA-9915997",
+            "name": "Arachidonate is epoxidated to 14,15-EET by CYP(5)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Several cytochrome P450s (CYPs) convert arachidonate to 14,15-epoxyeicosatrienoate (14,15-EET). The CYPs and their references are: CYP1A1, CYP1A2, CYP1B1 (Choudhary et al. 2004); <span class=\"highlighting\" >CYP2C8</span>, CYP2C9 (Rifkind et al. 1995); CYP2C19 (Bylund et al. 1998, Rifkind et al. 1995); CYP2J2 (Wu et al. 1996).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9915971",
+            "stId": "R-HSA-9915971",
+            "id": "R-HSA-9915971",
+            "name": "Arachidonate is epoxidated to 11,12-EET by CYP(5)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Several cytochrome P450s (CYPs) convert arachidonate to 11,12-epoxyeicosatrienoate (1,12-EET).  The CYPs and their references are: CYP1A1, CYP1A2, CYP1B1 (Choudhary et al. 2004); <span class=\"highlighting\" >CYP2C8</span>, CYP2C9 (Rifkind et al. 1995); CYP2C19 (Bylund et al. 1998, Rifkind et al. 1995); CYP2J2 (Wu et al. 1996).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "2161814",
+            "stId": "R-HSA-2161814",
+            "id": "R-HSA-2161814",
+            "name": "Arachidonate is hydroxylated to 19-HETE by CYP(2)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Several cytochrome P450s (CYPs) convert arachidonate to 19-hydroxyeicosatetraenoic acid (19-HETE).  The CYPs and their references are as follows: <span class=\"highlighting\" >CYP2C8</span> (Bylund et al. 1998); CYP2C9 (Bylund et al. 1998); CYP2C19 (Bylund et al. 1998); CYP4A11 (Gainer et al. 2005); CYP2U1 (Chuang et al. 2004); CYP1A1, CYP1A2, CYP1B1 (Choudhary et al. 2004).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "endoplasmic reticulum lumen"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005788"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Reaction",
+        "entriesCount": 5,
+        "rowCount": 5
+      },
+      {
+        "entries": [
+          {
+            "dbId": "3215460",
+            "stId": "R-HSA-3215460",
+            "id": "R-HSA-3215460",
+            "name": "Cytochrome P450 (<span class=\"highlighting\" >CYP2C8</span> based)",
+            "type": "Set",
+            "exactType": "CandidateSet",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "This CandidateSet contains sequences identified by William Pearson's analysis of Reactome catalyst entities. Catalyst entity sequences were used to identify analagous sequences that shared overall homology and active site homology. Sequences in this Candidate set were identified in an April 24, 2012 analysis. Further candidates were identified by Ralf Stephan in a July 15, 2023 analysis.",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane"
+            ],
+            "compartmentAccession": [
+              "0005789"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Set",
+        "entriesCount": 1,
+        "rowCount": 1
+      }
+    ],
+    "rowCount": 7,
+    "numberOfGroups": 3,
+    "numberOfMatches": 7
+  }
+}

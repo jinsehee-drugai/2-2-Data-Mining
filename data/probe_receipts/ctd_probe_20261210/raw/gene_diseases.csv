@@ -1,0 +1,70 @@
+# Input,DiseaseName,DiseaseID,GeneSymbol,GeneID,DiseaseCategories,DirectEvidence,OmimIDs,PubMedIDs
+oprm1,AIDS Dementia Complex,MESH:D015526,OPRM1,4988,Immune system disease|Infection|Mental disorder|Nervous system disease|Viral disease,marker/mechanism,,27400929
+oprm1,Alcoholism,MESH:D000437,OPRM1,4988,Mental disorder|Substance-related disorder,marker/mechanism,,12815747
+oprm1,Amphetamine-Related Disorders,MESH:D019969,OPRM1,4988,Mental disorder|Substance-related disorder,marker/mechanism,,16402083
+oprm1,Cocaine-Related Disorders,MESH:D019970,OPRM1,4988,Mental disorder|Substance-related disorder,marker/mechanism,,12815747|16893609|18762918
+oprm1,Constipation,MESH:D003248,OPRM1,4988,Signs and symptoms,marker/mechanism,,27192616
+oprm1,Dyskinesias,MESH:D020820,OPRM1,4988,Nervous system disease|Signs and symptoms,marker/mechanism,,16435402
+oprm1,"Encephalitis, Viral",MESH:D018792,OPRM1,4988,Infection|Nervous system disease|Viral disease,marker/mechanism,,27400929
+oprm1,Epilepsy,MESH:D004827,OPRM1,4988,Nervous system disease,marker/mechanism,,2415332
+oprm1,Hepatic Encephalopathy,MESH:D006501,OPRM1,4988,Digestive system disease|Metabolic disease|Nervous system disease,marker/mechanism,,11991257
+oprm1,Hepatitis C,MESH:D006526,OPRM1,4988,Digestive system disease|Infection|Viral disease,marker/mechanism,,12937158|17299060
+oprm1,Heroin Dependence,MESH:D006556,OPRM1,4988,Mental disorder|Substance-related disorder,marker/mechanism,,20201854
+oprm1,Hyperalgesia,MESH:D006930,OPRM1,4988,Nervous system disease|Signs and symptoms,marker/mechanism,,17996026
+oprm1,"Hypotension, Orthostatic",MESH:D007024,OPRM1,4988,Cardiovascular disease|Nervous system disease,marker/mechanism,,2981652
+oprm1,Morphine Dependence,MESH:D009021,OPRM1,4988,Mental disorder|Substance-related disorder,marker/mechanism,,3720824
+oprm1,Movement Disorders,MESH:D009069,OPRM1,4988,Nervous system disease,marker/mechanism,,20298714
+oprm1,Nausea,MESH:D009325,OPRM1,4988,Signs and symptoms,marker/mechanism,,27192616
+oprm1,Neuralgia,MESH:D009437,OPRM1,4988,Nervous system disease|Signs and symptoms,marker/mechanism,,14718584|18400411
+oprm1,Pruritus,MESH:D011537,OPRM1,4988,Signs and symptoms|Skin disease,marker/mechanism,,27192616
+oprm1,"Psychoses, Substance-Induced",MESH:D011605,OPRM1,4988,Mental disorder|Poisoning|Substance-related disorder,marker/mechanism,,16402083
+oprm1,Respiratory Insufficiency,MESH:D012131,OPRM1,4988,Respiratory tract disease,marker/mechanism,,27192616
+oprm1,Seizures,MESH:D012640,OPRM1,4988,Nervous system disease|Signs and symptoms,marker/mechanism,,1675896|18042875
+oprm1,Substance-Related Disorders,MESH:D019966,OPRM1,4988,Mental disorder|Substance-related disorder,marker/mechanism,,27192616
+grk2,"Arthritis, Rheumatoid",MESH:D001172,GRK2,156,Connective tissue disease|Immune system disease|Musculoskeletal disease,marker/mechanism,,10094932
+grk2,Cardiomegaly,MESH:D006332,GRK2,156,Cardiovascular disease|Pathology (anatomical condition),marker/mechanism,,11901213
+grk2,Cardiomyopathies,MESH:D009202,GRK2,156,Cardiovascular disease,therapeutic,,17008600
+grk2,Cardiotoxicity,MESH:D066126,GRK2,156,Cardiovascular disease|Drug-related side effect|Pathology (process)|Wounds and injuries,marker/mechanism,,39914624
+grk2,Cardiovascular Diseases,MESH:D002318,GRK2,156,Cardiovascular disease,marker/mechanism,,26032411
+grk2,Congenital Abnormalities,MESH:D000013,GRK2,156,Congenital abnormality,marker/mechanism,,17008600
+grk2,"Dermatitis, Allergic Contact",MESH:D017449,GRK2,156,Immune system disease|Skin disease,marker/mechanism,,16033404
+grk2,Embryo Loss,MESH:D020964,GRK2,156,Pathology (process)|Pregnancy complication,marker/mechanism,,17008600
+grk2,Heart Failure,MESH:D006333,GRK2,156,Cardiovascular disease,marker/mechanism,,26670611
+grk2,Hypertension,MESH:D006973,GRK2,156,Cardiovascular disease,marker/mechanism,,11901213
+grk6,"Arthritis, Rheumatoid",MESH:D001172,GRK6,2870,Connective tissue disease|Immune system disease|Musculoskeletal disease,marker/mechanism,,10094932
+gnb2 [No associated data found],,,,,,,,
+ogfr [No associated data found],,,,,,,,
+vgf,Hyperphagia,MESH:D006963,VGF,7425,Signs and symptoms,therapeutic,,12177191
+vgf,Obesity,MESH:D009765,VGF,7425,Nutrition disorder|Signs and symptoms,therapeutic,,12177191
+vgf,Stomach Ulcer,MESH:D013276,VGF,7425,Digestive system disease,therapeutic,,20805684
+chrnb2,Alzheimer Disease,MESH:D000544,CHRNB2,1141,Mental disorder|Nervous system disease,marker/mechanism,,17192785
+chrnb2,Anxiety Disorders,MESH:D001008,CHRNB2,1141,Mental disorder,marker/mechanism,,23419392
+chrnb2,Attention Deficit Disorder with Hyperactivity,MESH:D001289,CHRNB2,1141,Mental disorder,marker/mechanism,,21748252
+chrnb2,Autistic Disorder,MESH:D001321,CHRNB2,1141,Mental disorder,marker/mechanism,,15046869
+chrnb2,"Epilepsy, Frontal Lobe",MESH:D017034,CHRNB2,1141,Nervous system disease,marker/mechanism,,14996991
+chrnb2,"Epilepsy, Nocturnal Frontal Lobe, Type 3",MESH:C565334,CHRNB2,1141,Nervous system disease,marker/mechanism,605375,
+chrnb2,Hypothermia,MESH:D007035,CHRNB2,1141,Signs and symptoms,marker/mechanism,,14982698
+chrnb2,Inflammation,MESH:D007249,CHRNB2,1141,Pathology (process),therapeutic,,20943775
+chrnb2,Nerve Degeneration,MESH:D009410,CHRNB2,1141,Pathology (process),therapeutic,,21715663
+chrnb2,"Reflex, Abnormal",MESH:D012021,CHRNB2,1141,Nervous system disease|Signs and symptoms,therapeutic,,23419392
+chrnb2,Sleep Wake Disorders,MESH:D012893,CHRNB2,1141,Mental disorder|Nervous system disease|Signs and symptoms,marker/mechanism,,12228730
+chrnb2,Substance Withdrawal Syndrome,MESH:D013375,CHRNB2,1141,Mental disorder|Substance-related disorder,marker/mechanism,,18184829
+chrnb2,Sudden Infant Death,MESH:D013398,CHRNB2,1141,Pathology (process),marker/mechanism,,22000980
+adra2c,Cardiomegaly,MESH:D006332,ADRA2C,152,Cardiovascular disease|Pathology (anatomical condition),marker/mechanism,,20083574
+adra2c,Fibrosis,MESH:D005355,ADRA2C,152,Pathology (process),marker/mechanism,,20083574
+adra2c,Heart Failure,MESH:D006333,ADRA2C,152,Cardiovascular disease,marker/mechanism,,12374873
+cyp3a4,Breast Neoplasms,MESH:D001943,CYP3A4,1576,Cancer|Skin disease,marker/mechanism,,15496535
+cyp3a4,"Carcinoma, Ovarian Epithelial",MESH:D000077216,CYP3A4,1576,Cancer|Endocrine system disease|Urogenital disease (female),marker/mechanism,,35622184
+cyp3a4,Chemical and Drug Induced Liver Injury,MESH:D056486,CYP3A4,1576,Digestive system disease|Drug-related side effect|Poisoning,marker/mechanism,,28762043
+cyp3a4,Hepatitis C,MESH:D006526,CYP3A4,1576,Digestive system disease|Infection|Viral disease,marker/mechanism,,8864187
+cyp3a4,Osteosarcoma,MESH:D012516,CYP3A4,1576,Cancer,marker/mechanism,,17279585
+cyp3a4,Prostatic Neoplasms,MESH:D011471,CYP3A4,1576,Cancer|Urogenital disease (male),marker/mechanism,,15496535
+cyp3a4,Torsades de Pointes,MESH:D016171,CYP3A4,1576,Cardiovascular disease|Pathology (process),marker/mechanism,,15875343
+cyp2c8,Autism Spectrum Disorder,MESH:D000067877,CYP2C8,1558,Mental disorder,marker/mechanism,,35663546
+cyp2c8,"Carcinoma, Hepatocellular",MESH:D006528,CYP2C8,1558,Cancer|Digestive system disease,marker/mechanism,,28284560
+cyp2c8,Drug-Related Side Effects and Adverse Reactions,MESH:D064420,CYP2C8,1558,Drug-related side effect,marker/mechanism,,27736846
+cyp2c8,Kidney Diseases,MESH:D007674,CYP2C8,1558,Urogenital disease (female)|Urogenital disease (male),marker/mechanism,,18769365
+cyp2c8,Nervous System Diseases,MESH:D009422,CYP2C8,1558,Nervous system disease,marker/mechanism,,21245421
+cyp2c8,Peripheral Nervous System Diseases,MESH:D010523,CYP2C8,1558,Nervous system disease,marker/mechanism,,27736846
+cyp2c8,Precursor Cell Lymphoblastic Leukemia-Lymphoma,MESH:D054198,CYP2C8,1558,Blood disease|Cancer|Immune system disease|Lymphatic disease,marker/mechanism,,22674224
+cyp2c8,Rhabdomyolysis,MESH:D012206,CYP2C8,1558,Musculoskeletal disease,marker/mechanism,,15365880

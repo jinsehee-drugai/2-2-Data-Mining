@@ -1,0 +1,10 @@
+
+{ "head": { "link": [], "vars": ["s", "t"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/110" }	, "t": { "type": "literal", "value": "Picrotoxin" }},
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/111" }	, "t": { "type": "literal", "value": "Fipronil" }},
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/112" }	, "t": { "type": "literal", "value": "Lindane" }},
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/113" }	, "t": { "type": "literal", "value": "RDX" }},
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/115" }	, "t": { "type": "literal", "value": "Dieldrin" }},
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/344" }	, "t": { "type": "literal", "value": "Heptachlor" }},
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/345" }	, "t": { "type": "literal", "value": "Endosulfan" }} ] } }

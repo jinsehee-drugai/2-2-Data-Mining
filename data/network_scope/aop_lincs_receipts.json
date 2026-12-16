@@ -1,0 +1,194 @@
+{
+ "retrieved_utc": "2026-12-11T21:34:07+00:00",
+ "purpose": "AOP·LINCS 재조회 (2026-12-12).",
+ "results": {
+  "total_aops": "604",
+  "mu_agonism_aops": [
+   {
+    "aop": "233",
+    "title": "Mu Opioid Receptor Agonism leading to Analgesia via K Channel Opening"
+   },
+   {
+    "aop": "234",
+    "title": "Mu Opioid Receptor Agonism leading to Analgesia via Ca Channel Inhibition"
+   }
+  ],
+  "respiratory_key_event_search": {
+   "terms": [
+    "respiratory depression",
+    "hypoventilation",
+    "respiratory rate",
+    "breathing",
+    "apnea",
+    "apnoea",
+    "ventilation",
+    "hypoxia",
+    "respiratory failure",
+    "respiratory distress",
+    "dysfunction of respiratory",
+    "asphyx",
+    "oxygen saturation",
+    "minute volume"
+   ],
+   "hits": [
+    {
+     "aop": "320",
+     "aop_title": "Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality",
+     "key_event": "Increase, the risk of acute respiratory failure"
+    },
+    {
+     "aop": "377",
+     "aop_title": "Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)",
+     "key_event": "Increase, the risk of acute respiratory failure"
+    },
+    {
+     "aop": "377",
+     "aop_title": "Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)",
+     "key_event": "Multi Organ Failure involving Acute Respiratory Distress Syndrome"
+    },
+    {
+     "aop": "16",
+     "aop_title": "Acetylcholinesterase inhibition leading to acute mortality",
+     "key_event": "Respiratory distress/arrest"
+    },
+    {
+     "aop": "473",
+     "aop_title": "Energy deposition from internalized Ra-226 decay lower oxygen binding capacity of hemocyanin",
+     "key_event": "Increase, pulmonate breathing"
+    },
+    {
+     "aop": "481",
+     "aop_title": "AOPs of amorphous silica nanoparticles: ROS-mediated oxidative stress increased respiratory dysfunction and diseases.",
+     "key_event": "Dysfunction of respiratory system"
+    },
+    {
+     "aop": "546",
+     "aop_title": "Succinate dehydrogenase inactivation leads to cancer through hypoxic-like mechanisms",
+     "key_event": "N/A, hypoxia"
+    },
+    {
+     "aop": "94",
+     "aop_title": "Sodium channel inhibition leading to congenital malformations",
+     "key_event": "N/A, hypoxia"
+    },
+    {
+     "aop": "94",
+     "aop_title": "Sodium channel inhibition leading to congenital malformations",
+     "key_event": "Respiratory distress/arrest"
+    }
+   ]
+  },
+  "respiratory_adverse_outcomes": [
+   {
+    "aop": "196",
+    "aop_title": "Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation",
+    "adverse_outcome": "Increased Respiratory irritability and Chronic Cough, "
+   },
+   {
+    "aop": "377",
+    "aop_title": "Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)",
+    "adverse_outcome": "Multi Organ Failure involving Acute Respiratory Distress Syndrome"
+   },
+   {
+    "aop": "39",
+    "aop_title": "Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response",
+    "adverse_outcome": "Increase, Allergic Respiratory Hypersensitivity Response"
+   },
+   {
+    "aop": "481",
+    "aop_title": "AOPs of amorphous silica nanoparticles: ROS-mediated oxidative stress increased respiratory dysfunction and diseases.",
+    "adverse_outcome": "Increased incidence of respiratory disease"
+   },
+   {
+    "aop": "481",
+    "aop_title": "AOPs of amorphous silica nanoparticles: ROS-mediated oxidative stress increased respiratory dysfunction and diseases.",
+    "adverse_outcome": "Dysfunction of respiratory system"
+   }
+  ],
+  "key_events_containing_depression": [
+   "Increased, depression"
+  ],
+  "lincs_phase1": {
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_pert_info.txt.gz",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-14T18:58:35+00:00",
+   "n_rows": 51383,
+   "n_compounds_trt_cp": 20413,
+   "sha256": "b1945b3fde51021865b12269929cc78ccf2665be27f53a4da9336e4ddcf4b42f",
+   "matched_by_name_or_inchikey_prefix": {
+    "fentanyl": [],
+    "buprenorphine": []
+   }
+  },
+  "lincs_phase2": {
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_pert_info.txt.gz",
+   "http_status": 200,
+   "n_rows": 2170,
+   "n_compounds_trt_cp": 1796,
+   "matched_by_name_or_inchikey_prefix": {
+    "fentanyl": [],
+    "buprenorphine": []
+   }
+  }
+ },
+ "receipts": [
+  {
+   "tag": "total_aops",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 1,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT (COUNT(DISTINCT ?a) AS ?n) WHERE {?a a aopo:AdverseOutcomePathway}",
+   "raw": "raw/total_aops.json"
+  },
+  {
+   "tag": "ke1425_aops",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 2,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?a ?t WHERE {?a a aopo:AdverseOutcomePathway ; aopo:has_key_event <https://identifiers.org/aop.events/1425> ; dc:title ?t}",
+   "raw": "raw/ke1425_aops.json"
+  },
+  {
+   "tag": "respiratory_ke_broad",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 9,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT DISTINCT ?a ?at ?et WHERE {?e a aopo:KeyEvent ; dc:title ?et . FILTER(CONTAINS(LCASE(?et),\"respiratory depression\") || CONTAINS(LCASE(?et),\"hypoventilation\") || CONTAINS(LCASE(?et),\"respiratory rate\") || CONTAINS(LCASE(?et),\"breathing\") || CONTAINS(LCASE(?et),\"apnea\") || CONTAINS(LCASE(?et),\"apnoea\") || CONTAINS(LCASE(?et),\"ventilation\") || CONTAINS(LCASE(?et),\"hypoxia\") || CONTAINS(LCASE(?et),\"respiratory failure\") || CONTAINS(LCASE(?et),\"respiratory distress\") || CONTAINS(LCASE(?et),\"dysfunction of respiratory\") || CONTAINS(LCASE(?et),\"asphyx\") || CONTAINS(LCASE(?et),\"oxygen saturation\") || CONTAINS(LCASE(?et),\"minute volume\")) ?a aopo:has_key_event ?e ; dc:title ?at . }",
+   "raw": "raw/respiratory_ke_broad.json"
+  },
+  {
+   "tag": "respiratory_ao",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 5,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT DISTINCT ?a ?at ?et WHERE {?a a aopo:AdverseOutcomePathway ; dc:title ?at ; aopo:has_adverse_outcome ?e . ?e dc:title ?et . FILTER(CONTAINS(LCASE(?et),\"respirat\") || CONTAINS(LCASE(?et),\"breath\") || CONTAINS(LCASE(?et),\"apnea\") || CONTAINS(LCASE(?et),\"hypox\"))}",
+   "raw": "raw/respiratory_ao.json"
+  },
+  {
+   "tag": "ke_depression",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 1,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT DISTINCT ?et WHERE {?e a aopo:KeyEvent ; dc:title ?et . FILTER(CONTAINS(LCASE(?et),\"depression\"))}",
+   "raw": "raw/ke_depression.json"
+  },
+  {
+   "tag": "lincs_phase1_pert_info",
+   "endpoint": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_pert_info.txt.gz",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-14T18:58:35+00:00",
+   "n_rows": 51383,
+   "sha256": "b1945b3fde51021865b12269929cc78ccf2665be27f53a4da9336e4ddcf4b42f",
+   "query": "pert_iname substring or InChIKey skeleton prefix",
+   "raw": "raw/GSE92742_pert_info.txt.gz"
+  },
+  {
+   "tag": "lincs_phase2_pert_info",
+   "endpoint": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_pert_info.txt.gz",
+   "http_status": 200,
+   "n_rows": 2170,
+   "query": "pert_iname substring or InChIKey skeleton prefix",
+   "raw": "raw/GSE70138_pert_info.txt.gz"
+  }
+ ]
+}

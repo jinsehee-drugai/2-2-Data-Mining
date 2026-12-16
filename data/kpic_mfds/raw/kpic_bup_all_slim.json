@@ -1,0 +1,432 @@
+[
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I004123",
+  "ingd_name_2": "알프라졸람",
+  "ingd_ename_2": "Alprazolam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I004363",
+  "ingd_name_2": "아타자나비어황산염",
+  "ingd_ename_2": "Atazanavir Sulfate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I004576",
+  "ingd_name_2": "클로르디아제폭시드",
+  "ingd_ename_2": "Chlordiazepoxide",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I004577",
+  "ingd_name_2": "클로르디아제폭시드염산염",
+  "ingd_ename_2": "Chlordiazepoxide Hydrochloride",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I004695",
+  "ingd_name_2": "시메티딘",
+  "ingd_ename_2": "Cimetidine",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Histamine H₂ Antagonists(Cimetidine)"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I004696",
+  "ingd_name_2": "시메티딘염산염",
+  "ingd_ename_2": "Cimetidine Hydrochloride",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Histamine H₂ Antagonists(Cimetidine)"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I000559",
+  "ingd_name_2": "클로나제팜",
+  "ingd_ename_2": "Clonazepam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I001039",
+  "ingd_name_2": "클로라제페이트칼륨",
+  "ingd_ename_2": "Clorazepate Dipotassium",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I000575",
+  "ingd_name_2": "클로라제핀산모노칼륨",
+  "ingd_ename_2": "Clorazepate Monopotassium",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I000576",
+  "ingd_name_2": "클로라제프산",
+  "ingd_ename_2": "Clorazepic Acid",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I012137",
+  "ingd_name_2": "다루나비르에탄올레이트",
+  "ingd_ename_2": "Darunavir Ethanolate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I000786",
+  "ingd_name_2": "메실산델라비르딘",
+  "ingd_ename_2": "Delavirdine Mesilate",
+  "severity": "03",
+  "diname": "Narcotic Analgesics(Buprenorphine)/NNRT Inhibitors(Delavirdine)"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I000870",
+  "ingd_name_2": "디아제팜",
+  "ingd_ename_2": "Diazepam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I001159",
+  "ingd_name_2": "에파비렌즈",
+  "ingd_ename_2": "Efavirenz",
+  "severity": "03",
+  "diname": "Narcotic Analgesics(Buprenorphine)/NNRT Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I001286",
+  "ingd_name_2": "에스타졸람",
+  "ingd_ename_2": "Estazolam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I001569",
+  "ingd_name_2": "플루라제팜",
+  "ingd_ename_2": "Flurazepam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I001570",
+  "ingd_name_2": "플루라제팜염산염",
+  "ingd_ename_2": "Flurazepam Hydrochloride",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I001571",
+  "ingd_name_2": "플루라제팜모노염산염",
+  "ingd_ename_2": "Flurazepam Monohydrochloride",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I001605",
+  "ingd_name_2": "포스암프레나버칼슘",
+  "ingd_ename_2": "Fosamprenavir Calcium",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I004913",
+  "ingd_name_2": "인디나버황산염",
+  "ingd_ename_2": "Indinavir Sulfate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I001918",
+  "ingd_name_2": "로라제팜",
+  "ingd_ename_2": "Lorazepam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I002310",
+  "ingd_name_2": "미다졸람",
+  "ingd_ename_2": "Midazolam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I002311",
+  "ingd_name_2": "염산미다졸람",
+  "ingd_ename_2": "Midazolam Hydrochloride",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I002312",
+  "ingd_name_2": "미다졸람말레이트",
+  "ingd_ename_2": "Midazolam Maleate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I002494",
+  "ingd_name_2": "넬피나비르메실산염",
+  "ingd_ename_2": "Nelfinavir Mesilate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I002518",
+  "ingd_name_2": "네비라핀",
+  "ingd_ename_2": "Nevirapine",
+  "severity": "03",
+  "diname": "Narcotic Analgesics(Buprenorphine)/NNRT Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I009520",
+  "ingd_name_2": "네비라핀반수화물",
+  "ingd_ename_2": "Nevirapine Hemihydrate",
+  "severity": "03",
+  "diname": "Narcotic Analgesics(Buprenorphine)/NNRT Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I002737",
+  "ingd_name_2": "옥사제팜",
+  "ingd_ename_2": "Oxazepam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I009978",
+  "ingd_name_2": "옥사제팜글루크로나이드",
+  "ingd_ename_2": "Oxazepam glucuronide",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I003428",
+  "ingd_name_2": "쿠아제팜",
+  "ingd_ename_2": "Quazepam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I003557",
+  "ingd_name_2": "리토나버",
+  "ingd_ename_2": "Ritonavir",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I003640",
+  "ingd_name_2": "사퀴나버",
+  "ingd_ename_2": "Saquinavir",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I003641",
+  "ingd_name_2": "사퀴나버메실산염",
+  "ingd_ename_2": "Saquinavir Mesylate",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I005319",
+  "ingd_name_2": "테마제팜",
+  "ingd_ename_2": "Temazepam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I005513",
+  "ingd_name_2": "티프라나비어",
+  "ingd_ename_2": "Tipranavir",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Protease Inhibitors"
+ },
+ {
+  "ingd_code_1": "I005949",
+  "ingd_name_1": "부프레노르핀",
+  "ingd_ename_1": "Buprenorphine",
+  "ingd_code_2": "I005603",
+  "ingd_name_2": "트리아졸람",
+  "ingd_ename_2": "Triazolam",
+  "severity": "01",
+  "diname": "Opioid Analgesics/Benzodiazepines"
+ },
+ {
+  "ingd_code_1": "I009774",
+  "ingd_name_1": "메사돈",
+  "ingd_ename_1": "Methadone",
+  "ingd_code_2": "I005949",
+  "ingd_name_2": "부프레노르핀",
+  "ingd_ename_2": "Buprenorphine",
+  "severity": "02",
+  "diname": "Opioid Analgesics(Methadone)/Narcotic Agonists-Antagonists"
+ },
+ {
+  "ingd_code_1": "I002182",
+  "ingd_name_1": "메타돈염산염",
+  "ingd_ename_1": "Methadone Hydrochloride",
+  "ingd_code_2": "I005949",
+  "ingd_name_2": "부프레노르핀",
+  "ingd_ename_2": "Buprenorphine",
+  "severity": "02",
+  "diname": "Opioid Analgesics(Methadone)/Narcotic Agonists-Antagonists"
+ },
+ {
+  "ingd_code_1": "I002202",
+  "ingd_name_1": "메토헥시탈",
+  "ingd_ename_1": "Methohexital",
+  "ingd_code_2": "I005949",
+  "ingd_name_2": "부프레노르핀",
+  "ingd_ename_2": "Buprenorphine",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ },
+ {
+  "ingd_code_1": "I002203",
+  "ingd_name_1": "소듐메토헥시탈",
+  "ingd_ename_1": "Methohexital Sodium",
+  "ingd_code_2": "I005949",
+  "ingd_name_2": "부프레노르핀",
+  "ingd_ename_2": "Buprenorphine",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ },
+ {
+  "ingd_code_1": "I005417",
+  "ingd_name_1": "티아밀랄나트륨",
+  "ingd_ename_1": "Thiamylal Sodium",
+  "ingd_code_2": "I005949",
+  "ingd_name_2": "부프레노르핀",
+  "ingd_ename_2": "Buprenorphine",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ },
+ {
+  "ingd_code_1": "I009822",
+  "ingd_name_1": "치오펜탈",
+  "ingd_ename_1": "Thiopental",
+  "ingd_code_2": "I005949",
+  "ingd_name_2": "부프레노르핀",
+  "ingd_ename_2": "Buprenorphine",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ },
+ {
+  "ingd_code_1": "I005430",
+  "ingd_name_1": "티오펜탈나트륨",
+  "ingd_ename_1": "Thiopental Sodium",
+  "ingd_code_2": "I005949",
+  "ingd_name_2": "부프레노르핀",
+  "ingd_ename_2": "Buprenorphine",
+  "severity": "02",
+  "diname": "Barbiturate Anesthetics/Narcotic Analgesics"
+ }
+]

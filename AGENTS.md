@@ -1,0 +1,6 @@
+# Instructions for a coding agent working in this repository
+
+Task: write the English report from this repository's materials by following `skill/SKILL.md`.
+- If the request does not name a stage (for example "write the report" or "reproduce the report"), do all three stages of `skill/SKILL.md` in order in this conversation. Do not stop before `report/stage3_done.md`, `report/report.docx` and `report/report.pdf` exist.
+- Do not read `submitted_report/` (the already submitted report). Write the report anew from `skill/`, `report/assets/` and `report/numbers.md`.
+- Do not ask questions; there is nobody to answer. Do not change files under `skill/`, `experiment/` or `report/assets/`.

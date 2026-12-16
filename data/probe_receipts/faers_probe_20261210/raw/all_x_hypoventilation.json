@@ -1,0 +1,184 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 3261
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10004868",
+      "primarysourcecountry": "IR",
+      "occurcountry": "IR",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141002",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnesshospitalization": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140312",
+      "receiptdateformat": "102",
+      "receiptdate": "20140312",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "PHHY2014IR027096",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "SANDOZ",
+        "duplicatenumb": "PHHY2014IR027096"
+      },
+      "primarysource": {
+        "reportercountry": "IR",
+        "qualification": "3"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "26",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Acute respiratory distress syndrome",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Respiratory distress",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Hypoxia",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Lung infiltration",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Hypoventilation",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Bradypnoea",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Respiratory acidosis",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Coma",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Unresponsive to stimuli",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Miosis",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Hyperhidrosis",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Agitation",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Toxicity to various agents",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Accidental overdose",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Rales",
+            "reactionoutcome": "1"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "METHADONE",
+            "drugauthorizationnumb": "75082",
+            "drugstructuredosagenumb": "10",
+            "drugstructuredosageunit": "012",
+            "drugdosagetext": "10 ML",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "openfda": {
+              "application_number": [
+                "ANDA204166"
+              ],
+              "brand_name": [
+                "METHADONE HYDROCHLORIDE"
+              ],
+              "generic_name": [
+                "METHADONE"
+              ],
+              "manufacturer_name": [
+                "VistaPharm, LLC"
+              ],
+              "product_ndc": [
+                "66689-836"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "METHADONE HYDROCHLORIDE"
+              ],
+              "rxcui": [
+                "864706"
+              ],
+              "spl_id": [
+                "b76dbddc-b042-47d7-a7a7-f64c7c5c5035"
+              ],
+              "spl_set_id": [
+                "4a44bde6-c348-4316-b0e0-c24b407cb823"
+              ],
+              "package_ndc": [
+                "66689-836-99"
+              ],
+              "unii": [
+                "229809935B"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

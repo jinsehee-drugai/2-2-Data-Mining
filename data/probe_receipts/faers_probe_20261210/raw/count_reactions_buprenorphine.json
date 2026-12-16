@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28"
+  },
+  "results": [
+    {
+      "term": "DRUG DEPENDENCE",
+      "count": 20185
+    },
+    {
+      "term": "OVERDOSE",
+      "count": 15830
+    },
+    {
+      "term": "DEATH",
+      "count": 14647
+    },
+    {
+      "term": "PAIN",
+      "count": 11904
+    },
+    {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "count": 11731
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME",
+      "count": 11008
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 8255
+    },
+    {
+      "term": "NAUSEA",
+      "count": 7648
+    },
+    {
+      "term": "EMOTIONAL DISTRESS",
+      "count": 7409
+    },
+    {
+      "term": "DRUG ABUSE",
+      "count": 5629
+    },
+    {
+      "term": "OFF LABEL USE",
+      "count": 4792
+    },
+    {
+      "term": "VOMITING",
+      "count": 4684
+    },
+    {
+      "term": "HEADACHE",
+      "count": 4366
+    },
+    {
+      "term": "PRODUCT ADHESION ISSUE",
+      "count": 3993
+    },
+    {
+      "term": "ANXIETY",
+      "count": 3918
+    },
+    {
+      "term": "DIZZINESS",
+      "count": 3717
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME NEONATAL",
+      "count": 3509
+    },
+    {
+      "term": "DEPRESSION",
+      "count": 3393
+    },
+    {
+      "term": "DEPENDENCE",
+      "count": 3389
+    },
+    {
+      "term": "FOETAL EXPOSURE DURING PREGNANCY",
+      "count": 3326
+    },
+    {
+      "term": "RASH",
+      "count": 3215
+    },
+    {
+      "term": "FATIGUE",
+      "count": 3208
+    },
+    {
+      "term": "INADEQUATE ANALGESIA",
+      "count": 3144
+    },
+    {
+      "term": "APPLICATION SITE RASH",
+      "count": 3130
+    },
+    {
+      "term": "MATERNAL EXPOSURE DURING PREGNANCY",
+      "count": 3019
+    },
+    {
+      "term": "INSOMNIA",
+      "count": 2877
+    },
+    {
+      "term": "DYSPNOEA",
+      "count": 2678
+    },
+    {
+      "term": "MALAISE",
+      "count": 2626
+    },
+    {
+      "term": "DIARRHOEA",
+      "count": 2618
+    },
+    {
+      "term": "SOMNOLENCE",
+      "count": 2538
+    },
+    {
+      "term": "APPLICATION SITE PRURITUS",
+      "count": 2501
+    },
+    {
+      "term": "WRONG TECHNIQUE IN PRODUCT USAGE PROCESS",
+      "count": 2441
+    },
+    {
+      "term": "HYPERHIDROSIS",
+      "count": 2336
+    },
+    {
+      "term": "FEELING ABNORMAL",
+      "count": 2318
+    },
+    {
+      "term": "ASTHENIA",
+      "count": 2227
+    },
+    {
+      "term": "CONFUSIONAL STATE",
+      "count": 2100
+    },
+    {
+      "term": "WITHDRAWAL SYNDROME",
+      "count": 2056
+    },
+    {
+      "term": "ARTHRALGIA",
+      "count": 2025
+    },
+    {
+      "term": "FALL",
+      "count": 1937
+    },
+    {
+      "term": "PRODUCT USE ISSUE",
+      "count": 1900
+    },
+    {
+      "term": "APPLICATION SITE ERYTHEMA",
+      "count": 1881
+    },
+    {
+      "term": "ABDOMINAL PAIN UPPER",
+      "count": 1865
+    },
+    {
+      "term": "CONDITION AGGRAVATED",
+      "count": 1858
+    },
+    {
+      "term": "DRUG EFFECT DECREASED",
+      "count": 1808
+    },
+    {
+      "term": "APPLICATION SITE IRRITATION",
+      "count": 1758
+    },
+    {
+      "term": "PRURITUS",
+      "count": 1701
+    },
+    {
+      "term": "CONSTIPATION",
+      "count": 1669
+    },
+    {
+      "term": "SUBSTANCE ABUSE",
+      "count": 1636
+    },
+    {
+      "term": "INTENTIONAL PRODUCT MISUSE",
+      "count": 1593
+    },
+    {
+      "term": "INAPPROPRIATE SCHEDULE OF PRODUCT ADMINISTRATION",
+      "count": 1532
+    },
+    {
+      "term": "INTENTIONAL PRODUCT USE ISSUE",
+      "count": 1531
+    },
+    {
+      "term": "ABDOMINAL DISCOMFORT",
+      "count": 1493
+    },
+    {
+      "term": "DRUG INTOLERANCE",
+      "count": 1490
+    },
+    {
+      "term": "DECREASED APPETITE",
+      "count": 1466
+    },
+    {
+      "term": "HYPOAESTHESIA",
+      "count": 1444
+    },
+    {
+      "term": "PNEUMONIA",
+      "count": 1436
+    },
+    {
+      "term": "DRUG INTERACTION",
+      "count": 1424
+    },
+    {
+      "term": "GENERAL PHYSICAL HEALTH DETERIORATION",
+      "count": 1400
+    },
+    {
+      "term": "MIGRAINE",
+      "count": 1389
+    },
+    {
+      "term": "MUSCLE SPASMS",
+      "count": 1371
+    },
+    {
+      "term": "PAIN IN EXTREMITY",
+      "count": 1353
+    },
+    {
+      "term": "HYPERTENSION",
+      "count": 1352
+    },
+    {
+      "term": "MEMORY IMPAIRMENT",
+      "count": 1336
+    },
+    {
+      "term": "SUICIDAL IDEATION",
+      "count": 1305
+    },
+    {
+      "term": "PRODUCT QUALITY ISSUE",
+      "count": 1296
+    },
+    {
+      "term": "PARAESTHESIA",
+      "count": 1292
+    },
+    {
+      "term": "EXPOSURE DURING PREGNANCY",
+      "count": 1253
+    },
+    {
+      "term": "LEARNING DISABILITY",
+      "count": 1249
+    },
+    {
+      "term": "DEVELOPMENTAL DELAY",
+      "count": 1241
+    },
+    {
+      "term": "DRY MOUTH",
+      "count": 1230
+    },
+    {
+      "term": "GASTROOESOPHAGEAL REFLUX DISEASE",
+      "count": 1229
+    },
+    {
+      "term": "WEIGHT INCREASED",
+      "count": 1210
+    },
+    {
+      "term": "URTICARIA",
+      "count": 1201
+    },
+    {
+      "term": "DRUG HYPERSENSITIVITY",
+      "count": 1199
+    },
+    {
+      "term": "INJURY",
+      "count": 1199
+    },
+    {
+      "term": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+      "count": 1195
+    },
+    {
+      "term": "PERIPHERAL SWELLING",
+      "count": 1174
+    },
+    {
+      "term": "ABDOMINAL PAIN",
+      "count": 1165
+    },
+    {
+      "term": "STOMATITIS",
+      "count": 1160
+    },
+    {
+      "term": "WEIGHT DECREASED",
+      "count": 1153
+    },
+    {
+      "term": "MENTAL DISORDER",
+      "count": 1138
+    },
+    {
+      "term": "PRODUCT USE IN UNAPPROVED INDICATION",
+      "count": 1133
+    },
+    {
+      "term": "ACCIDENTAL OVERDOSE",
+      "count": 1122
+    },
+    {
+      "term": "TREMOR",
+      "count": 1119
+    },
+    {
+      "term": "INJECTION SITE PAIN",
+      "count": 1116
+    },
+    {
+      "term": "BLISTER",
+      "count": 1114
+    },
+    {
+      "term": "BACK PAIN",
+      "count": 1095
+    },
+    {
+      "term": "INTENTIONAL UNDERDOSE",
+      "count": 1080
+    },
+    {
+      "term": "HYPERSENSITIVITY",
+      "count": 1076
+    },
+    {
+      "term": "DENTAL CARIES",
+      "count": 1073
+    },
+    {
+      "term": "APPLICATION SITE VESICLES",
+      "count": 1068
+    },
+    {
+      "term": "PYREXIA",
+      "count": 1038
+    },
+    {
+      "term": "ALOPECIA",
+      "count": 1037
+    },
+    {
+      "term": "SWELLING",
+      "count": 1019
+    },
+    {
+      "term": "APPLICATION SITE PAIN",
+      "count": 1018
+    },
+    {
+      "term": "LOSS OF CONSCIOUSNESS",
+      "count": 1007
+    },
+    {
+      "term": "GLOSSODYNIA",
+      "count": 996
+    },
+    {
+      "term": "EPILEPSY",
+      "count": 995
+    },
+    {
+      "term": "RHEUMATOID ARTHRITIS",
+      "count": 994
+    },
+    {
+      "term": "UNEVALUABLE EVENT",
+      "count": 976
+    }
+  ]
+}

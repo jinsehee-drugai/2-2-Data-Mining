@@ -1,0 +1,3 @@
+# Additional packages for the optional context extension; install base requirements first.
+requests==2.34.2
+beautifulsoup4==4.15.0

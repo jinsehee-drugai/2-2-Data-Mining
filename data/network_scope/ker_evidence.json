@@ -1,0 +1,184 @@
+{
+ "233": [
+  {
+   "ker": "1563",
+   "from": "1425",
+   "to": "1426",
+   "evidence": "AOPO_0300012",
+   "adjacency": "AOPO_0300001",
+   "quant": "AOPO_0300029"
+  },
+  {
+   "ker": "1564",
+   "from": "1426",
+   "to": "1427",
+   "evidence": "AOPO_0300012",
+   "adjacency": "AOPO_0300001",
+   "quant": "AOPO_0300029"
+  },
+  {
+   "ker": "1565",
+   "from": "1427",
+   "to": "763",
+   "evidence": "AOPO_0300012",
+   "adjacency": "AOPO_0300001",
+   "quant": "AOPO_0300029"
+  },
+  {
+   "ker": "1566",
+   "from": "763",
+   "to": "1428",
+   "evidence": "AOPO_0300012",
+   "adjacency": "AOPO_0300019",
+   "quant": "AOPO_0300029"
+  }
+ ],
+ "234": [
+  {
+   "ker": "1563",
+   "from": "1425",
+   "to": "1426",
+   "evidence": "AOPO_0300012",
+   "adjacency": "AOPO_0300001",
+   "quant": "AOPO_0300029"
+  },
+  {
+   "ker": "1568",
+   "from": "1426",
+   "to": "1429",
+   "evidence": "AOPO_0300012",
+   "adjacency": "AOPO_0300001",
+   "quant": "AOPO_0300029"
+  },
+  {
+   "ker": "1569",
+   "from": "1429",
+   "to": "1430",
+   "evidence": "AOPO_0300012",
+   "adjacency": "AOPO_0300001",
+   "quant": "AOPO_0300029"
+  },
+  {
+   "ker": "1570",
+   "from": "1430",
+   "to": "1428",
+   "evidence": "AOPO_0300012",
+   "adjacency": "AOPO_0300019",
+   "quant": "AOPO_0300029"
+  }
+ ],
+ "codes": {
+  "AOPO_0300036": {
+   "type": [
+    "http://purl.obolibrary.org/obo/AOPO_0000239"
+   ],
+   "label": [
+    "WPHA/WNT endorsed"
+   ],
+   "altLabel": [
+    "WPHA/WNT Endorsed"
+   ],
+   "source": [
+    "AOPO"
+   ]
+  },
+  "AOPO_0300001": {
+   "type": [
+    "http://purl.obolibrary.org/obo/AOPO_0000237"
+   ],
+   "label": [
+    "adjacent"
+   ],
+   "altLabel": [
+    "adjacent"
+   ],
+   "source": [
+    "AOPO"
+   ]
+  },
+  "AOPO_0300019": {
+   "type": [
+    "http://purl.obolibrary.org/obo/AOPO_0000237"
+   ],
+   "label": [
+    "non-adjacent"
+   ],
+   "altLabel": [
+    "non-adjacent"
+   ],
+   "source": [
+    "AOPO"
+   ]
+  },
+  "AOPO_0300026": {
+   "type": [
+    "http://purl.obolibrary.org/obo/AOPO_0000236"
+   ],
+   "label": [
+    "high quantitative understanding"
+   ],
+   "altLabel": [
+    "High"
+   ],
+   "source": [
+    "AOPO"
+   ]
+  },
+  "AOPO_0300028": {
+   "type": [
+    "http://purl.obolibrary.org/obo/AOPO_0000236"
+   ],
+   "label": [
+    "moderate quantitative understanding"
+   ],
+   "altLabel": [
+    "Moderate"
+   ],
+   "source": [
+    "AOPO"
+   ]
+  },
+  "AOPO_0300029": {
+   "type": [
+    "http://purl.obolibrary.org/obo/AOPO_0000236"
+   ],
+   "label": [
+    "quantitative understanding not specified"
+   ],
+   "altLabel": [
+    "Not Specified"
+   ],
+   "source": [
+    "AOPO"
+   ]
+  },
+  "AOPO_0300012": {
+   "type": [
+    "http://purl.obolibrary.org/obo/AOPO_0000235"
+   ],
+   "label": [
+    "high evidence level"
+   ],
+   "altLabel": [
+    "High"
+   ],
+   "source": [
+    "AOPO"
+   ]
+  },
+  "AOPO_0300017": {
+   "type": [
+    "http://purl.obolibrary.org/obo/AOPO_0000235"
+   ],
+   "label": [
+    "moderate evidence level"
+   ],
+   "altLabel": [
+    "Moderate"
+   ],
+   "source": [
+    "AOPO"
+   ]
+  }
+ }
+}

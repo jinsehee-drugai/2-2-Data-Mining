@@ -1,0 +1,123 @@
+# Input,ChemicalName,ChemicalID,CasRN,PathwayName,PathwayID,PValue,CorrectedPValue,TargetMatchQty,TargetTotalQty,BackgroundMatchQty,BackgroundTotalQty
+d002047,Buprenorphine,D002047,52485-79-7,Activated TLR4 signalling,REACT:R-HSA-166054,1.14e-05,4.76e-03,3,18,115,46862
+d002047,Buprenorphine,D002047,52485-79-7,Activation of NMDA receptor upon glutamate binding and postsynaptic events,REACT:R-HSA-442755,5.03e-07,2.09e-04,3,18,41,46862
+d002047,Buprenorphine,D002047,52485-79-7,Activation of the AP-1 family of transcription factors,REACT:R-HSA-450341,6.26e-06,2.60e-03,2,18,10,46862
+d002047,Buprenorphine,D002047,52485-79-7,Adrenergic signaling in cardiomyocytes,KEGG:hsa04261,2.53e-07,1.05e-04,4,18,144,46862
+d002047,Buprenorphine,D002047,52485-79-7,Advanced glycosylation endproduct receptor signaling,REACT:R-HSA-879415,1.08e-05,4.51e-03,2,18,13,46862
+d002047,Buprenorphine,D002047,52485-79-7,Alcoholism,KEGG:hsa05034,5.28e-11,2.20e-08,6,18,180,46862
+d002047,Buprenorphine,D002047,52485-79-7,Apelin signaling pathway,KEGG:hsa04371,1.97e-05,8.21e-03,3,18,138,46862
+d002047,Buprenorphine,D002047,52485-79-7,Autophagy - animal,KEGG:hsa04140,1.58e-05,6.56e-03,3,18,128,46862
+d002047,Buprenorphine,D002047,52485-79-7,Axon guidance,REACT:R-HSA-422475,1.65e-06,6.87e-04,5,18,550,46862
+d002047,Buprenorphine,D002047,52485-79-7,Biological oxidations,REACT:R-HSA-211859,1.45e-06,6.03e-04,4,18,223,46862
+d002047,Buprenorphine,D002047,52485-79-7,Ca-dependent events,REACT:R-HSA-111996,1.92e-07,7.98e-05,3,18,30,46862
+d002047,Buprenorphine,D002047,52485-79-7,cAMP signaling pathway,KEGG:hsa04024,1.05e-08,4.36e-06,5,18,198,46862
+d002047,Buprenorphine,D002047,52485-79-7,cGMP-PKG signaling pathway,KEGG:hsa04022,4.16e-07,1.73e-04,4,18,163,46862
+d002047,Buprenorphine,D002047,52485-79-7,Chagas disease (American trypanosomiasis),KEGG:hsa05142,7.98e-06,3.32e-03,3,18,102,46862
+d002047,Buprenorphine,D002047,52485-79-7,Chemical carcinogenesis,KEGG:hsa05204,4.13e-06,1.72e-03,3,18,82,46862
+d002047,Buprenorphine,D002047,52485-79-7,Cholinergic synapse,KEGG:hsa04725,9.22e-08,3.83e-05,4,18,112,46862
+d002047,Buprenorphine,D002047,52485-79-7,Circadian entrainment,KEGG:hsa04713,4.95e-08,2.06e-05,4,18,96,46862
+d002047,Buprenorphine,D002047,52485-79-7,Class A/1 (Rhodopsin-like receptors),REACT:R-HSA-373076,6.20e-06,2.58e-03,4,18,322,46862
+d002047,Buprenorphine,D002047,52485-79-7,Cocaine addiction,KEGG:hsa05030,8.67e-07,3.61e-04,3,18,49,46862
+d002047,Buprenorphine,D002047,52485-79-7,CREB phosphorylation through the activation of Adenylate Cyclase,REACT:R-HSA-442720,2.92e-06,1.22e-03,2,18,7,46862
+d002047,Buprenorphine,D002047,52485-79-7,CYP2E1 reactions,REACT:R-HSA-211999,7.65e-06,3.18e-03,2,18,11,46862
+d002047,Buprenorphine,D002047,52485-79-7,Cytochrome P450 - arranged by substrate type,REACT:R-HSA-211897,2.35e-06,9.77e-04,3,18,68,46862
+d002047,Buprenorphine,D002047,52485-79-7,Cytokine Signaling in Immune system,REACT:R-HSA-1280215,7.82e-09,3.25e-06,7,18,760,46862
+d002047,Buprenorphine,D002047,52485-79-7,DAP12 interactions,REACT:R-HSA-2172127,2.38e-07,9.91e-05,5,18,371,46862
+d002047,Buprenorphine,D002047,52485-79-7,DAP12 signaling,REACT:R-HSA-2424491,1.94e-07,8.08e-05,5,18,356,46862
+d002047,Buprenorphine,D002047,52485-79-7,Downstream signal transduction,REACT:R-HSA-186763,1.84e-07,7.64e-05,5,18,352,46862
+d002047,Buprenorphine,D002047,52485-79-7,Drug metabolism - cytochrome P450,KEGG:hsa00982,1.30e-08,5.39e-06,4,18,69,46862
+d002047,Buprenorphine,D002047,52485-79-7,Endocrine resistance,KEGG:hsa01522,4.74e-08,1.97e-05,4,18,95,46862
+d002047,Buprenorphine,D002047,52485-79-7,ERKs are inactivated,REACT:R-HSA-202670,1.08e-05,4.51e-03,2,18,13,46862
+d002047,Buprenorphine,D002047,52485-79-7,Estrogen signaling pathway,KEGG:hsa04915,3.02e-10,1.26e-07,5,18,98,46862
+d002047,Buprenorphine,D002047,52485-79-7,Fc epsilon receptor (FCERI) signaling,REACT:R-HSA-2454202,1.17e-05,4.85e-03,4,18,378,46862
+d002047,Buprenorphine,D002047,52485-79-7,Fc epsilon RI signaling pathway,KEGG:hsa04664,2.24e-06,9.34e-04,3,18,67,46862
+d002047,Buprenorphine,D002047,52485-79-7,FoxO signaling pathway,KEGG:hsa04068,1.73e-05,7.19e-03,3,18,132,46862
+d002047,Buprenorphine,D002047,52485-79-7,GAB1 signalosome,REACT:R-HSA-180292,1.58e-05,6.56e-03,3,18,128,46862
+d002047,Buprenorphine,D002047,52485-79-7,G alpha (i) signalling events,REACT:R-HSA-418594,2.04e-06,8.48e-04,4,18,243,46862
+d002047,Buprenorphine,D002047,52485-79-7,Gap junction,KEGG:hsa04540,5.12e-06,2.13e-03,3,18,88,46862
+d002047,Buprenorphine,D002047,52485-79-7,Gastrin-CREB signalling pathway via PKC and MAPK,REACT:R-HSA-881907,2.17e-05,9.03e-03,4,18,443,46862
+d002047,Buprenorphine,D002047,52485-79-7,Glutamatergic synapse,KEGG:hsa04724,1.11e-05,4.63e-03,3,18,114,46862
+d002047,Buprenorphine,D002047,52485-79-7,GnRH signaling pathway,KEGG:hsa04912,5.85e-06,2.43e-03,3,18,92,46862
+d002047,Buprenorphine,D002047,52485-79-7,Golgi Cisternae Pericentriolar Stack Reorganization,REACT:R-HSA-162658,1.26e-05,5.26e-03,2,18,14,46862
+d002047,Buprenorphine,D002047,52485-79-7,GPCR ligand binding,REACT:R-HSA-500792,2.39e-05,9.94e-03,4,18,454,46862
+d002047,Buprenorphine,D002047,52485-79-7,G-protein mediated events,REACT:R-HSA-112040,8.14e-07,3.39e-04,3,18,48,46862
+d002047,Buprenorphine,D002047,52485-79-7,Hepatitis B,KEGG:hsa05161,2.24e-05,9.32e-03,3,18,144,46862
+d002047,Buprenorphine,D002047,52485-79-7,IL-17 signaling pathway,KEGG:hsa04657,6.04e-06,2.51e-03,3,18,93,46862
+d002047,Buprenorphine,D002047,52485-79-7,Immune System,REACT:R-HSA-168256,2.60e-08,1.08e-05,9,18,2118,46862
+d002047,Buprenorphine,D002047,52485-79-7,Innate Immune System,REACT:R-HSA-168249,6.23e-06,2.59e-03,6,18,1298,46862
+d002047,Buprenorphine,D002047,52485-79-7,Insulin signaling pathway,KEGG:hsa04910,1.97e-05,8.21e-03,3,18,138,46862
+d002047,Buprenorphine,D002047,52485-79-7,"Interleukin-3, 5 and GM-CSF signaling",REACT:R-HSA-512988,3.14e-06,1.31e-03,4,18,271,46862
+d002047,Buprenorphine,D002047,52485-79-7,Interleukin-4 and 13 signaling,REACT:R-HSA-6785807,1.11e-05,4.63e-03,3,18,114,46862
+d002047,Buprenorphine,D002047,52485-79-7,Leishmaniasis,KEGG:hsa05140,2.79e-06,1.16e-03,3,18,72,46862
+d002047,Buprenorphine,D002047,52485-79-7,Longevity regulating pathway,KEGG:hsa04211,5.29e-06,2.20e-03,3,18,89,46862
+d002047,Buprenorphine,D002047,52485-79-7,Long-term potentiation,KEGG:hsa04720,2.24e-06,9.34e-04,3,18,67,46862
+d002047,Buprenorphine,D002047,52485-79-7,MAPK (ERK1/2) signaling,KEGG:hsa_M00687,3.90e-06,1.62e-03,2,18,8,46862
+d002047,Buprenorphine,D002047,52485-79-7,MAPK family signaling cascades,REACT:R-HSA-5683057,4.11e-06,1.71e-03,4,18,290,46862
+d002047,Buprenorphine,D002047,52485-79-7,MAP kinase activation in TLR cascade,REACT:R-HSA-450294,1.95e-06,8.13e-04,3,18,64,46862
+d002047,Buprenorphine,D002047,52485-79-7,MAPK signaling pathway,KEGG:hsa04010,3.71e-08,1.54e-05,5,18,255,46862
+d002047,Buprenorphine,D002047,52485-79-7,MAPK targets/ Nuclear events mediated by MAP kinases,REACT:R-HSA-450282,2.12e-07,8.84e-05,3,18,31,46862
+d002047,Buprenorphine,D002047,52485-79-7,Melanogenesis,KEGG:hsa04916,6.08e-08,2.53e-05,4,18,101,46862
+d002047,Buprenorphine,D002047,52485-79-7,Metabolism,REACT:R-HSA-1430728,9.16e-06,3.81e-03,7,18,2170,46862
+d002047,Buprenorphine,D002047,52485-79-7,Metabolism of xenobiotics by cytochrome P450,KEGG:hsa00980,2.91e-06,1.21e-03,3,18,73,46862
+d002047,Buprenorphine,D002047,52485-79-7,MyD88 cascade initiated on plasma membrane,REACT:R-HSA-975871,4.45e-06,1.85e-03,3,18,84,46862
+d002047,Buprenorphine,D002047,52485-79-7,MyD88 dependent cascade initiated on endosome,REACT:R-HSA-975155,6.04e-06,2.51e-03,3,18,93,46862
+d002047,Buprenorphine,D002047,52485-79-7,MyD88-independent TLR3/TLR4 cascade,REACT:R-HSA-166166,7.29e-06,3.03e-03,3,18,99,46862
+d002047,Buprenorphine,D002047,52485-79-7,MyD88:Mal cascade initiated on plasma membrane,REACT:R-HSA-166058,6.44e-06,2.68e-03,3,18,95,46862
+d002047,Buprenorphine,D002047,52485-79-7,NCAM signaling for neurite out-growth,REACT:R-HSA-375165,3.38e-06,1.40e-03,4,18,276,46862
+d002047,Buprenorphine,D002047,52485-79-7,Negative feedback regulation of MAPK pathway,REACT:R-HSA-5674499,2.09e-06,8.69e-04,2,18,6,46862
+d002047,Buprenorphine,D002047,52485-79-7,Neuroactive ligand-receptor interaction,KEGG:hsa04080,3.42e-06,1.42e-03,4,18,277,46862
+d002047,Buprenorphine,D002047,52485-79-7,Neurotransmitter Receptor Binding And Downstream Transmission In The  Postsynaptic Cell,REACT:R-HSA-112314,2.34e-05,9.72e-03,3,18,146,46862
+d002047,Buprenorphine,D002047,52485-79-7,Neurotrophin signaling pathway,KEGG:hsa04722,1.18e-07,4.89e-05,4,18,119,46862
+d002047,Buprenorphine,D002047,52485-79-7,NGF signalling via TRKA from the plasma membrane,REACT:R-HSA-187037,5.21e-09,2.17e-06,6,18,387,46862
+d002047,Buprenorphine,D002047,52485-79-7,Nuclear Events (kinase and transcription factor activation),REACT:R-HSA-198725,1.09e-07,4.53e-05,3,18,25,46862
+d002047,Buprenorphine,D002047,52485-79-7,Oocyte meiosis,KEGG:hsa04114,1.43e-05,5.96e-03,3,18,124,46862
+d002047,Buprenorphine,D002047,52485-79-7,Opioid Signalling,REACT:R-HSA-111885,3.02e-08,1.26e-05,4,18,85,46862
+d002047,Buprenorphine,D002047,52485-79-7,Osteoclast differentiation,KEGG:hsa04380,1.61e-05,6.71e-03,3,18,129,46862
+d002047,Buprenorphine,D002047,52485-79-7,Peptide ligand-binding receptors,REACT:R-HSA-375276,7.35e-07,3.06e-04,4,18,188,46862
+d002047,Buprenorphine,D002047,52485-79-7,Phase 1 - Functionalization of compounds,REACT:R-HSA-211945,9.74e-06,4.05e-03,3,18,109,46862
+d002047,Buprenorphine,D002047,52485-79-7,PI3K/AKT activation,REACT:R-HSA-198203,1.58e-05,6.56e-03,3,18,128,46862
+d002047,Buprenorphine,D002047,52485-79-7,PI3K-Akt signaling pathway,KEGG:hsa04151,1.57e-07,6.53e-05,5,18,341,46862
+d002047,Buprenorphine,D002047,52485-79-7,PIP3 activates AKT signaling,REACT:R-HSA-1257604,1.47e-05,6.11e-03,3,18,125,46862
+d002047,Buprenorphine,D002047,52485-79-7,PKA-mediated phosphorylation of CREB,REACT:R-HSA-111931,1.89e-05,7.86e-03,2,18,17,46862
+d002047,Buprenorphine,D002047,52485-79-7,Platelet activation,KEGG:hsa04611,1.40e-05,5.82e-03,3,18,123,46862
+d002047,Buprenorphine,D002047,52485-79-7,PLC beta mediated events,REACT:R-HSA-112043,7.63e-07,3.18e-04,3,18,47,46862
+d002047,Buprenorphine,D002047,52485-79-7,Post NMDA receptor activation events,REACT:R-HSA-438064,3.67e-07,1.53e-04,3,18,37,46862
+d002047,Buprenorphine,D002047,52485-79-7,Prion diseases,KEGG:hsa05020,3.09e-07,1.29e-04,3,18,35,46862
+d002047,Buprenorphine,D002047,52485-79-7,Progesterone-mediated oocyte maturation,KEGG:hsa04914,6.65e-06,2.77e-03,3,18,96,46862
+d002047,Buprenorphine,D002047,52485-79-7,Prostate cancer,KEGG:hsa05215,4.94e-06,2.06e-03,3,18,87,46862
+d002047,Buprenorphine,D002047,52485-79-7,Retinol metabolism,KEGG:hsa00830,2.05e-06,8.52e-04,3,18,65,46862
+d002047,Buprenorphine,D002047,52485-79-7,Retrograde endocannabinoid signaling,KEGG:hsa04723,7.74e-06,3.22e-03,3,18,101,46862
+d002047,Buprenorphine,D002047,52485-79-7,RET signaling,REACT:R-HSA-8853659,3.09e-06,1.29e-03,4,18,270,46862
+d002047,Buprenorphine,D002047,52485-79-7,Role of LAT2/NTAL/LAB on calcium mobilization,REACT:R-HSA-2730905,1.93e-05,8.03e-03,3,18,137,46862
+d002047,Buprenorphine,D002047,52485-79-7,Serotonergic synapse,KEGG:hsa04726,5.96e-10,2.48e-07,5,18,112,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signal attenuation,REACT:R-HSA-74749,6.26e-06,2.60e-03,2,18,10,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signaling by EGFR,REACT:R-HSA-177929,2.17e-07,9.02e-05,5,18,364,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signaling by GPCR,REACT:R-HSA-372790,4.89e-10,2.03e-07,9,18,1343,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signaling by Interleukins,REACT:R-HSA-449147,6.33e-10,2.63e-07,7,18,528,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signaling by PDGF,REACT:R-HSA-186797,2.55e-07,1.06e-04,5,18,376,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signaling by SCF-KIT,REACT:R-HSA-1433557,7.42e-06,3.09e-03,4,18,337,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signaling by VEGF,REACT:R-HSA-194138,7.51e-06,3.12e-03,4,18,338,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signalling by NGF,REACT:R-HSA-166520,1.80e-08,7.50e-06,6,18,477,46862
+d002047,Buprenorphine,D002047,52485-79-7,Signal Transduction,REACT:R-HSA-162582,7.60e-09,3.16e-06,10,18,2590,46862
+d002047,Buprenorphine,D002047,52485-79-7,Sphingolipid signaling pathway,KEGG:hsa04071,1.24e-05,5.14e-03,3,18,118,46862
+d002047,Buprenorphine,D002047,52485-79-7,Spry regulation of FGF signaling,REACT:R-HSA-1295596,1.67e-05,6.93e-03,2,18,16,46862
+d002047,Buprenorphine,D002047,52485-79-7,T cell receptor signaling pathway,KEGG:hsa04660,6.58e-08,2.74e-05,4,18,103,46862
+d002047,Buprenorphine,D002047,52485-79-7,Th17 cell differentiation,KEGG:hsa04659,7.67e-08,3.19e-05,4,18,107,46862
+d002047,Buprenorphine,D002047,52485-79-7,Th1 and Th2 cell differentiation,KEGG:hsa04658,4.17e-08,1.73e-05,4,18,92,46862
+d002047,Buprenorphine,D002047,52485-79-7,Thyroid hormone signaling pathway,KEGG:hsa04919,1.17e-05,4.88e-03,3,18,116,46862
+d002047,Buprenorphine,D002047,52485-79-7,TNF signaling pathway,KEGG:hsa04668,9.47e-06,3.94e-03,3,18,108,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor 10 (TLR10) Cascade,REACT:R-HSA-168142,4.45e-06,1.85e-03,3,18,84,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor 2 (TLR2) Cascade,REACT:R-HSA-181438,6.44e-06,2.68e-03,3,18,95,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor 3 (TLR3) Cascade,REACT:R-HSA-168164,7.29e-06,3.03e-03,3,18,99,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor 4 (TLR4) Cascade,REACT:R-HSA-166016,1.50e-05,6.25e-03,3,18,126,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor 5 (TLR5) Cascade,REACT:R-HSA-168176,4.45e-06,1.85e-03,3,18,84,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor 7/8 (TLR7/8) Cascade,REACT:R-HSA-168181,6.04e-06,2.51e-03,3,18,93,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor 9 (TLR9) Cascade,REACT:R-HSA-168138,6.86e-06,2.85e-03,3,18,97,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor TLR1:TLR2 Cascade,REACT:R-HSA-168179,6.44e-06,2.68e-03,3,18,95,46862
+d002047,Buprenorphine,D002047,52485-79-7,Toll Like Receptor TLR6:TLR2 Cascade,REACT:R-HSA-168188,6.44e-06,2.68e-03,3,18,95,46862
+d002047,Buprenorphine,D002047,52485-79-7,TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation,REACT:R-HSA-975138,5.66e-06,2.35e-03,3,18,91,46862
+d002047,Buprenorphine,D002047,52485-79-7,TRIF-mediated TLR3/TLR4 signaling,REACT:R-HSA-937061,7.29e-06,3.03e-03,3,18,99,46862
+d002047,Buprenorphine,D002047,52485-79-7,Vascular smooth muscle contraction,KEGG:hsa04270,1.33e-05,5.54e-03,3,18,121,46862
+d002047,Buprenorphine,D002047,52485-79-7,VEGFA-VEGFR2 Pathway,REACT:R-HSA-4420097,6.83e-06,2.84e-03,4,18,330,46862
+d002047,Buprenorphine,D002047,52485-79-7,Viral carcinogenesis,KEGG:hsa05203,9.59e-07,3.99e-04,4,18,201,46862
+d002047,Buprenorphine,D002047,52485-79-7,Xenobiotics,REACT:R-HSA-211981,1.09e-07,4.53e-05,3,18,25,46862

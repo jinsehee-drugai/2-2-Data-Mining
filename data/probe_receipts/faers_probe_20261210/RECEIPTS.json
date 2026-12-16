@@ -1,0 +1,526 @@
+{
+  "source": "openFDA drug/event",
+  "endpoint": "https://api.fda.gov/drug/event.json",
+  "api_key_used": false,
+  "retrieved_utc": "2026-12-09T22:56:54+00:00",
+  "data_last_updated": "2026-10-28",
+  "drug_match_fields": [
+    "patient.drug.medicinalproduct",
+    "patient.drug.openfda.brand_name",
+    "patient.drug.openfda.generic_name",
+    "patient.drug.openfda.substance_name"
+  ],
+  "note": "보고 건수이며 환자 수·노출 분모·인과관계가 아니다. 함께 기재됨은 함께 투여됨을 뜻하지 않는다.",
+  "queries": [
+    {
+      "name": "total_buprenorphine",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)&limit=1",
+      "http_status": 200,
+      "sha256": "096507df9dce9ca0cbb432e858970474bf918c8a29d95e9b43ec6d943e18a842",
+      "bytes": 12717,
+      "total": 135543,
+      "last_updated": "2026-10-28",
+      "saved": "raw/total_buprenorphine.json"
+    },
+    {
+      "name": "total_fentanyl",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)&limit=1",
+      "http_status": 200,
+      "sha256": "31d74d16f0ef05df8571065d6b829c76398663d1d448f21e2eff5c2ccd7a0061",
+      "bytes": 21532,
+      "total": 141936,
+      "last_updated": "2026-10-28",
+      "saved": "raw/total_fentanyl.json"
+    },
+    {
+      "name": "total_comention",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)&limit=1",
+      "http_status": 200,
+      "sha256": "9e2dffd9f4ddd659ed2afd533e1194f77261b3dcdb1e582c123e502a6b5865ee",
+      "bytes": 13173,
+      "total": 4851,
+      "last_updated": "2026-10-28",
+      "saved": "raw/total_comention.json"
+    },
+    {
+      "name": "count_reactions_buprenorphine",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)&count=patient.reaction.reactionmeddrapt.exact&limit=100",
+      "http_status": 200,
+      "sha256": "756736a504eb6c09d73c61ce897186f1fcfeb3940181708335d3284e98eec456",
+      "bytes": 7188,
+      "total": null,
+      "last_updated": "2026-10-28",
+      "saved": "raw/count_reactions_buprenorphine.json"
+    },
+    {
+      "name": "count_reactions_fentanyl",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)&count=patient.reaction.reactionmeddrapt.exact&limit=100",
+      "http_status": 200,
+      "sha256": "847132deac420fbb1ef05c17bb35880f1c27fb5806d1a92b1fcb39dd484cebeb",
+      "bytes": 7137,
+      "total": null,
+      "last_updated": "2026-10-28",
+      "saved": "raw/count_reactions_fentanyl.json"
+    },
+    {
+      "name": "count_reactions_comention",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)&count=patient.reaction.reactionmeddrapt.exact&limit=100",
+      "http_status": 200,
+      "sha256": "d702103821cdeea39c0017c3ced091c4113b6fb17edbc72f2c145ddac0ec8388",
+      "bytes": 6931,
+      "total": null,
+      "last_updated": "2026-10-28",
+      "saved": "raw/count_reactions_comention.json"
+    },
+    {
+      "name": "bup_x_respiratory_depression",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20DEPRESSION%22&limit=1",
+      "http_status": 200,
+      "sha256": "0a632639e0c64572742ae596fcfe9bc01abc966f80331e2b7cddb37d3614cefa",
+      "bytes": 40644,
+      "total": 495,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_respiratory_depression.json"
+    },
+    {
+      "name": "fen_x_respiratory_depression",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20DEPRESSION%22&limit=1",
+      "http_status": 200,
+      "sha256": "af4dfa2799a622f3309e5c8130dae6ee51348501c3c24a057c9f7532a2f04bc9",
+      "bytes": 6782,
+      "total": 1319,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_respiratory_depression.json"
+    },
+    {
+      "name": "co_x_respiratory_depression",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20DEPRESSION%22&limit=1",
+      "http_status": 200,
+      "sha256": "c9adce2da6147a45cd9635b742aebe457d90859b15cddb44447b3c9bd852861a",
+      "bytes": 37134,
+      "total": 39,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_respiratory_depression.json"
+    },
+    {
+      "name": "all_x_respiratory_depression",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20DEPRESSION%22&limit=1",
+      "http_status": 200,
+      "sha256": "7a9315067dfea8d05d4abf7b835c3e101daa58ec9d86ea1b3f512ed8f02210d3",
+      "bytes": 2768,
+      "total": 12274,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_respiratory_depression.json"
+    },
+    {
+      "name": "bup_x_respiratory_arrest",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20ARREST%22&limit=1",
+      "http_status": 200,
+      "sha256": "ed034681ca389fc1b7b93c0c9a0e404cad25cfbdc2d48a0faf59cf66e6422c6e",
+      "bytes": 3561,
+      "total": 270,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_respiratory_arrest.json"
+    },
+    {
+      "name": "fen_x_respiratory_arrest",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20ARREST%22&limit=1",
+      "http_status": 200,
+      "sha256": "01db5fc6a09168b76a07af6922f3d5620fb5d121515dc828ffc21aedddb89df4",
+      "bytes": 7713,
+      "total": 2194,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_respiratory_arrest.json"
+    },
+    {
+      "name": "co_x_respiratory_arrest",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20ARREST%22&limit=1",
+      "http_status": 200,
+      "sha256": "6f6c35decf20607df45e57c1d770bac7b3b88aaca5794a6aaf919f26fac7cdee",
+      "bytes": 19016,
+      "total": 33,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_respiratory_arrest.json"
+    },
+    {
+      "name": "all_x_respiratory_arrest",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20ARREST%22&limit=1",
+      "http_status": 200,
+      "sha256": "7b90b0569d476b87a8f8cf81543b550bcf7ac8d8999e83d0bcffde5181331edc",
+      "bytes": 6428,
+      "total": 27583,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_respiratory_arrest.json"
+    },
+    {
+      "name": "bup_x_hypoventilation",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22HYPOVENTILATION%22&limit=1",
+      "http_status": 200,
+      "sha256": "c613a96289fee3efc4ead6df4d3187eccc97447c4f8ad5cedea4d8e2e2aa1a19",
+      "bytes": 11095,
+      "total": 28,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_hypoventilation.json"
+    },
+    {
+      "name": "fen_x_hypoventilation",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22HYPOVENTILATION%22&limit=1",
+      "http_status": 200,
+      "sha256": "12307bb15c03e969f3db4bca714c0c692d97e189e44f752313e2aa8fb48f77af",
+      "bytes": 3950,
+      "total": 223,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_hypoventilation.json"
+    },
+    {
+      "name": "co_x_hypoventilation",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22HYPOVENTILATION%22&limit=1",
+      "http_status": 200,
+      "sha256": "a6d4ff9185cb3d0d465ad1cb4dbeada29bf41397628f7f55e4cdac08af37350c",
+      "bytes": 58590,
+      "total": 4,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_hypoventilation.json"
+    },
+    {
+      "name": "all_x_hypoventilation",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22HYPOVENTILATION%22&limit=1",
+      "http_status": 200,
+      "sha256": "1a94167815c204acd9c844119a331ebe40d2a6f6cd94b28e5cef5b562a136c6b",
+      "bytes": 5526,
+      "total": 3261,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_hypoventilation.json"
+    },
+    {
+      "name": "bup_x_respiratory_failure",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20FAILURE%22&limit=1",
+      "http_status": 200,
+      "sha256": "64217bf1ab39f3b06a1f1e173d43d6b0d8042c15de65534b4da2650cefee2ea3",
+      "bytes": 14640,
+      "total": 225,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_respiratory_failure.json"
+    },
+    {
+      "name": "fen_x_respiratory_failure",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20FAILURE%22&limit=1",
+      "http_status": 200,
+      "sha256": "ccdd5f6642012af137d896dc38c940231f99254fd0c691eadb68861201cd343f",
+      "bytes": 125902,
+      "total": 1612,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_respiratory_failure.json"
+    },
+    {
+      "name": "co_x_respiratory_failure",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20FAILURE%22&limit=1",
+      "http_status": 200,
+      "sha256": "9362f6428859aa74559f69805f6467e8ce494a40b8f82cf5b6ea60234abc742d",
+      "bytes": 497440,
+      "total": 21,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_respiratory_failure.json"
+    },
+    {
+      "name": "all_x_respiratory_failure",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22RESPIRATORY%20FAILURE%22&limit=1",
+      "http_status": 200,
+      "sha256": "609cb5a878c3be1888be9e363497694046c8ddb590eaf9d73b9e5c18136d6d81",
+      "bytes": 41386,
+      "total": 73012,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_respiratory_failure.json"
+    },
+    {
+      "name": "bup_x_apnoea",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22APNOEA%22&limit=1",
+      "http_status": 200,
+      "sha256": "d0aab2704165a4de105fd80b7fc32efbbfbf337e8885b887ea64dd883cfe5b02",
+      "bytes": 10162,
+      "total": 54,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_apnoea.json"
+    },
+    {
+      "name": "fen_x_apnoea",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22APNOEA%22&limit=1",
+      "http_status": 200,
+      "sha256": "caee90187f53458feab23b95e4d9069749b40307bb49fba64a3058f6d3c3bee7",
+      "bytes": 2632,
+      "total": 498,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_apnoea.json"
+    },
+    {
+      "name": "co_x_apnoea",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22APNOEA%22&limit=1",
+      "http_status": 200,
+      "sha256": "8f8e84b0c64ac7f9ad018890eedfb645a548dfcea1ccf63ab8b328d84a6d2503",
+      "bytes": 20644,
+      "total": 3,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_apnoea.json"
+    },
+    {
+      "name": "all_x_apnoea",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22APNOEA%22&limit=1",
+      "http_status": 200,
+      "sha256": "c247169696bf93031dc38eb3c360bf7a6ed71a01ed1ecf584c0d1d74650c962f",
+      "bytes": 5133,
+      "total": 7793,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_apnoea.json"
+    },
+    {
+      "name": "bup_x_drug_withdrawal_syndrome",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20WITHDRAWAL%20SYNDROME%22&limit=1",
+      "http_status": 200,
+      "sha256": "d5e2a894def30ee7b362571e2e4ce194ff8087b8dbd45ffe2683e251206301f8",
+      "bytes": 9377,
+      "total": 11008,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_drug_withdrawal_syndrome.json"
+    },
+    {
+      "name": "fen_x_drug_withdrawal_syndrome",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20WITHDRAWAL%20SYNDROME%22&limit=1",
+      "http_status": 200,
+      "sha256": "d37ac26b32c782df6c36fd8fdf8d11a1352a0e8d8e9d8869ce684a20a8b13fda",
+      "bytes": 9568,
+      "total": 4208,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_drug_withdrawal_syndrome.json"
+    },
+    {
+      "name": "co_x_drug_withdrawal_syndrome",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20WITHDRAWAL%20SYNDROME%22&limit=1",
+      "http_status": 200,
+      "sha256": "08cb4355b5670424a0aa23d25a313e04db95740d89ccdc8f10f881018a29811d",
+      "bytes": 21701,
+      "total": 668,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_drug_withdrawal_syndrome.json"
+    },
+    {
+      "name": "all_x_drug_withdrawal_syndrome",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22DRUG%20WITHDRAWAL%20SYNDROME%22&limit=1",
+      "http_status": 200,
+      "sha256": "74f4aeaf99dc6da7cfdb9aef3d72caec8f45c6d1031ed598ca6fbb1fd357b125",
+      "bytes": 14679,
+      "total": 87840,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_drug_withdrawal_syndrome.json"
+    },
+    {
+      "name": "bup_x_overdose",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22OVERDOSE%22&limit=1",
+      "http_status": 200,
+      "sha256": "823c9ff0bfce11c04ed48a5e6631dd44ce21da368b1f35d3132b673c332c37df",
+      "bytes": 40646,
+      "total": 15830,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_overdose.json"
+    },
+    {
+      "name": "fen_x_overdose",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22OVERDOSE%22&limit=1",
+      "http_status": 200,
+      "sha256": "00d841937c1efdf8d5bfeac70fe7c8b2a469078797e90ed52f46b247440ab245",
+      "bytes": 39356,
+      "total": 9057,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_overdose.json"
+    },
+    {
+      "name": "co_x_overdose",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22OVERDOSE%22&limit=1",
+      "http_status": 200,
+      "sha256": "22ac5d83ca9bce6151521431fa4466f6d9bcab3aac7e81a41f116f0bf0476ce4",
+      "bytes": 15154,
+      "total": 1365,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_overdose.json"
+    },
+    {
+      "name": "all_x_overdose",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22OVERDOSE%22&limit=1",
+      "http_status": 200,
+      "sha256": "dd09faa18366c7d04fa3fb6bb1871b18e402ccecc879221cd53dcd0d468372af",
+      "bytes": 1817,
+      "total": 215942,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_overdose.json"
+    },
+    {
+      "name": "bup_x_death",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DEATH%22&limit=1",
+      "http_status": 200,
+      "sha256": "2d25bdfd53212323caca906bc4d787803577063914f6d23a288467bfff0bb7fb",
+      "bytes": 4147,
+      "total": 14647,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_death.json"
+    },
+    {
+      "name": "fen_x_death",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DEATH%22&limit=1",
+      "http_status": 200,
+      "sha256": "cce682dc1ae17ce55a530e6286e4bfc695f4a317a4ab8414f6aeefb2b1f743f1",
+      "bytes": 22566,
+      "total": 8299,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_death.json"
+    },
+    {
+      "name": "co_x_death",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DEATH%22&limit=1",
+      "http_status": 200,
+      "sha256": "97a16c923de3503d9a1dd646a31b7e2ab0459168922c6d0679589d1ce1ea20c2",
+      "bytes": 19494,
+      "total": 610,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_death.json"
+    },
+    {
+      "name": "all_x_death",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22DEATH%22&limit=1",
+      "http_status": 200,
+      "sha256": "a57cea7ca5572696fbbe133dab160f35da299504a4194d7882aba98c98221d27",
+      "bytes": 11366,
+      "total": 862371,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_death.json"
+    },
+    {
+      "name": "bup_x_drug_dependence",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20DEPENDENCE%22&limit=1",
+      "http_status": 200,
+      "sha256": "5ecd577b67d61dc71cdb51ba11b889e684be3132df295d9814a14521ab7118b7",
+      "bytes": 4841,
+      "total": 20185,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_drug_dependence.json"
+    },
+    {
+      "name": "fen_x_drug_dependence",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20DEPENDENCE%22&limit=1",
+      "http_status": 200,
+      "sha256": "810527ca55d99d128e6c266055c4047f0c47b3654e5e1c9c3aad2e6a7eab8b5b",
+      "bytes": 110635,
+      "total": 6702,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_drug_dependence.json"
+    },
+    {
+      "name": "co_x_drug_dependence",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20DEPENDENCE%22&limit=1",
+      "http_status": 200,
+      "sha256": "e793e9023aec37eea842d268078ddea893cb035eb1a4c5dd5b633d75ead683cf",
+      "bytes": 21702,
+      "total": 1435,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_drug_dependence.json"
+    },
+    {
+      "name": "all_x_drug_dependence",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22DRUG%20DEPENDENCE%22&limit=1",
+      "http_status": 200,
+      "sha256": "931e2da9afc7dcbd45190450dedec260db442716fe59dc9d2135611631daf942",
+      "bytes": 7934,
+      "total": 160951,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_drug_dependence.json"
+    },
+    {
+      "name": "bup_x_dependence",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DEPENDENCE%22&limit=1",
+      "http_status": 200,
+      "sha256": "8a3bc28910c7bdfe858577acd39930624cdcb72da0ec7f7b5d2cd372c890d0c3",
+      "bytes": 7241,
+      "total": 3389,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_dependence.json"
+    },
+    {
+      "name": "fen_x_dependence",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DEPENDENCE%22&limit=1",
+      "http_status": 200,
+      "sha256": "8f6af3046a02889dcd81ef42a5ff094c5ca7b62280bf7522a197a31a48bb91a6",
+      "bytes": 83718,
+      "total": 4462,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_dependence.json"
+    },
+    {
+      "name": "co_x_dependence",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DEPENDENCE%22&limit=1",
+      "http_status": 200,
+      "sha256": "fd931421401dcb39fe3396317196165d27706c8c9a5ff1afd8010ea2c09eda4d",
+      "bytes": 67008,
+      "total": 988,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_dependence.json"
+    },
+    {
+      "name": "all_x_dependence",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22DEPENDENCE%22&limit=1",
+      "http_status": 200,
+      "sha256": "5b7b77c0df388c0898bf4ac5a9e37cc8af44d22827246284822d924b54192e88",
+      "bytes": 11822,
+      "total": 54876,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_dependence.json"
+    },
+    {
+      "name": "bup_x_drug_abuse",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20ABUSE%22&limit=1",
+      "http_status": 200,
+      "sha256": "a3fafa87552ff6ded4eae36d18e1c746a5c952bc62c78566a1b7c00a7f908482",
+      "bytes": 5022,
+      "total": 5629,
+      "last_updated": "2026-10-28",
+      "saved": "raw/bup_x_drug_abuse.json"
+    },
+    {
+      "name": "fen_x_drug_abuse",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20ABUSE%22&limit=1",
+      "http_status": 200,
+      "sha256": "80778dc87da6004f87193ebd3108680acc3612a94b26edc7910baf1061bcb2ce",
+      "bytes": 103535,
+      "total": 12939,
+      "last_updated": "2026-10-28",
+      "saved": "raw/fen_x_drug_abuse.json"
+    },
+    {
+      "name": "co_x_drug_abuse",
+      "url": "https://api.fda.gov/drug/event.json?search=(patient.drug.medicinalproduct:%22buprenorphine%22+OR+patient.drug.openfda.brand_name:%22buprenorphine%22+OR+patient.drug.openfda.generic_name:%22buprenorphine%22+OR+patient.drug.openfda.substance_name:%22buprenorphine%22)+AND+(patient.drug.medicinalproduct:%22fentanyl%22+OR+patient.drug.openfda.brand_name:%22fentanyl%22+OR+patient.drug.openfda.generic_name:%22fentanyl%22+OR+patient.drug.openfda.substance_name:%22fentanyl%22)+AND+patient.reaction.reactionmeddrapt.exact:%22DRUG%20ABUSE%22&limit=1",
+      "http_status": 200,
+      "sha256": "491dd9d33ae05d4a14faae67108f27b852227bbc3f5cf3862b281feb74d46dd9",
+      "bytes": 19017,
+      "total": 571,
+      "last_updated": "2026-10-28",
+      "saved": "raw/co_x_drug_abuse.json"
+    },
+    {
+      "name": "all_x_drug_abuse",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt.exact:%22DRUG%20ABUSE%22&limit=1",
+      "http_status": 200,
+      "sha256": "e108f622cdeafe0d83ce61d6825c0a75c5607bf04a34d82699b84ecfdd47d839",
+      "bytes": 3229,
+      "total": 83327,
+      "last_updated": "2026-10-28",
+      "saved": "raw/all_x_drug_abuse.json"
+    },
+    {
+      "name": "total_all_reports",
+      "url": "https://api.fda.gov/drug/event.json?search=patient.reaction.reactionmeddrapt:*&limit=1",
+      "http_status": 200,
+      "sha256": "f7c54aedceb8f8c636a4e1b1e0aed590fd6363777a574b4b1706d6fe1792c3d8",
+      "bytes": 1819,
+      "total": 21054156,
+      "last_updated": "2026-10-28",
+      "saved": "raw/total_all_reports.json"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "n": 4851,
+ "drugs_median": 11,
+ "drugs_mean": 14.3,
+ "drugs_min": 2,
+ "drugs_max": 228,
+ "bucket": {
+  "2개": 209,
+  "6~10개": 1360,
+  "11개 이상": 2451,
+  "3~5개": 831
+ },
+ "only_two_drugs": 209,
+ "any_interacting": 92,
+ "our_drug_interacting": 73,
+ "reactions_median": 3,
+ "reactions_mean": 4.5
+}

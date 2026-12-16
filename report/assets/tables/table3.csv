@@ -1,0 +1,7 @@
+﻿Variant,Gene,Does it change the protein?,Prediction
+rs1799971,OPRM1 (mu receptor),Yes,SIFT damaging / PolyPhen split
+rs1045642,ABCB1 (drug-efflux transporter),Yes,PolyPhen probably damaging
+rs2032582,ABCB1 (drug-efflux transporter),Yes,PolyPhen benign
+rs4680,COMT,Yes,PolyPhen benign
+rs1128503,ABCB1 (drug-efflux transporter),No,No prediction
+rs2242480,CYP3A4 (liver enzyme),No,No prediction

@@ -1,0 +1,60 @@
+# Input,ChemicalName,ChemicalID,CasRN,DiseaseName,DiseaseID,DiseaseCategories,OmimIDs,PubMedIDs,DirectEvidence
+d002047,Buprenorphine,D002047,52485-79-7,Abdominal Pain,MESH:D015746,Signs and symptoms,,12659611,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Abscess,MESH:D000038,Infection|Pathology (process),,17112927,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,"Acidosis, Respiratory",MESH:D000142,Metabolic disease|Respiratory tract disease,,19819313,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Acute Kidney Injury,MESH:D058186,Urogenital disease (female)|Urogenital disease (male),,18294936,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Alcohol-Induced Disorders,MESH:D020751,Substance-related disorder,,16493349,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Asphyxia,MESH:D001237,Pathology (process)|Wounds and injuries,,23376546,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Atrial Fibrillation,MESH:D001281,Cardiovascular disease|Pathology (process),,3175177,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Bile Duct Diseases,MESH:D001649,Digestive system disease,,10993435,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Chemical and Drug Induced Liver Injury,MESH:D056486,Digestive system disease|Drug-related side effect|Poisoning,,11395686|15371928|18294936,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Cocaine-Related Disorders,MESH:D019970,Mental disorder|Substance-related disorder,,10932843|11164693|11377924|12028741|12028854|12757969|12884887|14749690|15217203|15804873|15857725|16493349|16756418|18604522|20881947|9384844|9457145,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Depressive Disorder,MESH:D003866,Mental disorder,,17015570,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Developmental Disabilities,MESH:D002658,Mental disorder,,11454944|19219093,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Dizziness,MESH:D004244,Signs and symptoms,,8301822,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Drug-Related Side Effects and Adverse Reactions,MESH:D064420,Drug-related side effect,,17015570,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Edema,MESH:D004487,Signs and symptoms,,6123475,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Embryo Loss,MESH:D020964,Pathology (process)|Pregnancy complication,,11454944,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Fetal Death,MESH:D005313,Pathology (process)|Pregnancy complication,,11454944,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Fever,MESH:D005334,Signs and symptoms,,19819313,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Hallucinations,MESH:D006212,Nervous system disease|Signs and symptoms,,2497861|3123005,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Hepatic Encephalopathy,MESH:D006501,Digestive system disease|Metabolic disease|Nervous system disease,,10896028,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,"Hepatitis C, Chronic",MESH:D019698,Digestive system disease|Infection|Pathology (process)|Viral disease,,19383935,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Heroin Dependence,MESH:D006556,Mental disorder|Substance-related disorder,,10529020|10630350|11164693|11377924|11481150|12392802|12756210|15349002|16493349|16814005|18294936|18621943|19224082|19269730|21866885,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Hyperalgesia,MESH:D006930,Nervous system disease|Signs and symptoms,,11376918|16154698|18701828|18766156|20081245,marker/mechanism|therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Hyperkinesis,MESH:D006948,Nervous system disease|Signs and symptoms,,1676005|3253717,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Hypotension,MESH:D007022,Cardiovascular disease,,10075626,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Hypoxia,MESH:D000860,Signs and symptoms,,19819313,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Intracranial Hemorrhages,MESH:D020300,Cardiovascular disease|Nervous system disease|Pathology (process),,18332624,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Jaundice,MESH:D007565,Pathology (process)|Signs and symptoms,,15371928,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Leukoencephalopathies,MESH:D056784,Nervous system disease,,15897523,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,"Liver Failure, Acute",MESH:D017114,Digestive system disease,,18294936,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Major Depressive Disorder,MESH:D003865,Mental disorder,,14510037,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Myocardial Infarction,MESH:D009203,Cardiovascular disease|Pathology (process),,10075626|3069539,marker/mechanism|therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Myocardial Ischemia,MESH:D017202,Cardiovascular disease,,8974441,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Myositis,MESH:D009220,Musculoskeletal disease|Nervous system disease,,16546629|17112927,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Nausea,MESH:D009325,Signs and symptoms,,15021279|15349002|6370028|6614422,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Necrosis,MESH:D009336,Pathology (process),,19269730,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Neonatal Abstinence Syndrome,MESH:D009357,Infant-newborn disease|Mental disorder|Substance-related disorder,,11454944|19219093|19931991|21142534,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Neurobehavioral Manifestations,MESH:D019954,Nervous system disease|Signs and symptoms,,24321744,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Opioid-Related Disorders,MESH:D009293,Mental disorder|Substance-related disorder,,10075626|12028741|12028854|12757969|14749690|15857725|15977920|16026125|17015570|17286641|17306725|18363014|18686025|18720267|18956527|19392907|19931991|20177760|21142534|21317595,marker/mechanism|therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Pain,MESH:D010146,Signs and symptoms,,16012418|16154698|16547090|16877185|17089985|18236140|18662364|18686025|19066981|2785813|7571027,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Peritonitis,MESH:D010538,Digestive system disease|Infection,,14682200,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Pica,MESH:D010842,Mental disorder|Signs and symptoms,,9241634,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Postoperative Nausea and Vomiting,MESH:D020250,Pathology (process)|Signs and symptoms,,6869711|8301822,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Postoperative Pain,MESH:D010149,Pathology (process)|Signs and symptoms,,15021279|17919544|19448245|19836984|6402201|6614422|8301822,marker/mechanism|therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Pregnancy Complications,MESH:D011248,Pregnancy complication,,24321744,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Prenatal Exposure Delayed Effects,MESH:D011297,Pregnancy complication,,11454944|19219093|21142534,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Psychomotor Disorders,MESH:D011596,Nervous system disease|Signs and symptoms,,19219093|2785813,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Respiratory Insufficiency,MESH:D012131,Respiratory tract disease,,11812504|16547090|16764215|17015570|17914664|19819313|4025755,marker/mechanism|therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Rhabdomyolysis,MESH:D012206,Musculoskeletal disease,,16546629,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Sciatic Neuropathy,MESH:D020426,Nervous system disease,,16546629,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Seizures,MESH:D012640,Nervous system disease|Signs and symptoms,,14745842|7860555,marker/mechanism|therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Sleep Wake Disorders,MESH:D012893,Mental disorder|Nervous system disease|Signs and symptoms,,2497861,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Sphincter of Oddi Dysfunction,MESH:D046628,Digestive system disease,,12659611,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Substance-Related Disorders,MESH:D019966,Mental disorder|Substance-related disorder,,10862807|11058673|14563539|9384844,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Substance Withdrawal Syndrome,MESH:D013375,Mental disorder|Substance-related disorder,,10993435|12578519|15371928|19224082|2776393|8201637,therapeutic
+d002047,Buprenorphine,D002047,52485-79-7,Tobacco Use Disorder,MESH:D014029,Mental disorder|Substance-related disorder,,12028854,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Urinary Retention,MESH:D016055,Urogenital disease (female)|Urogenital disease (male),,6402239,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,"Vasospasm, Intracranial",MESH:D020301,Cardiovascular disease|Nervous system disease,,18332624,marker/mechanism
+d002047,Buprenorphine,D002047,52485-79-7,Vomiting,MESH:D014839,Signs and symptoms,,15349002|6123475|6370028|6614422,marker/mechanism|therapeutic

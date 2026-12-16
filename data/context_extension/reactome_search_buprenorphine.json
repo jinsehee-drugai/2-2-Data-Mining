@@ -1,0 +1,14 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:03.228799+00:00",
+  "url": "https://reactome.org/ContentService/search/query?query=buprenorphine&species=Homo+sapiens&cluster=true&rows=100",
+  "status": 404,
+  "body": {
+    "code": 404,
+    "reason": "NOT_FOUND",
+    "url": "http://reactome.org/ContentService/search/query",
+    "messages": [
+      "No entries found for query: buprenorphine"
+    ],
+    "targets": null
+  }
+}

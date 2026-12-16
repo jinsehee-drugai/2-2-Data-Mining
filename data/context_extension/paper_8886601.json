@@ -1,0 +1,435 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:35.271922+00:00",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A8886601+AND+SRC%3AMED&format=json&resultType=core",
+  "status": 200,
+  "body": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "EXT_ID:8886601 AND SRC:MED",
+      "internalQuery": "EXT_ID:8886601 AND SRC:MED",
+      "resultType": "CORE",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "8886601",
+          "source": "MED",
+          "pmid": "8886601",
+          "doi": "10.1016/s0090-9556(25)07486-0",
+          "title": "Metabolism of fentanyl, a synthetic opioid analgesic, by human liver microsomes. Role of CYP3A4.",
+          "authorString": "Feierman DE, Lasker JM.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Feierman DE",
+                "lastName": "Feierman",
+                "firstName": "D E",
+                "initials": "DE",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Anesthesiology, Mount Sinai School of Medicine, New York, NY 10029, USA."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Lasker JM",
+                "lastName": "Lasker",
+                "firstName": "J M",
+                "initials": "JM"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics"
+            ]
+          },
+          "journalInfo": {
+            "issue": "9",
+            "volume": "24",
+            "journalIssueId": 983264,
+            "dateOfPublication": "1996 Sep",
+            "monthOfPublication": 9,
+            "yearOfPublication": 1996,
+            "journal": {
+              "medlineAbbreviation": "Drug Metab Dispos",
+              "title": "Drug metabolism and disposition: the biological fate of chemicals",
+              "essn": "1521-009X",
+              "issn": "0090-9556",
+              "nlmid": "9421550",
+              "isoabbreviation": "Drug Metab Dispos"
+            },
+            "printPublicationDate": "1996-09-01"
+          },
+          "pubYear": "1996",
+          "pageInfo": "932-939",
+          "abstractText": "The microsomal metabolism of fentanyl, a synthetic opioid commonly used in anesthesia, was investigated in human liver. Incubation of fentanyl with human hepatic microsomes fortified with NADPH resulted in the formation of a single major metabolite, namely norfentanyl, as determined by GC/MS. No evidence was obtained for the formation of either desproprionylfentanyl or N-phenylpropionamide, the latter arising via N-dealkylation of the fentanyl amide nitrogen. Kinetic analysis of microsomal fentanyl oxidation revealed a single K(m) of 117 microM and a Vmax of 3.86 nmol of norfentanyl formed/min/nmol of cytochrome P450 (P450). Studies using chemical inhibitors of human P450 enzymes revealed that only agents known to inhibit CYP3A4 (e.g. ketoconazole and erythromycin) were capable of strongly inhibiting (> or = 90%) microsomal fentanyl oxidation. Marked inhibition (> 90%) of norfentanyl formation by liver microsomes was also observed with polyclonal antibodies to CYP3A4, whereas antibodies to other human P450s were without effect. Furthermore, rates of norfentanyl production by 10 individual human liver samples were highly correlated (r2 = 0.876, F = 56.46 p < 0.001) with immunochemically determined levels of CYP3A4 present in the samples but not with levels of CYP2C8, CYP2C9, CYP2C19, or CYP2E1. Our results indicate that CYP3A4 is the major catalyst involved in fentanyl oxidation to norfentanyl in human liver. Alterations in CYP3A4 levels or activity, as well as the concomitant administration of other therapeutic agents metabolized by this P450 enzyme, could lead to marked perturbations in fentanyl disposition and, hence, analgesic response.",
+          "affiliation": "Department of Anesthesiology, Mount Sinai School of Medicine, New York, NY 10029, USA.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, U.S. Gov't, P.H.S.",
+              "Research Support, Non-U.S. Gov't",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIDDK NIH HHS",
+                "acronym": "DK",
+                "grantId": "DK62274",
+                "orderIn": 0
+              },
+              {
+                "agency": "NIAAA NIH HHS",
+                "acronym": "AA",
+                "grantId": "AA07842",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Microsomes, Liver",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "EN",
+                      "qualifierName": "enzymology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Tolbutamide",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Ketoconazole",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Fentanyl",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AA",
+                      "qualifierName": "analogs & derivatives"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Theophylline",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AA",
+                      "qualifierName": "analogs & derivatives"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 Enzyme System",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Aryl Hydrocarbon Hydroxylases"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP1A2",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Steroid Hydroxylases",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Steroid 16-alpha-Hydroxylase"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Mixed Function Oxygenases",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AI",
+                      "qualifierName": "antagonists & inhibitors"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Kinetics"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP3A"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Gas Chromatography-Mass Spectrometry"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 Enzyme Inhibitors"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP2C9"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 CYP2C8"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "CYP3A protein, human",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "CYP2C8 protein, human",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Mixed Function Oxygenases",
+                "registryNumber": "EC 1.-"
+              },
+              {
+                "name": "Cytochrome P-450 Enzyme System",
+                "registryNumber": "9035-51-2"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Steroid Hydroxylases",
+                "registryNumber": "EC 1.14.-"
+              },
+              {
+                "name": "Aryl Hydrocarbon Hydroxylases",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Steroid 16-alpha-Hydroxylase",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "Cytochrome P-450 CYP1A2",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "cytochrome P-450 CYP3A",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "CYP1A2 protein, human",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "furafylline",
+                "registryNumber": "C2087G0XX3"
+              },
+              {
+                "name": "Tolbutamide",
+                "registryNumber": "982XCM1FOI"
+              },
+              {
+                "name": "Fentanyl",
+                "registryNumber": "UF599785JZ"
+              },
+              {
+                "name": "Ketoconazole",
+                "registryNumber": "R9400W927I"
+              },
+              {
+                "name": "Theophylline",
+                "registryNumber": "C137DTR5RG"
+              },
+              {
+                "name": "Cytochrome P-450 Enzyme Inhibitors",
+                "registryNumber": "0"
+              },
+              {
+                "name": "CYP2C9 protein, human",
+                "registryNumber": "EC 1.14.13.-"
+              },
+              {
+                "name": "Cytochrome P-450 CYP2C9",
+                "registryNumber": "EC 1.14.13.-"
+              },
+              {
+                "name": "Cytochrome P-450 CYP2C8",
+                "registryNumber": "EC 1.14.14.1"
+              },
+              {
+                "name": "norfentanyl",
+                "registryNumber": "2MK6D8JV6J"
+              },
+              {
+                "name": "CYP3A4 protein, human",
+                "registryNumber": "EC 1.14.14.55"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "abs",
+                "site": "intl-dmd.aspetjournals.org",
+                "url": "http://intl-dmd.aspetjournals.org/cgi/content/abstract/24/9/932"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "OpenAlex",
+                "url": "https://doi.org/10.1016/s0090-9556(25)07486-0"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 119,
+          "hasReferences": "N",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "N",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "1997-02-12",
+          "dateOfCreation": "1996-09-01",
+          "dateOfRevision": "2022-03-17",
+          "firstPublicationDate": "1996-09-01",
+          "firstIndexDate": "2008-12-24",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

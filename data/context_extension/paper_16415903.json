@@ -1,0 +1,453 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:29.389488+00:00",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A16415903+AND+SRC%3AMED&format=json&resultType=core",
+  "status": 200,
+  "body": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "EXT_ID:16415903 AND SRC:MED",
+      "internalQuery": "EXT_ID:16415903 AND SRC:MED",
+      "resultType": "CORE",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "16415903",
+          "source": "MED",
+          "pmid": "16415903",
+          "pmcid": "PMC1751342",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC1751342"
+            ]
+          },
+          "doi": "10.1038/sj.bjp.0706661",
+          "title": "Differential activation of G-proteins by mu-opioid receptor agonists.",
+          "authorString": "Saidak Z, Blake-Palmer K, Hay DL, Northup JK, Glass M.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Saidak Z",
+                "lastName": "Saidak",
+                "firstName": "Zuzana",
+                "initials": "Z",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-4629-1141"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "The Liggins Institute, University of Auckland, Auckland, New Zealand."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Blake-Palmer K",
+                "lastName": "Blake-Palmer",
+                "firstName": "Katherine",
+                "initials": "K"
+              },
+              {
+                "fullName": "Hay DL",
+                "lastName": "Hay",
+                "firstName": "Debbie L",
+                "initials": "DL",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-9558-5122"
+                }
+              },
+              {
+                "fullName": "Northup JK",
+                "lastName": "Northup",
+                "firstName": "John K",
+                "initials": "JK"
+              },
+              {
+                "fullName": "Glass M",
+                "lastName": "Glass",
+                "firstName": "Michelle",
+                "initials": "M",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-5997-6898"
+                }
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0002-5997-6898"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-9558-5122"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-4629-1141"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics",
+              "related_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "6",
+            "volume": "147",
+            "journalIssueId": 1303711,
+            "dateOfPublication": "2006 Mar",
+            "monthOfPublication": 3,
+            "yearOfPublication": 2006,
+            "journal": {
+              "medlineAbbreviation": "Br J Pharmacol",
+              "title": "British journal of pharmacology",
+              "essn": "1476-5381",
+              "issn": "0007-1188",
+              "nlmid": "7502536",
+              "isoabbreviation": "Br J Pharmacol"
+            },
+            "printPublicationDate": "2006-03-01"
+          },
+          "pubYear": "2006",
+          "pageInfo": "671-680",
+          "abstractText": "We investigated the ability of the activated mu-opioid receptor (MOR) to differentiate between myristoylated G(alphai1) and G(alphaoA) type G(alpha) proteins, and the maximal activity of a range of synthetic and endogenous agonists to activate each G(alpha) protein. Membranes from HEK293 cells stably expressing transfected MOR were chaotrope extracted to denature endogenous G-proteins and reconstituted with specific purified G-proteins. The G(alpha) subunits were generated in bacteria and were demonstrated to be recognised equivalently to bovine brain purified G(alpha) protein by CB(1) cannabinoid receptors. The ability of agonists to catalyse the MOR-dependent GDP/[(35)S]GTP(gamma)S exchange was then compared for G(alphai1) and G(alphaoA). Activation of MOR by DAMGO produced a high-affinity saturable interaction for G(alphaoA) (K(m)=20+/-1 nM) but a low-affinity interaction with G(alphai1) (K(m)=116+/-12 nM). DAMGO, met-enkephalin and leucine-enkephalin displayed maximal G(alpha) activation among the agonists evaluated. Endomorphins 1 and 2, methadone and beta-endorphin activated both G(alpha) to more than 75% of the maximal response, whereas fentanyl partially activated both G-proteins. Buprenorphine and morphine demonstrated a statistically significant difference between the maximal activities between G(alphai1) and G(alphaoA). Interestingly, DAMGO, morphine, endomorphins 1 and 2, displayed significant differences in the potencies for the activation of the two G(alpha). Differences in maximal activity and potency, for G(alphai1) versus G(alphaoA), are both indicative of agonist selective activation of G-proteins in response to MOR activation. These findings may provide a starting point for the design of drugs that demonstrate greater selectivity between these two G-proteins and therefore produce a more limited range of effects.",
+          "affiliation": "The Liggins Institute, University of Auckland, Auckland, New Zealand.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "research-article",
+              "Journal Article"
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cell Line"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Sulfur Radioisotopes"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Morphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "GTP-Binding Protein alpha Subunits, Gi-Go",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Oligopeptides",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptor, Cannabinoid, CB1",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AG",
+                      "qualifierName": "agonists"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptors, Opioid, mu",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "AG",
+                      "qualifierName": "agonists"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Recombinant Proteins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AG",
+                      "qualifierName": "agonists"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Guanosine 5'-O-(3-Thiotriphosphate)"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Ligands"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Transfection"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Signal Transduction"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Binding Sites"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Dronabinol",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AA",
+                      "qualifierName": "analogs & derivatives"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "endomorphin 1",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Ligands",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Sulfur Radioisotopes",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Oligopeptides",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Recombinant Proteins",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Guanosine 5'-O-(3-Thiotriphosphate)",
+                "registryNumber": "37589-80-3"
+              },
+              {
+                "name": "Receptors, Opioid, mu",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-",
+                "registryNumber": "100929-53-1"
+              },
+              {
+                "name": "Receptor, Cannabinoid, CB1",
+                "registryNumber": "0"
+              },
+              {
+                "name": "GTP-Binding Protein alpha Subunits, Gi-Go",
+                "registryNumber": "EC 3.6.5.1"
+              },
+              {
+                "name": "Dronabinol",
+                "registryNumber": "7J8897W37S"
+              },
+              {
+                "name": "Morphine",
+                "registryNumber": "76I7G6D29C"
+              },
+              {
+                "name": "HU 211",
+                "registryNumber": "R6VT8U5372"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/sj.bjp.0706661"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC1751342"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC1751342?pdf=render"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/sj.bjp.0706661"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 63,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "2006-09-07",
+          "dateOfCreation": "2006-01-18",
+          "dateOfRevision": "2024-11-25",
+          "firstPublicationDate": "2006-03-01",
+          "firstIndexDate": "2009-12-23",
+          "fullTextReceivedDate": "2025-02-05",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+ "total": 748,
+ "respiratory_rows": 28,
+ "respiratory_with_genetic_evidence": 0,
+ "respiratory": [
+  {
+   "disease": "respiratory depression",
+   "overall": 0.368,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "interstitial lung disease",
+   "overall": 0.323,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "chronic obstructive pulmonary disease",
+   "overall": 0.32,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "Dyspnea",
+   "overall": 0.313,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "idiopathic pulmonary fibrosis",
+   "overall": 0.288,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "acute respiratory failure",
+   "overall": 0.26,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "sleep apnea syndrome",
+   "overall": 0.259,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "non-small cell lung carcinoma",
+   "overall": 0.113,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "respiratory failure",
+   "overall": 0.093,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "lung cancer",
+   "overall": 0.086,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "acute respiratory distress syndrome",
+   "overall": 0.08,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "lung carcinoma",
+   "overall": 0.05,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "obstructive sleep apnea syndrome",
+   "overall": 0.05,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "Respiratory insufficiency due to muscle weakness",
+   "overall": 0.044,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "asthma",
+   "overall": 0.017,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "Carcinoma, Lewis Lung",
+   "overall": 0.009,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "acute lung injury",
+   "overall": 0.009,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "squamous cell lung carcinoma",
+   "overall": 0.007,
+   "genetic_association": 0
+  },
+  {
+   "disease": "respiratory system disorder",
+   "overall": 0.006,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "lung neoplasm",
+   "overall": 0.005,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "lung adenocarcinoma",
+   "overall": 0.005,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "small cell lung carcinoma",
+   "overall": 0.004,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "anaplastic lung carcinoma",
+   "overall": 0.004,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "newborn respiratory distress syndrome",
+   "overall": 0.004,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "respiratory distress syndrome in premature infants",
+   "overall": 0.004,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "respiratory syncytial virus infectious disease",
+   "overall": 0.003,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "Recurrent lower respiratory tract infections",
+   "overall": 0.001,
+   "genetic_association": 0.0
+  },
+  {
+   "disease": "Respiratory distress",
+   "overall": 0.001,
+   "genetic_association": 0.0
+  }
+ ],
+ "top_genetic": [
+  {
+   "disease": "opioid use disorder",
+   "genetic_association": 0.878
+  },
+  {
+   "disease": "substance-related disorder",
+   "genetic_association": 0.841
+  },
+  {
+   "disease": "Abnormality of the skeletal system",
+   "genetic_association": 0.803
+  },
+  {
+   "disease": "alcohol drinking",
+   "genetic_association": 0.605
+  },
+  {
+   "disease": "testicular disorder",
+   "genetic_association": 0.604
+  }
+ ]
+}

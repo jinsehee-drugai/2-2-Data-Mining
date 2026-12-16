@@ -1,0 +1,5 @@
+
+{ "head": { "link": [], "vars": ["s", "t"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/573" }	, "t": { "type": "literal", "value": "Beclomethasone dipropionate monohydrate" }},
+    { "s": { "type": "uri", "value": "https://identifiers.org/aop.stressor/876" }	, "t": { "type": "literal", "value": "Testosterone propionate" }} ] } }

@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28"
+  },
+  "results": [
+    {
+      "term": "DRUG INTERACTION",
+      "count": 80
+    },
+    {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "count": 26
+    },
+    {
+      "term": "ANXIETY",
+      "count": 22
+    },
+    {
+      "term": "BRAIN OEDEMA",
+      "count": 19
+    },
+    {
+      "term": "PULMONARY OEDEMA",
+      "count": 19
+    },
+    {
+      "term": "ACCIDENTAL OVERDOSE",
+      "count": 16
+    },
+    {
+      "term": "DRUG ABUSE",
+      "count": 16
+    },
+    {
+      "term": "HEPATIC ENZYME INCREASED",
+      "count": 14
+    },
+    {
+      "term": "DRUG TOLERANCE",
+      "count": 13
+    },
+    {
+      "term": "SEROTONIN SYNDROME",
+      "count": 13
+    },
+    {
+      "term": "DEATH",
+      "count": 12
+    },
+    {
+      "term": "SEDATION",
+      "count": 12
+    },
+    {
+      "term": "GAMMA-GLUTAMYLTRANSFERASE INCREASED",
+      "count": 10
+    },
+    {
+      "term": "CONFUSIONAL STATE",
+      "count": 8
+    },
+    {
+      "term": "HEADACHE",
+      "count": 8
+    },
+    {
+      "term": "NAUSEA",
+      "count": 8
+    },
+    {
+      "term": "VOMITING",
+      "count": 8
+    },
+    {
+      "term": "AGITATION",
+      "count": 7
+    },
+    {
+      "term": "ASTHENIA",
+      "count": 7
+    },
+    {
+      "term": "ATAXIA",
+      "count": 7
+    },
+    {
+      "term": "COGNITIVE DISORDER",
+      "count": 7
+    },
+    {
+      "term": "CONSTIPATION",
+      "count": 7
+    },
+    {
+      "term": "CONVERSION DISORDER",
+      "count": 7
+    },
+    {
+      "term": "DEPRESSION",
+      "count": 7
+    },
+    {
+      "term": "DIPLOPIA",
+      "count": 7
+    },
+    {
+      "term": "DISTURBANCE IN ATTENTION",
+      "count": 7
+    },
+    {
+      "term": "DIZZINESS",
+      "count": 7
+    },
+    {
+      "term": "ERYTHEMA",
+      "count": 7
+    },
+    {
+      "term": "EUPHORIC MOOD",
+      "count": 7
+    },
+    {
+      "term": "FATIGUE",
+      "count": 7
+    },
+    {
+      "term": "FEELING ABNORMAL",
+      "count": 7
+    },
+    {
+      "term": "GASTROINTESTINAL MOTILITY DISORDER",
+      "count": 7
+    },
+    {
+      "term": "ILL-DEFINED DISORDER",
+      "count": 7
+    },
+    {
+      "term": "LOSS OF CONSCIOUSNESS",
+      "count": 7
+    },
+    {
+      "term": "MUSCULOSKELETAL STIFFNESS",
+      "count": 7
+    },
+    {
+      "term": "NEUROSIS",
+      "count": 7
+    },
+    {
+      "term": "OEDEMA",
+      "count": 7
+    },
+    {
+      "term": "PAIN",
+      "count": 7
+    },
+    {
+      "term": "PERSISTENT DEPRESSIVE DISORDER",
+      "count": 7
+    },
+    {
+      "term": "PRURITUS",
+      "count": 7
+    },
+    {
+      "term": "PSYCHOMOTOR SKILLS IMPAIRED",
+      "count": 7
+    },
+    {
+      "term": "QUADRIPARESIS",
+      "count": 7
+    },
+    {
+      "term": "RASH",
+      "count": 7
+    },
+    {
+      "term": "SCHIZOPHRENIA",
+      "count": 7
+    },
+    {
+      "term": "SENSORY DISTURBANCE",
+      "count": 7
+    },
+    {
+      "term": "SYNCOPE",
+      "count": 7
+    },
+    {
+      "term": "MENTAL STATUS CHANGES",
+      "count": 5
+    },
+    {
+      "term": "CONDITION AGGRAVATED",
+      "count": 4
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 4
+    },
+    {
+      "term": "OFF LABEL USE",
+      "count": 4
+    },
+    {
+      "term": "POTENTIATING DRUG INTERACTION",
+      "count": 4
+    },
+    {
+      "term": "WITHDRAWAL SYNDROME",
+      "count": 4
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME",
+      "count": 3
+    },
+    {
+      "term": "OVERDOSE",
+      "count": 3
+    },
+    {
+      "term": "SOMNOLENCE",
+      "count": 3
+    },
+    {
+      "term": "ACUTE KIDNEY INJURY",
+      "count": 2
+    },
+    {
+      "term": "ALTERED STATE OF CONSCIOUSNESS",
+      "count": 2
+    },
+    {
+      "term": "BRADYPNOEA",
+      "count": 2
+    },
+    {
+      "term": "CHEST PAIN",
+      "count": 2
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME NEONATAL",
+      "count": 2
+    },
+    {
+      "term": "FOETAL EXPOSURE DURING PREGNANCY",
+      "count": 2
+    },
+    {
+      "term": "INADEQUATE ANALGESIA",
+      "count": 2
+    },
+    {
+      "term": "MIOSIS",
+      "count": 2
+    },
+    {
+      "term": "OBSTRUCTIVE AIRWAYS DISORDER",
+      "count": 2
+    },
+    {
+      "term": "POISONING",
+      "count": 2
+    },
+    {
+      "term": "ACNE",
+      "count": 1
+    },
+    {
+      "term": "ACUTE RESPIRATORY DISTRESS SYNDROME",
+      "count": 1
+    },
+    {
+      "term": "AGNOSIA",
+      "count": 1
+    },
+    {
+      "term": "ANAEMIA",
+      "count": 1
+    },
+    {
+      "term": "APHASIA",
+      "count": 1
+    },
+    {
+      "term": "ARTHRITIS",
+      "count": 1
+    },
+    {
+      "term": "AUTOIMMUNE DISORDER",
+      "count": 1
+    },
+    {
+      "term": "BLOOD POTASSIUM INCREASED",
+      "count": 1
+    },
+    {
+      "term": "CHEYNE-STOKES RESPIRATION",
+      "count": 1
+    },
+    {
+      "term": "CHRONIC KIDNEY DISEASE",
+      "count": 1
+    },
+    {
+      "term": "CIRCULATORY COLLAPSE",
+      "count": 1
+    },
+    {
+      "term": "COMA",
+      "count": 1
+    },
+    {
+      "term": "DRUG DEPENDENCE",
+      "count": 1
+    },
+    {
+      "term": "FALL",
+      "count": 1
+    },
+    {
+      "term": "FOAMING AT MOUTH",
+      "count": 1
+    },
+    {
+      "term": "HYPERCAPNIA",
+      "count": 1
+    },
+    {
+      "term": "HYPOTHERMIA",
+      "count": 1
+    },
+    {
+      "term": "HYPOVENTILATION",
+      "count": 1
+    },
+    {
+      "term": "IMMUNOSUPPRESSANT DRUG LEVEL INCREASED",
+      "count": 1
+    },
+    {
+      "term": "INCORRECT ROUTE OF PRODUCT ADMINISTRATION",
+      "count": 1
+    },
+    {
+      "term": "INTENTIONAL OVERDOSE",
+      "count": 1
+    },
+    {
+      "term": "INTENTIONAL PRODUCT MISUSE",
+      "count": 1
+    },
+    {
+      "term": "INTERVERTEBRAL DISC PROTRUSION",
+      "count": 1
+    },
+    {
+      "term": "IRREGULAR BREATHING",
+      "count": 1
+    },
+    {
+      "term": "LEUKOPENIA",
+      "count": 1
+    },
+    {
+      "term": "MENINGITIS CRYPTOCOCCAL",
+      "count": 1
+    },
+    {
+      "term": "MIGRAINE",
+      "count": 1
+    },
+    {
+      "term": "MUSCULAR WEAKNESS",
+      "count": 1
+    },
+    {
+      "term": "NEUROPATHY PERIPHERAL",
+      "count": 1
+    },
+    {
+      "term": "NOSOCOMIAL INFECTION",
+      "count": 1
+    },
+    {
+      "term": "PNEUMONIA ASPIRATION",
+      "count": 1
+    },
+    {
+      "term": "POSTERIOR REVERSIBLE ENCEPHALOPATHY SYNDROME",
+      "count": 1
+    },
+    {
+      "term": "PRESCRIBED OVERDOSE",
+      "count": 1
+    },
+    {
+      "term": "PULMONARY EMBOLISM",
+      "count": 1
+    },
+    {
+      "term": "RADICULOPATHY",
+      "count": 1
+    }
+  ]
+}

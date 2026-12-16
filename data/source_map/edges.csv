@@ -1,0 +1,14 @@
+from_db,to_db,join_kind,key_kind,key_values,outcome,evidence
+UniProt,BindingDB,request,UniProt accession,P35372;P41143;P41145;P41146,ligand lists for the four opioid receptors,data/individual/RECEIPTS.json; data/context_extension/uniprot_OPRM1.json
+UniProt,RCSB PDB,request,UniProt accession,P35372,solved structures carrying the receptor,data/individual/RECEIPTS.json; data/individual/raw/rcsb_P35372_entities.json
+UniProt,Reactome,request,UniProt accession,P35372;P41143;P28482;P32121,reactions the proteins take part in,data/individual/RECEIPTS.json; data/context_extension/reactome_search_OPRM1.json
+UniProt,ChEMBL,request,ChEMBL target ID,CHEMBL233;CHEMBL236;CHEMBL237;CHEMBL2014,"UniProt's own cross-reference names the ChEMBL target",data/context_extension/uniprot_OPRM1.json (database ChEMBL id CHEMBL233)
+PubChem,ChEMBL,request,InChIKey,RMRJXGBAOAMLHD-IHFGGWKQSA-N,"fentanyl 8 Ki rows matched; buprenorphine 0, name-only join withheld",data/buprenorphine_structure_sources.json; data/assay_coverage.csv
+ClinPGx,Ensembl VEP,request,rsID,rs1799971;rs1045642;rs1128503;rs2032582;rs2242480;rs4680,predicted consequence for each variant,data/individual/RECEIPTS.json; data/pharmacogenomics/raw/ca_buprenorphine.json
+ClinPGx,NCBI dbSNP,request,rsID,rs1799971;rs1045642;rs1128503;rs2032582,variant record and clinical significance,data/individual/RECEIPTS.json; data/pharmacogenomics/raw/ca_buprenorphine.json
+KEGG,WHO ATC,request,ATC code,N02AE01;N07BC01;N01AH01;N02AB03,"buprenorphine holds two codes, fentanyl two",data/individual/raw/kegg_drug_buprenorphine.json; data/individual/raw/kegg_drug_fentanyl.json
+PubChem,BindingDB,table match,InChIKey,RMRJXGBAOAMLHD-IHFGGWKQSA-N;PJMPHNIQZUBGLI-UHFFFAOYSA-N,"33428 BindingDB rows scanned, 102 matched, 70 with the exact stereochemistry",report_content_decision_20261210/bindingdb_probe_20261210/MATCH_RESULTS.json
+PubChem,GEO,table match,PubChem CID,3345;644073,"no record found for either drug in GSE92742",data/network_scope/lincs_phase1_two_drugs.csv
+NCBI Gene,KEGG,table match,Entrez Gene ID,4988,"pathway membership is listed as hsa:4988",data/hsa04080_members.tsv; data/hsa05032_members.tsv
+GTEx,PsychENCODE,table match,Ensembl gene ID,ENSG00000112038;ENSG00000082556,"brain eQTL rows for the receptor genes",data/individual/raw/gtex_geneid_OPRM1.json; 정신질환_조회_20261212/raw/psychencode_DER08b_ourgenes.tsv
+PubChem,WHO ATC,request,ATC code,N02AE01;N07BC01;N01AH01;N02AB03,"the same codes KEGG gives; PubChem's MeSH pharmacology record carries them too",정신질환_조회_20261212/raw/pubchem_부프_pharm.json; pubchem_펜타닐_pharm.json

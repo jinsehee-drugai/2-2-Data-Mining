@@ -1,0 +1,4 @@
+﻿Analyte,Group,n,Window and metric,Numerator over denominator,Ratio of the two days,95% CI
+Fentanyl,Healthy volunteers,8,"2–30 min after the first fentanyl challenge, exposure area",buprenorphine + fentanyl / placebo first + fentanyl,1.060,"[0.911, 1.233]"
+Fentanyl,Opioid-tolerant patients,8,"2–30 min after the first fentanyl challenge, exposure area",buprenorphine + fentanyl / placebo first + fentanyl,1.062,"[0.976, 1.155]"
+Buprenorphine,Healthy volunteers,5,"120–360 min after infusion start, average concentration",buprenorphine + fentanyl / buprenorphine alone,0.970,"[0.866, 1.087]"

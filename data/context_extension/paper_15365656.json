@@ -1,0 +1,247 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:31.657691+00:00",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A15365656+AND+SRC%3AMED&format=json&resultType=core",
+  "status": 200,
+  "body": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "EXT_ID:15365656 AND SRC:MED",
+      "internalQuery": "EXT_ID:15365656 AND SRC:MED",
+      "resultType": "CORE",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "15365656",
+          "source": "MED",
+          "pmid": "15365656",
+          "doi": "10.1007/s00228-004-0815-3",
+          "title": "Identification of cytochrome P450 isoforms involved in the metabolism of loperamide in human liver microsomes.",
+          "authorString": "Kim KA, Chung J, Jung DH, Park JY.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Kim KA",
+                "lastName": "Kim",
+                "firstName": "Kyoung-Ah",
+                "initials": "KA",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-1006-6770"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Pharmacology, Gil Medical Center, Gachon Medical School, 1198 Kuwol-dong, 405-760, Incheon, Namdong-gu, Korea."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Chung J",
+                "lastName": "Chung",
+                "firstName": "Jaegul",
+                "initials": "J"
+              },
+              {
+                "fullName": "Jung DH",
+                "lastName": "Jung",
+                "firstName": "Dong-Hae",
+                "initials": "DH"
+              },
+              {
+                "fullName": "Park JY",
+                "lastName": "Park",
+                "firstName": "Ji-Young",
+                "initials": "JY"
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0002-1006-6770"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "related_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "8",
+            "volume": "60",
+            "journalIssueId": 1205738,
+            "dateOfPublication": "2004 Oct",
+            "monthOfPublication": 10,
+            "yearOfPublication": 2004,
+            "journal": {
+              "medlineAbbreviation": "Eur J Clin Pharmacol",
+              "title": "European journal of clinical pharmacology",
+              "essn": "1432-1041",
+              "issn": "0031-6970",
+              "isoabbreviation": "Eur J Clin Pharmacol",
+              "nlmid": "1256165"
+            },
+            "printPublicationDate": "2004-10-01"
+          },
+          "pubYear": "2004",
+          "pageInfo": "575-581",
+          "abstractText": "<h4>Objective</h4>The purpose of the present study was to elucidate the cytochrome P450 (P450) isoform(s) involved in the metabolism of loperamide (LOP) to N-demethylated LOP (DLOP) in human liver microsomes.<h4>Methods</h4>Three established approaches were used to identify the P450 isoforms responsible for LOP N-demethylation using human liver microsomes and cDNA-expressed P450 isoforms: (1) correlation of LOP N-demethylation activity with marker P450 activities in a panel of human liver microsomes, (2) inhibition of enzyme activity by P450-selective inhibitors, and (3) measurement of DLOP formation by cDNA-expressed P450 isoforms. The relative contribution of P450 isoforms involved in LOP N-demethylation in human liver microsomes were estimated by applying relative activity factor (RAF) values.<h4>Results</h4>The formation rate of DLOP showed biphasic kinetics, suggesting the involvement of multiple P450 isoforms. Apparent Km and Vmax values were 21.1 microM and 122.3 pmol/min per milligram of protein for the high-affinity component and 83.9 microM and 412.0 pmol/min per milligram of protein for the low-affinity component, respectively. Of the cDNA-expressed P450 s tested, CYP2B6, CYP2C8, CYP2D6, and CYP3A4 catalyzed LOP N-demethylation. LOP N-demethylation was significantly inhibited when coincubated with quercetin (a CYP2C8 inhibitor) and ketoconazole (a CYP3A4 inhibitor) by 40 and 90%, respectively, but other chemical inhibitors tested showed weak or no significant inhibition. DLOP formation was highly correlated with CYP3A4-catalyzed midazolam 1-hydroxylation (rs=0.829; P<0.01), CYP2B6-catalzyed 7-ethoxy-4-trifluoromethylcoumarin O-deethylation (rs=0.691; P<0.05), and CYP2C8-catalyzed paclitaxel 6alpha-hydroxylation (rs=0.797; P<0.05).<h4>Conclusion</h4>CYP2B6, CYP2C8, CYP2D6, and CYP3A4 catalyze LOP N-demethylation in human liver microsomes, and among them, CYP2C8 and CYP3A4 may play a crucial role in LOP metabolism at the therapeutic concentrations of LOP. Coadministration of these P450 inhibitors may cause drug interactions with LOP. However, the clinical significance of potential interaction of LOP metabolism by CYP2C8 and CYP3A4 inhibitors should be studied further.",
+          "affiliation": "Department of Pharmacology, Gil Medical Center, Gachon Medical School, 1198 Kuwol-dong, 405-760, Incheon, Namdong-gu, Korea.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print-Electronic",
+          "pubTypeList": {
+            "pubType": [
+              "Journal Article"
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Microsomes, Liver",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Loperamide",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AD",
+                      "qualifierName": "administration & dosage"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cytochrome P-450 Enzyme System",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Isoenzymes"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Antidiarrheals",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "AD",
+                      "qualifierName": "administration & dosage"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Isoenzymes",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Cytochrome P-450 Enzyme System",
+                "registryNumber": "9035-51-2"
+              },
+              {
+                "name": "Antidiarrheals",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Loperamide",
+                "registryNumber": "6X9OC3H4II"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1007/s00228-004-0815-3"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 62,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "2005-02-03",
+          "dateOfCreation": "2004-09-15",
+          "dateOfRevision": "2018-11-13",
+          "electronicPublicationDate": "2004-09-08",
+          "firstPublicationDate": "2004-09-08",
+          "firstIndexDate": "2008-01-29",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

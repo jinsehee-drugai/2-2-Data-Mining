@@ -1,0 +1,154 @@
+{
+ "retrieved_utc": "2026-12-11T22:04:27+00:00",
+ "purpose": "AOP network of AOP 233/234: which key events are shared, with which pathways, and whether those carry stressors.",
+ "results": {
+  "our_key_events": {
+   "233": {
+    "1425": "Mu Opioid Receptor Agonism",
+    "1426": "Release of G Proteins",
+    "1427": "Opening of G protein gated inward rectifying K channels",
+    "1428": "Analgesia",
+    "763": "hyperpolarisation, neuron"
+   },
+   "234": {
+    "1425": "Mu Opioid Receptor Agonism",
+    "1426": "Release of G Proteins",
+    "1428": "Analgesia",
+    "1429": "Inhibition of N-type Ca ion channels",
+    "1430": "Inhibition of neurotransmitter vesicle release"
+   }
+  },
+  "shared_key_events": {
+   "763": {
+    "title": "hyperpolarisation, neuron",
+    "other_aops": {
+     "113": "Glutamate-gated chloride channel activation leading to acute mortality",
+     "235": "Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via K Channel Opening"
+    }
+   },
+   "1427": {
+    "title": "Opening of G protein gated inward rectifying K channels",
+    "other_aops": {
+     "235": "Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via K Channel Opening"
+    }
+   },
+   "1426": {
+    "title": "Release of G Proteins",
+    "other_aops": {
+     "235": "Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via K Channel Opening",
+     "236": "Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via Ca Channel Inhibition"
+    }
+   },
+   "1429": {
+    "title": "Inhibition of N-type Ca ion channels",
+    "other_aops": {
+     "236": "Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via Ca Channel Inhibition"
+    }
+   },
+   "1430": {
+    "title": "Inhibition of neurotransmitter vesicle release",
+    "other_aops": {
+     "236": "Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via Ca Channel Inhibition"
+    }
+   }
+  },
+  "neighbours": {
+   "113": {
+    "adverse_outcomes": [
+     "Increased Mortality",
+     "Decreased, population 1"
+    ],
+    "n_stressors": 0,
+    "stressors": []
+   },
+   "235": {
+    "adverse_outcomes": [
+     "Anti-depressant Activity"
+    ],
+    "n_stressors": 0,
+    "stressors": []
+   },
+   "236": {
+    "adverse_outcomes": [
+     "Anti-depressant Activity"
+    ],
+    "n_stressors": 0,
+    "stressors": []
+   }
+  }
+ },
+ "receipts": [
+  {
+   "tag": "aop233_events",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 5,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?e ?t WHERE {<https://identifiers.org/aop/233> aopo:has_key_event ?e . ?e dc:title ?t}",
+   "raw": "raw_network/aop233_events.json"
+  },
+  {
+   "tag": "aop234_events",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 5,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?e ?t WHERE {<https://identifiers.org/aop/234> aopo:has_key_event ?e . ?e dc:title ?t}",
+   "raw": "raw_network/aop234_events.json"
+  },
+  {
+   "tag": "shared_events",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 7,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?e ?et ?a ?at WHERE {VALUES ?e { <https://identifiers.org/aop.events/763> <https://identifiers.org/aop.events/1425> <https://identifiers.org/aop.events/1426> <https://identifiers.org/aop.events/1427> <https://identifiers.org/aop.events/1428> <https://identifiers.org/aop.events/1429> <https://identifiers.org/aop.events/1430> } ?e dc:title ?et . ?a aopo:has_key_event ?e ; dc:title ?at . FILTER(?a != <https://identifiers.org/aop/233> && ?a != <https://identifiers.org/aop/234>) }",
+   "raw": "raw_network/shared_events.json"
+  },
+  {
+   "tag": "aop113_ao",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 2,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?t WHERE {<https://identifiers.org/aop/113> aopo:has_adverse_outcome ?e . ?e dc:title ?t}",
+   "raw": "raw_network/aop113_ao.json"
+  },
+  {
+   "tag": "aop113_stressor",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 0,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?t WHERE {<https://identifiers.org/aop/113> aopo:has_stressor ?s . OPTIONAL{?s dc:title ?t}}",
+   "raw": "raw_network/aop113_stressor.json"
+  },
+  {
+   "tag": "aop235_ao",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 1,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?t WHERE {<https://identifiers.org/aop/235> aopo:has_adverse_outcome ?e . ?e dc:title ?t}",
+   "raw": "raw_network/aop235_ao.json"
+  },
+  {
+   "tag": "aop235_stressor",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 0,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?t WHERE {<https://identifiers.org/aop/235> aopo:has_stressor ?s . OPTIONAL{?s dc:title ?t}}",
+   "raw": "raw_network/aop235_stressor.json"
+  },
+  {
+   "tag": "aop236_ao",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 1,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?t WHERE {<https://identifiers.org/aop/236> aopo:has_adverse_outcome ?e . ?e dc:title ?t}",
+   "raw": "raw_network/aop236_ao.json"
+  },
+  {
+   "tag": "aop236_stressor",
+   "endpoint": "https://aopwiki.rdf.bigcat-bioinformatics.org/sparql",
+   "http_status": 200,
+   "n_rows": 0,
+   "query": "PREFIX aopo:<http://aopkb.org/aop_ontology#> PREFIX dc:<http://purl.org/dc/elements/1.1/> SELECT ?t WHERE {<https://identifiers.org/aop/236> aopo:has_stressor ?s . OPTIONAL{?s dc:title ?t}}",
+   "raw": "raw_network/aop236_stressor.json"
+  }
+ ]
+}

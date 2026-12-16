@@ -1,0 +1,4 @@
+
+{ "head": { "link": [], "vars": ["et"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "et": { "type": "literal", "value": "Increased, depression" }} ] } }

@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 7793
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10004288",
+      "primarysourcecountry": "AT",
+      "occurcountry": "AT",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141002",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnesshospitalization": "1",
+      "seriousnessother": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140312",
+      "receiptdateformat": "102",
+      "receiptdate": "20140312",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "US-ASTRAZENECA-2014SE16593",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "MEDIMMUNE",
+        "duplicatenumb": "US-ASTRAZENECA-2014SE16593"
+      },
+      "primarysource": {
+        "reportercountry": "AT",
+        "qualification": "1"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientweight": "3.3",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Bronchiolitis",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Apnoea",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Cyanosis",
+            "reactionoutcome": "1"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Rhinorrhoea",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Umbilical hernia",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Inguinal hernia",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Oedema genital",
+            "reactionoutcome": "6"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "SYNAGIS",
+            "drugbatchnumb": "UNKNOWN",
+            "drugauthorizationnumb": "103770",
+            "drugdosagetext": "1ST INJECTION ON 28-OCT-2013. 2ND INJECTION ON 17-DEC-2013",
+            "drugdosageform": "INJECTION",
+            "drugadministrationroute": "030",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20131028",
+            "drugenddateformat": "102",
+            "drugenddate": "20131217"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "OLEOVIT D3",
+            "drugdosagetext": "1 GTT UNTIL THE FIRST FULL YEAR OF LIFE",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "MULTIBIONTA DROPS",
+            "drugstructuredosagenumb": "15",
+            "drugstructuredosageunit": "031",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "AKTIFERRIN",
+            "drugdosagetext": "3 X 4 DROPS PER DAY",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "NASAL DROPS WITH SODIUM CHLORIDE",
+            "drugdosagetext": "SEVERAL TIMES PER DAY",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "CANDIO HERMAL",
+            "drugdosagetext": "LOCAL, SEVERAL TIMES PER DAY",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "INOTYOL",
+            "drugdosagetext": "LOCAL, SEVERAL TIMES PER DAY",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          },
+          {
+            "drugcharacterization": "2",
+            "medicinalproduct": "ANTIFLAT",
+            "drugdosagetext": "1-2 HUBS BEFORE EVERY MEAL IF FLATULENC",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION"
+          }
+        ]
+      }
+    }
+  ]
+}

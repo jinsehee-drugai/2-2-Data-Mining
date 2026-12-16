@@ -1,0 +1,366 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:34.951856+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-374298",
+  "status": 200,
+  "body": {
+    "dbId": 374298,
+    "displayName": "Opioid receptors bind opioid peptides",
+    "stId": "R-HSA-374298",
+    "stIdVersion": "R-HSA-374298.2",
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 1,
+    "name": [
+      "Opioid receptors bind opioid peptides"
+    ],
+    "releaseDate": "2008-09-30",
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 984,
+        "displayName": "extracellular region",
+        "accession": "0005576",
+        "databaseName": "GO",
+        "definition": "\"The space external to the outermost structure of a cell. For cells without external protective or external encapsulating structures this refers to space outside of the plasma membrane. This term covers the host cell environment outside an intracellular parasite.\" [GOC:curators]",
+        "name": "extracellular region",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005576",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      },
+      {
+        "dbId": 876,
+        "displayName": "plasma membrane",
+        "accession": "0005886",
+        "databaseName": "GO",
+        "definition": "\"The membrane surrounding a cell that separates the cell from its external environment. It consists of a phospholipid bilayer and associated proteins.\" [ISBN:0716731363]",
+        "name": "plasma membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005886",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 374289,
+        "displayName": "Primary structure of the human Met- and Leu-enkephalin precursor and its mRNA",
+        "title": "Primary structure of the human Met- and Leu-enkephalin precursor and its mRNA",
+        "journal": "Nature",
+        "pages": "663-6",
+        "pubMedIdentifier": 7057924,
+        "volume": 295,
+        "year": 1982,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7057924",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 374270,
+        "displayName": "Isolation and structural organization of the human preproenkephalin gene",
+        "title": "Isolation and structural organization of the human preproenkephalin gene",
+        "journal": "Nature",
+        "pages": "431-4",
+        "pubMedIdentifier": 6281660,
+        "volume": 297,
+        "year": 1982,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/6281660",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 374276,
+        "displayName": "Identification of a human delta opioid receptor: cloning and expression",
+        "title": "Identification of a human delta opioid receptor: cloning and expression",
+        "journal": "Life Sci",
+        "pages": "PL463-9",
+        "pubMedIdentifier": 8201839,
+        "volume": 54,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/8201839",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 374101,
+        "displayName": "Human mu opiate receptor. cDNA and genomic clones, pharmacologic characterization and chromosomal assignment",
+        "title": "Human mu opiate receptor. cDNA and genomic clones, pharmacologic characterization and chromosomal assignment",
+        "journal": "FEBS Lett",
+        "pages": "217-22",
+        "pubMedIdentifier": 7905839,
+        "volume": 338,
+        "year": 1994,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7905839",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 374296,
+        "displayName": "kappa-Opioid receptor in humans: cDNA and genomic cloning, chromosomal assignment, functional expression, pharmacology, and expression pattern in the central nervous system",
+        "title": "kappa-Opioid receptor in humans: cDNA and genomic cloning, chromosomal assignment, functional expression, pharmacology, and expression pattern in the central nervous system",
+        "journal": "Proc Natl Acad Sci U S A",
+        "pages": "7006-10",
+        "pubMedIdentifier": 7624359,
+        "volume": 92,
+        "year": 1995,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/7624359",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10792570,
+        "displayName": "Opioid receptors bind opioid peptides",
+        "stId": "R-GGA-374298",
+        "stIdVersion": "R-GGA-374298.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid receptors bind opioid peptides"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          374298
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10707952,
+        "displayName": "Opioid receptors bind opioid peptides",
+        "stId": "R-XTR-374298",
+        "stIdVersion": "R-XTR-374298.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid receptors bind opioid peptides"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          374298
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10618127,
+        "displayName": "Opioid receptors bind opioid peptides",
+        "stId": "R-DRE-374298",
+        "stIdVersion": "R-DRE-374298.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid receptors bind opioid peptides"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          374298
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10509383,
+        "displayName": "Opioid receptors bind opioid peptides",
+        "stId": "R-SSC-374298",
+        "stIdVersion": "R-SSC-374298.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid receptors bind opioid peptides"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          374298
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10394233,
+        "displayName": "Opioid receptors bind opioid peptides",
+        "stId": "R-BTA-374298",
+        "stIdVersion": "R-BTA-374298.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid receptors bind opioid peptides"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          374298
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10286292,
+        "displayName": "Opioid receptors bind opioid peptides",
+        "stId": "R-CFA-374298",
+        "stIdVersion": "R-CFA-374298.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid receptors bind opioid peptides"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          374298
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10154606,
+        "displayName": "Opioid receptors bind opioid peptides",
+        "stId": "R-RNO-374298",
+        "stIdVersion": "R-RNO-374298.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid receptors bind opioid peptides"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          374298
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10027331,
+        "displayName": "Opioid receptors bind opioid peptides",
+        "stId": "R-MMU-374298",
+        "stIdVersion": "R-MMU-374298.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "Opioid receptors bind opioid peptides"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          374298
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "summation": [
+      {
+        "dbId": 374290,
+        "displayName": "There are three well-characterized families of opioid peptid...",
+        "text": "There are three well-characterized families of opioid peptides produced by the body: endorphins, enkephalins and dynorphins. Endorphins are processed from the precursor proopiomelanocortin (POMC) (Takahashi H et al, 1981), which can also be processed to yield adrenocorticotropic hormone (ACTH) and alpha- and gamma-melanocyte stimulating hormone (MSH). Beta-endorphin (Dragon N et al, 1977) is a 31 amino acid peptide found in neurons of the hypothalamus and pituitary gland. It is released into the blood (from the pituitary gland) and into the spinal cord and brain from hypothalamic neurons during vigourous exercise, excitement and orgasm. Beta-endorphin binds with the highest affinity to the mu-opioid receptor but it also possesses some affinity towards the delta- and kappa-opioid receptors. Once bound, it acts as an analgesic in the body by dulling pain. It does this by breaking down bradykinins which are peptides which accumulate in response to injury. The  mu-opioid receptor (MOR) (Wang JB et al, 1994) possesses high affinity for enkephalins and beta-endorphin but low affinity for dynorphins.<br>The enkephalins are endogenous ligands, or specifically endorphins, as they are internally derived and bind to the body's opioid receptors. There are two forms of enkephalin, one containing leucine (\"leu\"), while the other contains methionine (\"met\"). The met-enkephalin peptide sequence is coded by the POMC gene whereas leu-enkephalin is coded by both POMC and dynorphin genes. Enkephalins are pentapeptides involved in regulating pain and nociception in the body. Their action is mediated through the delta-opioid receptor (DOR) (Knapp RJ et al, 1994).<br>Dynorphins constitute a class of opioid peptides that arise from the precursor protein prodynorphin. When prodynorphin is cleaved during processing by proprotein convertase 2 (PC2), multiple active peptides are released, amongst which are dynorphin A, dynorphin B, big-dyn and alpha/beta-neoendorphin (Day R et al, 1998). Dynorphins primarily exert their effects through the kappa-opioid receptor (KOR), a G-protein coupled receptor (Simonin F et al, 1995). Two subtypes of KORs have been identified: K1 and K2. Although KOR is the primary receptor for all dynorphins (James IF et al, 1982), the peptides do have some affinity for MOR and DOR.",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "category": "binding",
+    "input": [
+      {
+        "dbId": 374277,
+        "displayName": "Opioid receptors [plasma membrane]",
+        "stId": "R-HSA-374277",
+        "stIdVersion": "R-HSA-374277.1",
+        "maxDepth": 2,
+        "name": [
+          "Opioid receptors"
+        ],
+        "speciesName": "Homo sapiens",
+        "consumedByEvent": [
+          374298
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      },
+      {
+        "dbId": 374370,
+        "displayName": "Opioid ligands [extracellular region]",
+        "stId": "R-HSA-374370",
+        "stIdVersion": "R-HSA-374370.1",
+        "maxDepth": 3,
+        "name": [
+          "Opioid ligands"
+        ],
+        "speciesName": "Homo sapiens",
+        "consumedByEvent": [
+          374298
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "DefinedSet"
+      }
+    ],
+    "output": [
+      {
+        "dbId": 374302,
+        "displayName": "Opioid receptor:opioid ligand [plasma membrane]",
+        "stId": "R-HSA-374302",
+        "stIdVersion": "R-HSA-374302.1",
+        "maxDepth": 4,
+        "name": [
+          "Opioid receptor:opioid ligand"
+        ],
+        "speciesName": "Homo sapiens",
+        "producedByEvent": [
+          374298
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      }
+    ],
+    "className": "Reaction",
+    "schemaClass": "Reaction"
+  }
+}

@@ -1,0 +1,11 @@
+# Fixed-material consolidation audit
+
+The full before-state is preserved in the external setup record; old reports in package 04 are untouched. Tables and numeric values were not rewritten. All 94 distinct former table-text lines, including headers/separators, and the entire reference block remain exact. Narrative source-number tokens also remain represented globally; this alone is not a scientific adequacy test.
+
+Ownership: respiration_limits = respiratory design/inference; pk_limits = exposure windows, non-equivalence, dose/order limitations and untested enzymes; oud_limits = cohort, raw counts, model specification, precise effect scale and confounding; oud_sensitivity = model-comparison results; withdrawal_limits = censoring, denominator and risk scope; single_drug_assay = experimental system/SEM and single-drug boundary; context_limits = Reactome/STRING context and source limitations. Captions retain reading instructions. The OUD figure moved from the respiratory section to the OUD section.
+
+Before fixed prose: 2697 whitespace-delimited words excluding headings, table rows and image links. Consolidation removes repeated statements while adding a detailed STRING caption; final count is logged in the external audit. Some numeric repetition in tables and corresponding figures is intentional for traceability. Solar prose is requested to connect results concisely, not repeat each inserted block. No final report prose was rewritten by Codex.
+
+The additional STRING plot contains all 14 OPRM1/network rows across seven partners and all seven channels, distinguishing unreturned edges from zero channel support. It was opened and visually reviewed. Scores are not effects/FDR, channels do not sum, and physical-network evidence is not necessarily binary binding. Underlying study provenance for every source channel was not independently audited.
+
+Checks: default figure reconstruction is read-only; content retention checks layout, tables, references and 58 prescribed boundary phrases. Report tests check all blocks plus deliberate omissions/alterations and known wrong claims. These checks do not prove exhaustive semantic preservation or validate future Solar claims. Actual Solar output, final rendered page count and GitHub reproduction remain pending.

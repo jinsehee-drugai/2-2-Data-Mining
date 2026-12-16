@@ -1,0 +1,14 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:05.702969+00:00",
+  "url": "https://reactome.org/ContentService/search/query?query=fentanyl&species=Homo+sapiens&cluster=true&rows=100",
+  "status": 404,
+  "body": {
+    "code": 404,
+    "reason": "NOT_FOUND",
+    "url": "http://reactome.org/ContentService/search/query",
+    "messages": [
+      "No entries found for query: fentanyl"
+    ],
+    "targets": null
+  }
+}

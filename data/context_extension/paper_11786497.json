@@ -1,0 +1,431 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:27.437750+00:00",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A11786497+AND+SRC%3AMED&format=json&resultType=core",
+  "status": 200,
+  "body": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "EXT_ID:11786497 AND SRC:MED",
+      "internalQuery": "EXT_ID:11786497 AND SRC:MED",
+      "resultType": "CORE",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "11786497",
+          "source": "MED",
+          "pmid": "11786497",
+          "pmcid": "PMC1573101",
+          "fullTextIdList": {
+            "fullTextId": [
+              "PMC1573101"
+            ]
+          },
+          "doi": "10.1038/sj.bjp.0704430",
+          "title": "Mu and Delta opioid receptors activate the same G proteins in human neuroblastoma SH-SY5Y cells.",
+          "authorString": "Alt A, Clark MJ, Woods JH, Traynor JR.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Alt A",
+                "lastName": "Alt",
+                "firstName": "A",
+                "initials": "A",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Department of Pharmacology, University of Michigan, Ann Arbor, Michigan 48109-0632, USA."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Clark MJ",
+                "lastName": "Clark",
+                "firstName": "M J",
+                "initials": "MJ"
+              },
+              {
+                "fullName": "Woods JH",
+                "lastName": "Woods",
+                "firstName": "J H",
+                "initials": "JH"
+              },
+              {
+                "fullName": "Traynor JR",
+                "lastName": "Traynor",
+                "firstName": "J R",
+                "initials": "JR"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics",
+              "related_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "1",
+            "volume": "135",
+            "journalIssueId": 1042874,
+            "dateOfPublication": "2002 Jan",
+            "monthOfPublication": 1,
+            "yearOfPublication": 2002,
+            "journal": {
+              "medlineAbbreviation": "Br J Pharmacol",
+              "title": "British journal of pharmacology",
+              "essn": "1476-5381",
+              "issn": "0007-1188",
+              "isoabbreviation": "Br J Pharmacol",
+              "nlmid": "7502536"
+            },
+            "printPublicationDate": "2002-01-01"
+          },
+          "pubYear": "2002",
+          "pageInfo": "217-225",
+          "abstractText": "1. There is evidence for interactions between mu and delta opioid systems both in vitro and in vivo. This work examines the hypothesis that interaction between these two receptors can occur intracellularly at the level of G protein in human neuroblastoma SH-SY5Y cells. 2. The [(35)S]GTP gamma S binding assay was used to measure G protein activation following agonist occupation of opioid receptors. The agonists DAMGO (EC(50), 45 nM) and SNC80 (EC(50), 32 nM) were found to be completely selective for stimulation of [(35)S]-GTP gamma S binding through mu and delta opioid receptors respectively. Maximal stimulation of [(35)S]-GTP gamma S binding produced by SNC80 was 57% of that seen with DAMGO. When combined with a maximally effective concentration of DAMGO, SNC80 caused no additional [(35)S]-GTP gamma S binding. This effect was also seen when measured at the level of adenylyl cyclase. 3. Receptor activation increased the dissociation of pre-bound [(35)S]-GTP gamma S. In addition, the delta agonist SNC80 promoted the dissociation of [(35)S]-GTP gamma S from G proteins initially labelled using the mu agonist DAMGO. Conversely, DAMGO promoted the dissociation of [(35)S]-GTP gamma S from G proteins initially labelled using SNC80. 4. Tolerance to DAMGO and SNC80 in membranes from cells exposed to agonist for 18 h was homologous and there was no evidence for alteration in G protein activity. 5. The findings support the hypothesis that mu- and delta-opioid receptors share a common G protein pool, possibly through a close organization of the two receptors and G protein at the plasma membrane.",
+          "affiliation": "Department of Pharmacology, University of Michigan, Ann Arbor, Michigan 48109-0632, USA.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, U.S. Gov't, P.H.S.",
+              "research-article",
+              "Journal Article"
+            ]
+          },
+          "grantsList": {
+            "grant": [
+              {
+                "agency": "NIDA NIH HHS",
+                "acronym": "DA",
+                "grantId": "DA00254",
+                "orderIn": 0
+              }
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Tumor Cells, Cultured"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Neuroblastoma"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Sulfur Radioisotopes"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Benzamides",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Piperazines",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "GTP-Binding Proteins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Enkephalin, D-Penicillamine (2,5)-",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptors, Opioid, delta",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptors, Opioid, mu",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "DE",
+                      "qualifierName": "drug effects"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cyclic AMP",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "BI",
+                      "qualifierName": "biosynthesis"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Guanosine 5'-O-(3-Thiotriphosphate)",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Analgesics, Opioid",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PD",
+                      "qualifierName": "pharmacology"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Ligands"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Dose-Response Relationship, Drug"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Drug Interactions"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Adenylyl Cyclases",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "4-(alpha-(4-allyl-2,5-dimethyl-1-piperazinyl)-3-methoxybenzyl)-N,N-diethylbenzamide",
+                "registryNumber": "156727-74-1"
+              },
+              {
+                "name": "Piperazines",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Ligands",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Sulfur Radioisotopes",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Analgesics, Opioid",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Benzamides",
+                "registryNumber": "0"
+              },
+              {
+                "name": "GTP-Binding Proteins",
+                "registryNumber": "EC 3.6.1.-"
+              },
+              {
+                "name": "Guanosine 5'-O-(3-Thiotriphosphate)",
+                "registryNumber": "37589-80-3"
+              },
+              {
+                "name": "Receptors, Opioid, mu",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-",
+                "registryNumber": "100929-53-1"
+              },
+              {
+                "name": "Receptors, Opioid, delta",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Enkephalin, D-Penicillamine (2,5)-",
+                "registryNumber": "88373-73-3"
+              },
+              {
+                "name": "Cyclic AMP",
+                "registryNumber": "E0399OZS9N"
+              },
+              {
+                "name": "Adenylyl Cyclases",
+                "registryNumber": "EC 4.6.1.1"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/sj.bjp.0704430"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "html",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC1573101"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "pdf",
+                "site": "Europe_PMC",
+                "url": "https://europepmc.org/articles/PMC1573101?pdf=render"
+              },
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1038/sj.bjp.0704430"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "Y",
+          "inPMC": "Y",
+          "citedByCount": 19,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "Y",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "2002-04-26",
+          "dateOfCreation": "2002-01-12",
+          "dateOfRevision": "2026-11-07",
+          "firstPublicationDate": "2002-01-01",
+          "firstIndexDate": "2009-12-23",
+          "fullTextReceivedDate": "2025-02-05",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

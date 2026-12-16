@@ -1,0 +1,15 @@
+
+{ "head": { "link": [], "vars": ["p", "o"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "p": { "type": "uri", "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type" }	, "o": { "type": "uri", "value": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C54571" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/terms/created" }	, "o": { "type": "typed-literal", "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "value": "2016-11-29T18:42:27" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/terms/modified" }	, "o": { "type": "typed-literal", "datatype": "http://www.w3.org/2001/XMLSchema#dateTime", "value": "2016-11-29T18:42:27" }},
+    { "p": { "type": "uri", "value": "http://www.w3.org/2000/01/rdf-schema#label" }	, "o": { "type": "literal", "value": "Stressor 110" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/elements/1.1/identifier" }	, "o": { "type": "uri", "value": "https://identifiers.org/aop.stressor/110" }},
+    { "p": { "type": "uri", "value": "http://aopkb.org/aop_ontology#has_chemical_entity" }	, "o": { "type": "uri", "value": "https://identifiers.org/cas/124-87-8" }},
+    { "p": { "type": "uri", "value": "http://aopkb.org/aop_ontology#user_term" }	, "o": { "type": "literal", "value": "Picrotoxin" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/elements/1.1/title" }	, "o": { "type": "literal", "value": "Picrotoxin" }},
+    { "p": { "type": "uri", "value": "http://purl.org/dc/terms/isPartOf" }	, "o": { "type": "uri", "value": "https://identifiers.org/aop/10" }},
+    { "p": { "type": "uri", "value": "http://xmlns.com/foaf/0.1/page" }	, "o": { "type": "uri", "value": "https://identifiers.org/aop.stressor/110" }},
+    { "p": { "type": "uri", "value": "http://purl.obolibrary.org/obo/AOPO_0100021" }	, "o": { "type": "uri", "value": "https://identifiers.org/cas/124-87-8" }},
+    { "p": { "type": "uri", "value": "http://purl.obolibrary.org/obo/AOPO_0200015" }	, "o": { "type": "literal", "value": "Picrotoxin" }} ] } }

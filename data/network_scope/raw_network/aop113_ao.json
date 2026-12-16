@@ -1,0 +1,5 @@
+
+{ "head": { "link": [], "vars": ["t"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "t": { "type": "literal", "value": "Increased Mortality" }},
+    { "t": { "type": "literal", "value": "Decreased, population 1" }} ] } }

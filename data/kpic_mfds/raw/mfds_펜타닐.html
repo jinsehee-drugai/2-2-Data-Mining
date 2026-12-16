@@ -1,0 +1,2420 @@
+<!DOCTYPE html>
+<html
+        lang="ko"
+        class="sub-html" xmlns:c="http://www.w3.org/1999/XSL/Transform"
+>
+<head>
+    <title>의약품안전나라    </title>
+    <meta charset="UTF-8">
+    <!--<title>현재메뉴 &gt; 3차메뉴 &gt; 2차메뉴 &gt; 1차메뉴 &gt; 식품의약품안전처 의약품통합정보시스템2</title> -->
+    <!-- 메뉴순서 역순으로 출력 접근성 필요  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, minimum-scale=1.0, user-scalable=yes" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/><!-- 호환성보기로 인해 레이아웃이 비정상적으로 출력되는 문제 개선 -->
+    <meta name="title" content="의약품안전나라"/>
+    <meta name="description" content="의약품등검색,의약품 사이버민원, 제품 및 제조사 정보, 의약품광고검색, 규격기준정보 등 수록"/>
+    <meta name="robots" content="index,follow"/>
+    <meta name="google-site-verification" content="bQpJ2nuBB4ooNzYcb5sc19SUNGiNfN8rfWRFgnDKq10"/>    
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="의약품안전나라" />
+    <meta property="og:description" content="의약품등검색, 의약품 사이버민원, 제품 및 제조사 정보, 의약품광고검색, 규격기준정보 등 수록" />
+    <meta property="og:image" content="https://nedrug.mfds.go.kr/resources/images/layout/img_header_logo_20190809_release.gif" />
+    <meta property="og:url" content="https://nedrug.mfds.go.kr" />
+    <link rel="stylesheet" media="print" href="/resources/css/print.css?v=20221028">
+    <link rel="stylesheet" href="/resources/css/import.css?v=20221028" >
+    
+    <!-- <link th:if="${not @viewUtil.isMobile()}" rel="stylesheet" th:href="@{/resources/css/jquery.bxslider.css}" >  -->
+    <link media="screen and (min-width: 1025px)" rel="stylesheet" href="/resources/css/jquery.bxslider.css" >
+    <!-- <link rel="stylesheet" th:href="@{/resources/css/mobile.css}" >  -->
+    <link rel="stylesheet" href="/resources/css/mobile.css?v=20221028" >
+    
+    <link rel="canonical" href="https://nedrug.mfds.go.kr/index">
+<!--    <script type="text/javascript" th:src="@{/static/lib/jquery/jquery-1.12.4.min.js}" ></script>-->
+    <script type="text/javascript" src="/static/lib/jquery/jquery-3.7.1.min.js" ></script>
+<!--    <script type="text/javascript" th:src="@{/static/lib/jquery/jquery-migrate-3.6.0.js}" ></script>-->
+<!--    <script type="text/javascript" th:src="@{/static/lib/jquery-ui/jquery-ui.js}" charset="utf-8"></script>-->
+<!--    <script>$.uiBackCompat = true;</script>-->  
+    <script type="text/javascript" src="/static/lib/jquery-ui/jquery-ui-1.14.2.js" charset="utf-8"></script>
+    <script type="text/javascript" src="/resources/js/front_script.js" ></script>
+    <script type="text/javascript" src="/static/lib/colResizeable/colResizable-1.6.min.js"></script>
+    <script type="text/javascript" src="/resources/js/common-pbp.js"></script>
+    <script type="text/javascript" src="/resources/js/jquery.bxslider.js"></script>
+    <script type="text/javascript" src="/static/lib/bootstrap-3.3.7/js/bootstrap.js"></script>
+    <script type="text/javascript" src="/static/lib/moment.js"></script>
+    <script type="text/javascript" src="/static/lib/bootbox.js"></script>
+    <script type="text/javascript" src="/static/lib/jquery/jquery.maskedinput.min.js"></script>
+    <script type="text/javascript" src="/resources/js/js-1221/slick.min.js"></script>
+    <script type="text/javascript" src="/resources/js/js-1221/main.js"></script>
+    <!-- meta http-equiv="content-language" content="ko"/> -->
+    
+    
+    
+
+    <script>
+    var anyidAdaptor = anyidAdaptor || {};
+    var dn = ''
+    var name = ''
+    var mberType = ''
+
+
+
+
+    var AnyIdAuthCheckRes = {
+        NEED_LINK: "NEED_LINK",
+        ONE_MATCHED: "ONE_MATCHED",
+        MULTI_MATCHED: "MULTI_MATCHED"
+    }
+
+
+
+    var SsKeyName = {
+        ANYID_LINK_NEEDED: "anyidLinkNeeded",
+        TARGET_SERVICE_URL: "targetServiceUrl",
+        DO_SSO_LOGOUT_ON_HOME: "DO_SSO_LOGOUT_ON_HOME",
+    }
+
+
+    var UsrSeCd = {
+        USERSECD03 : "03"
+    }
+
+    var MberTypeEnum = {
+        INDV: "indv",
+        BIZ: "biz"
+    }
+
+    var Identifier = {
+        CI: "ci",
+        CN: "cn"
+    }
+
+    var AnyIdRestResMsg = {
+        OK: "OK"
+    }
+
+    var Gov24 = {
+        URL: "plus.gov.kr"
+    }
+
+    var NedrugUrl = "nedrug.mfds.go.kr"
+
+    function selectAnyidAccount(mberId) {
+        console.log(mberId)
+        $.ajax({
+            url: "/rest/anyid/login",
+            type: "POST",
+            contentType: "application/json",
+            data: JSON.stringify({mberId: mberId, ci: "null"}),
+            success: function (res) {
+                console.log("success anyid login")
+                console.log(res)
+                if (res.resultCode === 'success') {
+
+                    requestRestLogin(mberId)
+                }
+            }
+        })
+
+        $("#anyidAcountModal").modal('hide');
+    }
+
+    function sendDataToParent(data) {
+        if (window.opener && !window.opener.closed) {
+            window.opener.postMessage(data, "*")
+        }
+        window.close();
+
+    }
+
+    function removeAccountItemById(id) {
+        $('.anyid-account-item').filter(function () {
+            return $(this).find('.anyid-account-name').text().trim() === id;
+        }).remove()
+    }
+
+    function setAnyIdNotLinked(mberId, ci) {
+        var infoParam = { ci: ci, mberId: mberId };
+
+        $.ajax({
+            url: '/rest/setAnyidNotLinked',
+            method : 'post',
+            async:false,
+            data : infoParam,
+            dataType : 'json',
+            complete : function(data) {
+
+                var json = JSON.parse(data.responseText);
+                if ('success' == json.result) {
+
+                    removeAccountItemById(window.removingMberId)
+                } else {
+                    bootbox.alert({
+                        title:'알림 메세지',
+                        message:'회원정보 변경중에 오류가 발생하였습니다.'
+                    });
+                }
+            }
+        });
+
+    }
+
+
+
+        anyidAdaptor.orgLogin = function({res, userSeCd, userChecked} = data){
+
+            // 인증 통과 후 최초로 orgLogin 호출
+            // SsoLogin 시도
+            if (!userChecked) {
+                anyidAdaptor.userCheck()
+                return
+            }
+
+            if(res.data || res.certInfo) {
+                $.ajax({
+                    url:"/rest/anyid",
+                    type: "POST",
+                    contentType: "application/json",
+                    data: JSON.stringify({
+                        ci: userSeCd === UsrSeCd.USERSECD03 ? Identifier.CI : Identifier.CN,
+                        mberType: userSeCd === UsrSeCd.USERSECD03 ? MberTypeEnum.INDV : MberTypeEnum.BIZ
+                    }),
+                    success: function (res) {
+                        if (res.message === AnyIdRestResMsg.OK) {
+                            console.log("OK")
+                            handleAnyIdAuthResponse(res)
+                        }
+                    }
+                });
+            }
+        }
+
+
+
+    function getLinkedUserList ({res, userSeCd, userChecked} = data){
+
+        // 인증 통과 후 최초로 orgLogin 호출
+        // SsoLogin 시도
+        if (!userChecked) {
+            anyidAdaptor.userCheck()
+            return
+        }
+
+        if(res.data || res.certInfo) {
+            $.ajax({
+                url:"/rest/anyid",
+                type: "POST",
+                contentType: "application/json",
+                data: JSON.stringify({
+                    ci: userSeCd === UsrSeCd.USERSECD03 ? Identifier.CI : Identifier.CN,
+                    mberType: userSeCd === UsrSeCd.USERSECD03 ? MberTypeEnum.INDV : MberTypeEnum.BIZ
+                }),
+                success: function (res) {
+                    if (res.message === AnyIdRestResMsg.OK) {
+                        console.log("OK")
+                        handleAnyIdAuthResponse(res)
+                    }
+                }
+            });
+        }
+    }
+
+
+
+
+    function handleAnyIdAuthResponse({resultCode, data} = res) {
+
+        const targetServiceUrl = sessionStorage.getItem(SsKeyName.TARGET_SERVICE_URL)
+
+        // const prefix = targetServiceUrl && targetServiceUrl.includes('nedrug.mfds.go.kr') ? '안내받은' : ''
+        const prefix = targetServiceUrl && targetServiceUrl.includes(NedrugUrl) ? '안내받은' : ''
+        if (resultCode === AnyIdAuthCheckRes.NEED_LINK) {
+
+            openVisitorFromGov24CModal("정부통합로그인(Any-ID) 안내",
+                `
+
+                <div class="anyid-content">
+
+                        <p class="anyid-main">${prefix} 민원 진행을 위해 의약품안전나라 계정 로그인이 필요합니다.</p>
+
+                        <div class="anyid-cases">
+                            <div class="anyid-case">
+
+                                <div class="anyid-case-title">- 의약품안전나라를 처음 이용하시는 경우</div>
+                                <div class="anyid-case-body">아래의 버튼을 통해 회원가입 시 정부통합로그인(Any-ID) 연동이 자동으로 진행됩니다.</div>
+                            </div>
+
+                            <div class="anyid-case">
+
+                                <div class="anyid-case-title">- 기존에 가입한 계정이 있는 경우에는</div>
+                                <div class="anyid-case-body">이용기관 로그인 후 마이페이지에서 정부통합로그인(Any-ID) 연동을 진행해 주세요.</div>
+                            </div>
+                        </div>
+                </div>
+
+
+                `,
+                redirectToAuthPage
+            )
+
+
+        } else if (resultCode === AnyIdAuthCheckRes.ONE_MATCHED) {
+            console.log("단일 계정 매칭됨")
+            requestRestLogin(data.memberId)
+
+        } else if ( resultCode === AnyIdAuthCheckRes.MULTI_MATCHED) {
+            console.log("다중 계정 목록");
+
+            showAnyIdAccountModal(data)
+
+        }
+    }
+
+
+
+    function showAnyIdAccountModal(accountList) {
+        var container = $("#anyidAccountList");
+        container.empty();
+
+
+        accountList.forEach(function(acc) {
+            var li = $('<li class="anyid-account-item"></li>')
+
+            var nameSpan = $('<span class="anyid-account-list-item anyid-account-name"></span>')
+                .text(acc.memberId)
+                .on('click', function(e) {
+                    e.stopPropagation();
+                    console.log("clicked")
+                    selectAnyidAccount(acc.memberId)
+                })
+
+            var deleteBtn = $('<button type="button" class="anyid-account-list-item">정부통합로그인(Any-ID) 연동 해제</button>')
+                .on('click', function(e) {
+                    e.stopPropagation();
+                    window.removingMberId = acc.memberId
+                    confirmDelete(() => {
+                        setAnyIdNotLinked(acc.memberId, '')
+                    })
+                })
+
+            li.append(nameSpan)
+            li.append(deleteBtn)
+
+            container.append(li)
+        })
+
+        $("#anyidAccountModal").modal('show');
+
+    }
+
+
+    function confirmDelete(proceedFuntion) {
+        openAnyidConfirmModal("정부통합인증 연동 해제",
+            `<div style="padding: 6px 10px 6px 10px; line-height: 1.55; font-size: 15px; color: #444;">
+                        <p style="margin-bottom: 14px; margin-top: 14px; text-align: center;">
+                            <strong>정부통합로그인 연동을 해제할까요?</strong>
+                        </p>
+
+                    </div>
+
+                    `,
+             proceedFuntion
+
+        )
+    }
+
+    /*이용기관 수정 영역 End*/
+    function requestRestLogin(loginId) {
+        const referTo = sessionStorage.getItem("referToGov24")
+        let redirectTo = '/'
+        if (referTo && referTo.includes(Gov24.URL)) {
+            redirectTo = referTo
+        }
+        $.ajax({
+            url: "/rest/login"
+            , type: "post"
+            , contentType: "application/json"
+            , data: JSON.stringify({"loginId": loginId, "loginPwd": '', "anyIdSession": 'Y'})
+            , success: function (data) {
+
+                window.authSessionExists = 'Y';
+
+                if (data["resultCode"] == "success") {
+
+                    // 중단시킨 민원이 있는지 체크하는 영역같은데 이부분 보완 필요
+                    //alert('로그인 성공');
+                    // if(returnUrl.indexOf("CCAAC02F010") > -1){
+                    //     returnUrl = "/CCAAC02F010"
+                    // }
+
+                    // returnUrl = '/'
+
+                    if (data["data"] == "false") {
+                        bootbox.alert({
+                            title: '알림 메세지',
+                            message: '비밀번호를 변경한지 90일이 경과하였습니다.<br/>개인정보보안을 위해 분기별 비밀번호변경을 해주시기 바랍니다.<br/>변경을 위해서는 회원정보변경 화면으로 이동이 필요하며 변경 이전까지는 모든 권한이 제한 됩니다.',
+                            callback:function() {
+                                location.href = "/pbp/CCBQA04";
+                            }
+                        });
+                    } else {
+
+                        if(window.ssoLogin) {
+                            const targetServiceUrl = sessionStorage.getItem(SsKeyName.TARGET_SERVICE_URL)
+
+                            sessionStorage.removeItem(SsKeyName.TARGET_SERVICE_URL);
+
+                            // 의약품산업지원포털에서 넘어와 로그인한 경우 포털로 복귀(default.html 이 토큰 발급 후 포털로 보냄)
+                            const indSupReturnOrigin = sessionStorage.getItem('indSupReturnOrigin')
+                            if (indSupReturnOrigin) {
+                                sessionStorage.removeItem('indSupReturnOrigin');
+                                location.href = '/index?origin=' + encodeURIComponent(indSupReturnOrigin)
+                                return;
+                            }
+
+                            location.href = targetServiceUrl && targetServiceUrl.includes(NedrugUrl) ? targetServiceUrl : '/'
+
+                        } else {
+                            window.endPoint = ""
+                            anyidAdaptor.userCheck();
+                        }
+
+                    }
+                } else if (data["resultCode"] == "failCountExceed") {
+                    bootbox.alert({
+                        title:'알림 메세지',
+                        message:'로그인실패횟수가 초과되었습니다.<br/> [비밀번호찾기]를 이용하여 비밀번호를 초기화하십시오',
+                        callback:function() {
+                            setTimeout(function() {
+                                $('#loginPwd').val('');
+                                $('#loginId').focus();
+                            }, 10);
+                        }
+                    });
+                } else if (data["resultCode"] == "reAgreeAuth") {
+                    bootbox.confirm({
+                        title:'알림 메세지',
+                        message:'개인정보 수집 및 이용목적 동의에 대하여 2년이 경과하여<br/> 재동의 후 서비스를 사용하실 수 있습니다.<br/> 재동의 하시겠습니까?',
+                        buttons : { confirm:{ label : '재동의'} },
+                        callback:function(result) {
+                            if (result) {
+                                $.ajax({
+                                    url: "/rest/reAgree"
+                                    , type: "post"
+                                    , contentType: "application/json"
+                                    , data: JSON.stringify({"loginId": $("#loginId").val()})
+                                    , success: function (data) {
+                                        if (data["resultCode"] == "success") {
+                                            bootbox.alert({
+                                                title:'알림 메세지',
+                                                message:'재동의 처리가 완료 되었습니다.',
+                                                callback:function() {
+                                                    rest.login();
+                                                }
+                                            });
+                                        } else {
+                                            bootbox.alert({
+                                                title:'알림 메세지',
+                                                message:'재동의 처리 중 오류가 발생하였습니다.<br/>다시 로그인해 주십시오.',
+                                                callback:function() {
+                                                    setTimeout(function() {
+                                                        $('#loginPwd').val('');
+                                                        $('#loginId').focus();
+                                                    }, 10);
+                                                }
+                                            });
+                                        }
+                                    }
+                                });
+                            } else {
+                                bootbox.alert({
+                                    title:'알림 메세지',
+                                    message:'재동의를 취소하였습니다.',
+                                    callback:function() {
+                                        setTimeout(function() {
+                                            $('#loginPwd').val('');
+                                            $('#loginId').focus();
+                                        }, 10);
+                                    }
+                                });
+                            }
+                        }
+                    });
+                } else if (data["resultCode"] == "fail") {
+                    bootbox.alert({
+                        title:'알림 메세지',
+                        message:'아이디 혹은 비밀번호가 잘못되었습니다.',
+                        callback:function() {
+                            setTimeout(function() {
+                                $('#loginPwd').val('');
+                                $('#loginId').focus();
+                            }, 10);
+                        }
+                    });
+                }
+            }
+        });
+    }
+
+    /*이용기관 문구수정 영역 Start*/
+    anyidAdaptor.JoinConfirm = function(portalJoinUri, memberData){
+        if(!confirm('Any-ID 사용자등록 하시겠습니까?')) {
+            anyidAdaptor.orgLogin();
+            return;
+        }else{
+            anyidAdaptor.receiveAnyIdJoin(portalJoinUri, memberData);
+        }
+    }
+    /*이용기관 문구수정 영역 End*/
+
+
+
+
+    anyidAdaptor.portalJoinUri = /**/ "";
+    anyidAdaptor.certData = null;
+    anyidAdaptor.ssoByPass = /**/ 0;
+    anyidAdaptor.niRegYn = /**/ "";
+    anyidAdaptor.agencyContextPath = "";
+
+    function redirectToAuthPage() {
+        sessionStorage.setItem(SsKeyName.ANYID_LINK_NEEDED, 'Y')
+        window.location.href = '/join/originJoin';
+    }
+
+
+
+    function makeInput(name, value) {
+        var input = document.createElement('input');
+        input.type = 'hidden';
+        input.name = name;
+        input.value = value;
+        return input;
+    }
+
+    anyidAdaptor.success = function(data){
+
+        anyidAdaptor.certData = data;
+        getLinkedUserList(data)
+        // anyidAdaptor.orgLogin(data);
+    }
+
+    anyidAdaptor.userCheck = function(){
+        if(!anyidAdaptor.certData) {
+           return
+        }
+        var xhr = new XMLHttpRequest();
+        xhr.open("POST", anyidAdaptor.agencyContextPath + "/oidc/userCheck", true);
+        xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+
+        xhr.onreadystatechange = function() {
+            if (xhr.readyState === 4 && xhr.status === 200) {
+                var response = JSON.parse(xhr.responseText);
+
+
+                if (response.success) {
+                    anyidAdaptor.ssoLogin();
+                } else {
+                    setTimeout(function() {
+                        anyidAdaptor.receiveAnyIdJoin(response.uri, response.data);
+                    }, 100);
+                }
+            }
+        };
+
+        let jsonObject = new Object();
+        jsonObject.txId = anyidAdaptor.certData.txId;
+        jsonObject.ssob = anyidAdaptor.certData.ssob;
+        jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+
+        let jsonStr = JSON.stringify(jsonObject);
+        let encodedString = btoa(jsonStr);
+
+        var data = "data=" + encodedString + "&txId=" + anyidAdaptor.certData.txId;
+        xhr.send(data);
+    }
+
+    //anyid가입
+    anyidAdaptor.receiveAnyIdJoin = function(portalJoinUri, memberData){
+
+        var url = portalJoinUri+encodeURIComponent(memberData);
+        anyidAdaptor.popup(url,"openAnyIdRegistUserIdv",700,740);
+
+        window.addEventListener("message", function(event) {
+            var result;
+            try {
+                result = JSON.parse(event.data);
+            } catch (error) {
+                console.error("Received message is not valid JSON:", error);
+                return;
+            }
+
+            if(!result.funcName || (result.funcName !== "trmsAgreComplete" && result.funcName !== "registUserComplete")) {
+                return;
+            }
+            if(result.status === "success") {
+                if(result.trmsAgreYn == "Y"){
+                    anyidAdaptor.ssoLogin();
+                }else{
+                    anyidAdaptor.orgLogin();
+                }
+            }else{
+
+                anyidAdaptor.orgLogin();
+            }
+
+        }, false);
+    }
+
+    // 팝업 호출
+    anyidAdaptor.popup = function(url, name, width, height){
+        let left = (screen.width) ? (screen.width-width)/2 : 0;
+        let top = (screen.height) ? (screen.height-height)/2 : 0;
+        let popup=window.open(url, name ,"resizable=yes,toolbar=no,scrollbars=yes,location=no,top="+top+"px,left="+left+"px,width="+width+"px,height="+height+"px");
+        if(popup){
+            popup.focus();
+        }
+    }
+
+    anyidAdaptor.ssoLogin = function(){
+        let jsonObject = new Object();
+        jsonObject.txId = anyidAdaptor.certData.txId;
+        jsonObject.ssob = anyidAdaptor.certData.ssob;
+        jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+        let jsonStr = JSON.stringify(jsonObject);
+        let encodedString = btoa(jsonStr);
+        var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogin";
+        var urlWithParams = baseUrl + "?data=" + encodedString;
+        window.location.href = urlWithParams;
+
+    }
+
+    anyidAdaptor.ssoLoginPageSub = function (baseUrl, endPoint, acrValues) {
+        var subUrl = "";
+
+        if (endPoint && endPoint.trim() !== "") {
+            subUrl = "?endPoint=" + encodeURIComponent(endPoint);
+        }
+
+        if (!acrValues && acrValues.trim() == "") {
+            acrValues = "3"
+        }
+
+        if (acrValues && acrValues.trim() !== "") {
+            if(subUrl == ""){
+                subUrl = "?";
+            }else{
+                subUrl = subUrl + "&";
+            }
+            subUrl = subUrl + "acrValues=" + acrValues + "&" + "sss=awef";
+        }
+        window.location.replace(baseUrl+subUrl);
+    }
+
+    /**/
+    anyidAdaptor.ssoLogout = function(endPoint) {
+        endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+        var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogout";
+        baseUrl = baseUrl + "?endPoint=" + encodeURIComponent(endPoint);
+        window.location.replace(baseUrl);
+    }
+
+
+    /**/
+    anyidAdaptor.reAuthLevel = function(endPoint, acrValues){
+        endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+        var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/reAuthLevel";
+
+        anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
+
+    }
+    /**/
+    anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
+        endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+        var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+        anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
+    }
+
+    /**/
+    anyidAdaptor.ssoSvcToSvc = function(url, endPoint){
+        var baseUrl = url + "/oidc/svcToSvc?endPoint=" + encodeURIComponent(endPoint);;
+        window.open(baseUrl, "_blank");
+    }
+</script>
+
+    <script type="text/javascript">
+        /*
+            20190709 로그아웃 타이머 구현
+            - 로그인 전 단계의 화면에서는 동작되지 않음
+            - 로그인 이후, 활성화되며 키입력이 되었을 경우 타이머가 초기화됨.
+            - "sessionTimer_startSecond"의 값(단위 : xx초)을 변경하여 로그인 유지 시간을 조정할 수 있음
+        */
+        var sessionTimer_restSecond = 3600;
+        var sessionTimer_startSecond = 3600;
+        var logout_modal;
+        var sessionTimer_timerObj = undefined;
+
+        function init_sessionTimer() {
+            window.sessionTimer_restSecond = window.sessionTimer_startSecond;
+        }
+        function timer_SessionTimer() {
+            var div, minute, second;
+
+            div = document.getElementById("session-timer-text");
+            if (div) {
+                minute = Math.floor(window.sessionTimer_restSecond / 60);
+                second = window.sessionTimer_restSecond % 60;
+
+                if (minute < 0) {
+                    minute = 0;
+                }
+                if (second < 0) {
+                    second = 0;
+                }
+
+                div.innerHTML = ( (minute < 10)? "0" + minute : minute ) + "분" + ( (second < 10)? "0" + second : second ) + "초";
+                if (window.sessionTimer_restSecond <= 600) {
+                    if (window.logout_modal === undefined) {
+                        window.logout_modal = bootbox.confirm({
+                            title: "로그아웃 알림"
+                            ,message: '<span id="modal-logout-timer"></span> 이후에 자동 로그아웃 됩니다.<br/>로그인 상태를 유지하시려면 [연장] 버튼을 클릭하시거나<br/>키보드의 아무 키를 입력하십시오.'
+                            ,buttons : { confirm:{ label : '연장' }, cancel:{ label : "로그아웃"} }
+                            ,callback: function() {
+                                if (arguments.length > 0 && arguments[0] === true) {
+                                    window.sessionTimer_restSecond = window.sessionTimer_startSecond;
+                                } else {
+                                    if (sessionTimer_timerObj !== undefined) {
+                                        clearTimeout(sessionTimer_timerObj);
+                                        sessionTimer_timerObj = undefined;
+                                    }
+                                    rest.logout();
+                                }
+                                if (window.logout_modal) {
+                                    window.logout_modal.detach();
+                                    window.logout_modal = undefined;
+                                }
+                            }
+                        });
+                    }
+                    div = document.getElementById("modal-logout-timer");
+                    if (div) {
+                        div.innerHTML = ( (minute > 0) ? '<span style="font-weight: bold; font-size: 27px;">' + ( (minute < 10)? "0" + minute : minute ) + '</span>분 ' : '' )
+                            + '<span style="font-weight: bold; font-size: 27px;">' + ( (second < 10)? "0" + second : second ) + '</span>초' ;
+                    }
+                } else {
+                }
+            }
+
+            if (window.sessionTimer_restSecond >= 0) {
+                window.sessionTimer_restSecond = window.sessionTimer_restSecond - 1;
+                sessionTimer_timerObj = setTimeout(timer_SessionTimer, 1000);
+                return;
+            }
+
+            if (window.logout_modal) {
+                window.logout_modal.detach();
+                window.logout_modal = undefined;
+            }
+
+            rest.logout();
+        }
+
+        window.addEventListener("keydown", function(event) {
+            window.sessionTimer_restSecond = window.sessionTimer_startSecond;
+            if (window.logout_modal) {
+                window.logout_modal.detach();
+                window.logout_modal = undefined;
+            }
+            /*
+                20200401 Shim, JW
+                이벤트 핸들러로 인해 기존의   TAB으로 포커싱된 A 태그 요소가 엔터키 입력시 이동이 되지 않는 문제가 있어
+                이에 대한 개선책으로 이벤트 핸들러 내에서 해당 기능을 구현
+            */
+            try {
+                if (event.keyCode === 13) {
+                    var target = event.target;
+                    if (target.nodeName === 'A') {
+                        if (target.getAttribute("href")
+                            && target.getAttribute("href").length > 0) {
+                            if (target.getAttribute("target") && target.getAttribute("target").length > 0 ) {
+
+
+                            } else {
+                                location.href = target.getAttribute("href");
+                            }
+
+                        } else {
+                            target.click();
+                        }
+                    }
+                }
+            } catch (e) {
+                console.error(e);
+            }
+        });
+
+        /*
+            타임리프, 넥사크로 프레임워크가 페이지상에서 로드될때 까지 대기하는 기능 구현
+        */
+        var findSessionTimerCount = 0;
+        function findSessionTimer() {
+            if (document.getElementById("session-timer-text")) {
+                sessionTimer_restSecond = sessionTimer_startSecond;
+                timer_SessionTimer();
+            } else {
+                if (findSessionTimerCount++ < 10) {
+                    setTimeout(findSessionTimer, 500);
+                }
+            }
+        }
+        /*
+            세션 타이머 동작을 원하지 않을 경우
+            다음 함수 호출 부분을 주석처리함.
+        */
+        findSessionTimer();
+
+        function tempGoPCPage() {
+            $.ajax({
+                url: "/index?_desktopFromMobile=true",
+                method: "GET",
+                dataType: "text",
+                success: function() {
+                    location.href = "/index";
+                }
+            });
+        }
+    </script>
+
+    <script type="text/javascript">
+        /* <![CDATA[ */
+        window.bxSliderOptions = {
+            mode: 'horizontal',
+            auto:true,
+            moveSlides: 2,
+            slideMargin: 0,
+            infiniteLoop: true,
+            slideWidth: 960,
+            minSlides: 2,
+            autoControlsCombine:true,
+            autoControls:true,
+            maxSlides: 2,
+            pause:8000,
+            speed: 800,
+        };
+
+
+
+        var MberTypeEnum = {
+            INDV: "indv",
+            BIZ: "biz"
+        }
+
+        var MberTypeNo = {
+            TYPE03: "03",
+            TYPE02: "02",
+            TYPE01: "01"
+        }
+
+        var SsKeyName = {
+            ANYID_LINK_NEEDED: "anyidLinkNeeded",
+            TARGET_SERVICE_URL: "targetServiceUrl",
+            DO_SSO_LOGOUT_ON_HOME: "DO_SSO_LOGOUT_ON_HOME",
+
+        }
+
+        var MessageType = {
+            ANYID_REDIRECT: "ANYID_REDIRECT"
+        }
+
+        function sendAnyIdLinkReq(mberTypeNo) {
+
+
+            let isIndv = true
+            if (mberTypeNo === MberTypeNo.TYPE02 || mberTypeNo === MberTypeNo.TYPE01) isIndv = false
+            console.log(mberTypeNo)
+            console.log(mberTypeNo)
+            console.log(mberTypeNo)
+            const infoParam = { ci: "" };
+            $.ajax({
+                url: isIndv ? '/pbp/CCBQA04/setAnyidLinked' : '/pbp/CCBQA04/setAnyidLinkedBizTemp',
+                method : 'post',
+                async:false,
+                // data : JSON.stringify(infoParam),
+                data : infoParam,
+                dataType : 'json',
+                complete : function(data) {
+                    var json = JSON.parse(data.responseText);
+                    if ('success' == json.result) {
+                        sendDataToParent({
+                            status: "success",
+                            anyid: "Y"
+                        })
+                    } else {
+                        bootbox.alert({
+                            title:'알림 메세지',
+                            message:'회원정보 변경중에 오류가 발생하였습니다.'
+                        });
+                    }
+                }
+            });
+
+        }
+
+
+
+
+        $(function() {
+
+            if(sessionStorage.getItem(SsKeyName.DO_SSO_LOGOUT_ON_HOME) !== 'Y') return
+            sessionStorage.removeItem(SsKeyName.DO_SSO_LOGOUT_ON_HOME);
+
+            anyidAdaptor.ssoLogout('/')
+        })
+
+        $(document).ready(function(){
+
+            window.toOpenAnyId = true
+            window.toSsoLogin = true
+            window.toSsoLoginPage = true
+
+
+            const params = new URLSearchParams(window.location.search);
+            const tx = params.get("tx");
+            const ci = params.get("ci");
+            const mberTypeNo = params.get("mberTypeNo")
+            const sss = params.get('sss')
+            const setAnyIdlinked = params.get('setAnyIdlinked')
+
+            const hiddenLogin = window.location.href.includes("hiddenLogin")
+
+
+
+
+            if (setAnyIdlinked === 'Y') {
+                console.log("setanyidlinked in default")
+                sendAnyIdLinkReq(mberTypeNo)
+            }
+
+
+
+            if (!hiddenLogin && tx && sss) {
+
+                if(window.opener && !window.opener.closed) {
+
+                    setTimeout(() => {
+                        window.opener.postMessage({
+                            type: MessageType.ANYID_REDIRECT,
+                            payload: {
+                                tx, sss
+                            }
+                        })
+
+                        window.close()
+                    }, 150)
+
+                }
+
+
+
+
+            }
+
+            if (!hiddenLogin && !tx && ci) {
+                window.toOpenAnyId = false
+
+            }
+
+
+
+
+
+
+            window.bxsliderInitFlag = false;
+
+
+
+
+            var i, len, obj;
+            var arr = [];
+
+            window.bxsliderInitFlag = false;
+
+            if(arr.length > 0){
+                if (arr[0].updateTs) {
+                    arr[0].updateTs = arr[0].updateTs.replace(/[T,\-,:]/gi,'');
+                    if (arr[0].updateTs.indexOf('.') > -1) {
+                        arr[0].updateTs = arr[0].updateTs.substring(0, arr[0].updateTs.indexOf('.'));
+                    }
+                }
+                if (arr[0].ntcnSntncFixingYn) {
+                    if (arr[0].ntcnSntncFixingYn == 'Y') {
+                        $('.notice-pop').addClass('manual-slider');
+                        window.bxSliderOptions.auto = false;
+                    }
+                }
+                if (!cookieUtil.get("main_popup")) {
+                    $('.notice-pop').show().addClass("on");
+                    $(".pop-cl").addClass("on");
+                } else {
+                    if (cookieUtil.get("main_popup") && cookieUtil.get("main_popup_N_time") < arr[0].updateTs) {
+                        $('.notice-pop').show().addClass("on");
+                        $(".pop-cl").addClass("on");
+                    }
+                }
+                if (!cookieUtil.get("main_popup")) {
+                    if (arr[0]) {
+                        if (!cookieUtil.get("main_popup_N_time") || cookieUtil.get("main_popup_N_time") < arr[0].updateTs) {
+                            $('#noticePopup').bxSlider(window.bxSliderOptions);
+
+                            window.bxsliderInitFlag = true;
+                        }
+                    }
+                }
+            }
+            arr = $('a[href*="CCBAE01"]');
+            if (arr.length > 0) {
+                for (i = 0, len = arr.length; i < len; i++) {
+                    obj = arr[i];
+                    try {
+                        if (obj.getAttribute("href") && obj.getAttribute("href").length > 0) {
+                            obj.setAttribute("href", window.convertQueryStringToEncoded(obj.getAttribute("href")));
+                        }
+                    } catch (e) {
+                        console.error(e);
+                    }
+                }
+            }
+
+            /*]]> */
+            /*웹접근성 : 단계별 타이틀*/
+            const url = window.location.href;
+            var slashCount = (/\/[a-zA-Z]{3}\//.test(url));
+            const element = document.querySelector(".text_st3");
+            var board_title = document.querySelector(".board_title");
+            if(element && element.classList.contains('text_st3')){
+                document.title += " - "+"상세";
+            }else{
+                if(slashCount){
+                    document.title += (board_title ? " > "+board_title.textContent : " - 목록") ;
+                }
+            }
+            /*웹접근성 : 단계별 타이틀*/
+        });
+
+        if (window.convertQueryStringToEncoded === undefined) {
+            window.convertQueryStringToEncoded = function(url) {
+                var queryString, params, keySet, i, len, obj, i2, len2, resultStr;
+
+                if (url === undefined || url.length < 1) {
+                    return url;
+                }
+
+                i = url.indexOf("?");
+
+                if (i < 0 || i == url.length -1) {
+                    return url;
+                }
+
+                queryString = url.substring(url.indexOf("?") + 1);
+
+                params = queryString.split("&");
+                if (params.length == 0) {
+                    return url;
+                }
+
+                for (i = 0, len = params.length; i < len; i++) {
+                    obj = params[i];
+                    keySet = obj.split("=");
+                    if (keySet.length > 1) {
+                        if (keySet.length > 2) {
+                            for (i2 = 2, len2 = keySet.length; i2 < len2; i2++) {
+                                keySet[1] = keySet[1] + keySet[i2];
+                            }
+                        }
+
+                        keySet[1] = encodeURIComponent(keySet[1]);
+
+                        params[i] = keySet[0] + "=" + keySet[1];
+                    }
+                }
+
+                resultStr = [];
+                resultStr.push(url.substring(0, url.indexOf("?")));
+                resultStr.push("?");
+                for (i = 0, len = params.length; i < len; i++) {
+                    resultStr.push(params[i]);
+                    if (i < len -1 ) {
+                        resultStr.push("&");
+                    }
+                }
+
+                return resultStr.join("");
+            }
+        }
+        /*]]> */
+    </script>
+<script>
+        /*<![CDATA[*/
+        $(document).ready(function() {
+            $('#date_trMinDate').mask('9999-99-99');
+            $('#date_trMaxDate').mask('9999-99-99');
+            
+            setColResize('divScroll');
+        });
+                
+        function getMixItemPage(fPage){
+            var url = "/pbp/CCBAJ01/getMixItemPage";
+            var returnUrl = "/pbp/ccbaj01/CCBAJ01P010";
+            var typeCode = $("#typeCode").val().replace(/-/gi,"");
+            param = {};
+            param.durSeq = $("#durSeq").val().replace(/-/gi,"");
+            param.typeCode = typeCode;
+            param.returnUrl = returnUrl;
+            param.page = fPage;
+            $.get(url, param, function (result) {
+                $('#mixItemPopup').replaceWith(result);
+            });
+        }
+        
+        function getItemPage(fPage){
+            var url = "/pbp/CCBAJ01/getItemPage";
+            var returnUrl = "/pbp/ccbaj01/CCBAJ01P011";
+            var typeCode = $("#typeCode").val().replace(/-/gi,"");
+            param = {};
+            param.durSeq = $("#durSeq").val().replace(/-/gi,"");
+            param.typeCode = $("#typeCode").val().replace(/-/gi,"");
+            param.returnUrl = returnUrl;
+            param.page = fPage;
+            $.get(url, param, function (result) {
+                $('#itemPopup').replaceWith(result);
+            });
+        }
+  
+        var isFirst = true;
+
+        function changePageSize(page_size) {
+            $('#searchForm #limit').val(page_size);
+            $('#searchForm').submit();
+        }
+
+        function goSearch() {
+            var item = $.trim($('#searchForm #searchName').val());
+            
+            if (isFirst) {
+                $('#searchForm #page').val(1);
+                $('#searchForm #sort').val('');
+                $('#searchForm #sortOrder').val('');
+            }
+            $('#searchForm #searchYn').val(isFirst ? isFirst : '');
+            
+            return true;
+        }
+
+        function resetForm() {
+            $('input[type=text]').val('');
+            $('#searchTypeCode option:eq(0)').prop('selected', 'selected');
+            $('#searchCondition option:eq(0)').prop('selected', 'selected');
+        }
+
+
+        function sort(sort, order) {
+            if (0 == $("#searchForm #totalPages").val()) {
+                return false;
+            }
+            
+            if (sort) {
+                $("#searchForm #sort").val(sort);
+                if (order === 'DESC') {
+                    $("#searchForm #sortOrder").val(false);
+                } else {
+                    $("#searchForm #sortOrder").val(true);
+                }
+            }
+            getList(1);
+        }
+        
+        
+        function getList(page_no ) {
+            if (page_no) {
+                $('#searchForm #page').val(page_no);
+                isFirst = false;
+            }
+            
+            $('#searchForm').submit();
+        }
+
+        
+        
+        function getItemInfo(ingrCode, typeCode, durSeq) {
+			
+        	if(typeCode =='A'){
+        		var returnUrl="/pbp/ccbaj01/CCBAJ01C011"
+        	}
+        	if(typeCode =='B'){
+        		var returnUrl="/pbp/ccbaj01/CCBAJ01C012"
+        	}
+        	if(typeCode =='C'){
+        		var returnUrl="/pbp/ccbaj01/CCBAJ01C013"
+        	}
+        	if(typeCode =='F'){
+        		var returnUrl="/pbp/ccbaj01/CCBAJ01C014"
+        	}
+        	if(typeCode =='D'){
+        		var returnUrl="/pbp/ccbaj01/CCBAJ01C015"
+        	}
+        	if(typeCode =='E'){
+        		var returnUrl="/pbp/ccbaj01/CCBAJ01C016"
+        	}
+        	if(typeCode =='G'){
+        		var returnUrl="/pbp/ccbaj01/CCBAJ01C017"
+        	}
+        	if(typeCode =='I'){
+        		var returnUrl="/pbp/ccbaj01/CCBAJ01C018"
+        	}
+        	var infoParam = {
+                    ingrCode: ingrCode
+                , typeCode : typeCode
+                , durSeq : durSeq
+                , returnUrl : returnUrl
+            };
+        
+            $.get('/pbp/CCBAJ01/getItemList', infoParam, function (result) {
+            	$('#itemPopup').replaceWith(result);
+            });
+            
+           
+        } 
+        
+
+		
+		function getMixItemInfo(ingrCode, typeCode, durSeq) {
+			var returnUrl="/pbp/ccbaj01/CCBAJ01C011"
+        	var infoParam = {
+                    ingrCode: ingrCode
+                , typeCode : typeCode
+                , durSeq : durSeq
+                , returnUrl : returnUrl
+            };
+            
+            $.get('/pbp/CCBAJ01/getMixItemList', infoParam, function (result) {
+            	$('#mixItemPopup').replaceWith(result);
+            });
+        } 
+        
+        function downExcelFile() {
+            $.download('/pbp/CCBAJ01/getExcel', 'searchForm', 'post');
+        }
+        
+
+        /*]]>*/
+    </script>
+<script>
+            
+        </script>
+</head>
+
+<body class="_mobile" >
+
+
+    <div id="skipnavigation" tabindex="-1">
+        <ul>
+            <li><a href="#location">본문바로가기</a></li>
+            <li><a href="#gnb">주메뉴바로가기</a></li>
+        </ul>
+    </div>
+
+
+<!-- header -->
+<div class="header_wrap">
+    
+
+    <!--공지팝업 임시로 여기 넣음-->
+    
+    <!--공지팝업 임시로 여기 넣음-->
+    <header id="header">
+        <!-- <div class="sub-menu-bg" style="height:400px;"></div> -->
+        <!-- lnb -->
+        <div id="lnb">
+            <div class="area">
+                <ul style="float:left">
+                    <li><img src="/resources/images/layout/eg-logo.png" alt="" style="position: relative;  margin-right: 5px; height: 13px;"/>이 누리집은 대한민국 공식 전자정부 누리집입니다.</li>
+                </ul>
+                <ul>
+                    
+                        <li>
+                            <a id="templink" style="opacity: 1;" href="#" onclick="anyidAdaptor.ssoLoginPage('','');" title="로그인">로그인</a>
+                        </li>
+                        
+
+                    <!--
+                    /**  <li><a id="templink" style="opacity: 1;" href="#" onclick="anyidAdaptor.ssoLoginPage('','');" title="로그인">로그인</a></li>  */
+
+                        <li><a href="/login" title="로그인">로그인</a></li>
+                    -->
+                        <li><a href="/join" title="회원가입">회원가입</a></li>
+                    
+                    
+                    <li><a href="/sitemap" title="사이트맵">사이트맵</a></li>
+                    <li><a href="/support" title="고객지원">고객지원</a></li>
+                    <!--					<li><a href="/PPFAE10" title="법령/자료실">법령/자료실</a></li>--> 
+                    <li><a href="/eng/index" target="_blank" title="ENG">ENG</a></li>
+
+                    
+                        
+                    
+                    <!--	<li>
+                            <a href="https://blog.naver.com/kfdazzang" title="blog-naver" target="_blank"><span class="sound-only"><img src="/resources/images/layout/sns_n_blog.png" alt="blog-naver" height="26" width="26" style="padding : 0px 3px 0px 0px;"></span></a>
+                            <a href="https://www.facebook.com/mfds" title="facebook" target="_blank"><span class="sound-only"><img src="/resources/images/layout/sns_facebook.png" alt="facebook" height="26" width="26"  style="padding : 0px 3px 0px 0px;"></span></a>
+                            <a href="https://twitter.com/themfds" title="twitter" target="_blank"><span class="sound-only"><img src="/resources/images/layout/sns_twitter.png" alt="twitter" height="26" width="26" style="padding : 0px 3px 0px 0px;"></span></a>
+                            <a href="https://www.instagram.com/mfdskorea" title="instagram" target="_blank"><span class="sound-only" ><img src="/resources/images/layout/sns_instagram.png" alt="instagram" height="26" width="26" style="padding : 0px 3px 0px 0px;"></span></a>
+                            <a href="https://www.youtube.com/user/theKFDA" title="youtube" target="_blank"><span class="sound-only" ><img src="/resources/images/layout/sns_youtube.png" alt="youtube" height="26" width="26" style="padding : 0px 0px 0px 0px;"></span></a>
+                        </li>-->
+
+                </ul>
+                
+            </div>
+        </div>
+        <!-- lnb -->
+        <!-- gnb -->
+        <!--
+            gnb 활성화는 상위 li에 class="active" 모든 요소 동일
+            gnb 메뉴 활성화 처리는 해당 a태그에 class="on" 모든요소 동일
+        -->
+        <!-- th menu -->
+        <div id="gnbStart">
+            <h1><a href="/" title="의약품안전나라 의약품통합정보시스템 메인페이지로 이동">식품의약품안전처 의약품통합정보시스템</a></h1>
+            <div class="area">
+
+                
+                <div class="total_search"><!-- 20191209 float: right으로 변경됨으로써 위치 변경   // 20200415 웹접근성 위치 다시 수정 -->
+                    <form method="get" action="/search">
+                        <fieldset>
+                            <legend class="hidden">통합검색</legend>
+                            <div class="search-con" >
+                                <div >
+                                    <label for="keywordTop" class="hidden">검색어입력</label>
+                                    <input type="text" style="width:200px;" name="keyword" id="keywordTop" placeholder="검색어로 메뉴·정보 검색 가능" value="" alt="통합검색 검색어 입력창" title="통합검색 검색어 입력창" />
+
+                                    <button type="submit" class="total_search" title="검색하기">검색</button>
+                                    <p style="font-size: 11px; -webkit-text-fill-color:#2366aa; font-weight: bold; position: absolute;">※ 이용하려는 메뉴 및 정보를 검색할 수 있습니다.</p>
+                                </div>
+                                <!--								<button type="button" class="t-search-btn" th:title="'통합검색'">검색</button>&lt;!&ndash; 20200415 웹접근성 위치 다시 수정 &ndash;&gt;-->
+                            </div>
+                        </fieldset>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+        <!-- //gnb -->
+        <!--mobile-menu-->
+        <nav class="mobile-menu">
+            
+                <!--<a href="/login" class="mobile-login" title="Login">Login</a>-->
+            
+            
+            <a href="#m-menu-list" class="open-m-menu">모바일 메뉴열기</a>
+            <div class="m-menu-back"></div>
+            <div id="m-menu-list"
+            >
+                <h2><button type="button" class="close-m-menu">메뉴닫기</button></h2>
+
+                
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_0 menu_PPA0000  hasChild"
+                >
+                    
+                    
+                    <a href="/PPA0000"
+                       onclick="subMenu(this)"
+                    >
+                        <span>전자민원/보고</span>
+                    </a>
+                    
+                    
+                        
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_1 menu_PPAAD00  hasChild"
+                >
+                    
+                    
+                    <a href="#none"
+                       onclick="subMenu(this)"
+                    >
+                        <span>이상사례</span>
+                    </a>
+                    
+                    
+                        
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_2 menu_PPAAD04"
+                >
+                    
+                    
+                    <a href="/PPAAD04"
+                       onclick="subMenu(this)"
+                    >
+                        <span>국내이상사례보고(일반인)</span>
+                    </a>
+                    
+                    
+                </li>
+            </ul>
+        
+    
+                    
+                </li>
+            </ul>
+        
+    
+                    
+                </li>
+                <li class="_menu_0 menu_PPL0000"
+                >
+                    
+                    
+                    <a href="/PPL0000"
+                       onclick="subMenu(this)"
+                    >
+                        <span>의약품등 검색</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_0 menu_PPOAC00  hasChild"
+                >
+                    
+                    
+                    <a href="#none"
+                       onclick="subMenu(this)"
+                    >
+                        <span>안전사용주의사항</span>
+                    </a>
+                    
+                    
+                        
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_1 menu_PPOAC01"
+                >
+                    
+                    
+                    <a href="/PPOAC01"
+                       onclick="subMenu(this)"
+                    >
+                        <span>의약품이란 무엇인가요</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPOAC02"
+                >
+                    
+                    
+                    <a href="/PPOAC02"
+                       onclick="subMenu(this)"
+                    >
+                        <span>의약품 안전사용을 위한 주의사항</span>
+                    </a>
+                    
+                    
+                </li>
+            </ul>
+        
+    
+                    
+                </li>
+                <li class="_menu_0 menu_PPM0000  hasChild"
+                >
+                    
+                    
+                    <a href="#none"
+                       onclick="subMenu(this)"
+                    >
+                        <span>고시/공고알림</span>
+                    </a>
+                    
+                    
+                        
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_1 menu_PPMAA00"
+                >
+                    
+                    
+                    <a href="/PPMAA00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>안전성서한(속보)</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAB00"
+                >
+                    
+                    
+                    <a href="/PPMAB00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>회수·폐기</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAC00"
+                >
+                    
+                    
+                    <a href="/PPMAC00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>행정처분정보</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAE00"
+                >
+                    
+                    
+                    <a href="/PPMAE00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>필수의약품공고</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAG00"
+                >
+                    
+                    
+                    <a href="/PPMAG00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>생산/수입/공급중단 보고 대상의약품</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAI00"
+                >
+                    
+                    
+                    <a href="/PPMAI00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>품목허가공고</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAK00"
+                >
+                    
+                    
+                    <a href="/PPMAK00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>국가출하승인</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAM00"
+                >
+                    
+                    
+                    <a href="/PPMAM00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>의약품 특허목록공고</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAN00"
+                >
+                    
+                    
+                    <a href="/PPMAN00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>우선판매품목허가공고</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAO00"
+                >
+                    
+                    
+                    <a href="/PPMAO00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>통지의약품공고</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAP00"
+                >
+                    
+                    
+                    <a href="/PPMAP00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>심판사항</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAR00"
+                >
+                    
+                    
+                    <a href="/PPMAR00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>공급중단·부족 의약품 현황(2023.01.01~)</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPMAS00"
+                >
+                    
+                    
+                    <a href="/PPMAS00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>공급중단·부족 의약품 현황(~2022.12.31)</span>
+                    </a>
+                    
+                    
+                </li>
+            </ul>
+        
+    
+                    
+                </li>
+                <li class="_menu_0 menu_PPOAD00  hasChild"
+                >
+                    
+                    
+                    <a href="#none"
+                       onclick="subMenu(this)"
+                    >
+                        <span>약물이상반응</span>
+                    </a>
+                    
+                    
+                        
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_1 menu_PPOAD01"
+                >
+                    
+                    
+                    <a href="/PPOAD01"
+                       onclick="subMenu(this)"
+                    >
+                        <span>약물이상반응이란?</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPOAD02"
+                >
+                    
+                    
+                    <a href="/PPOAD02"
+                       onclick="subMenu(this)"
+                    >
+                        <span>주의해야 하는 의약품</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPOAD03"
+                >
+                    
+                    
+                    <a href="/PPOAD03"
+                       onclick="subMenu(this)"
+                    >
+                        <span>특별히 주의해야 하는 의약품</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPOAD04"
+                >
+                    
+                    
+                    <a href="/PPOAD04"
+                       onclick="subMenu(this)"
+                    >
+                        <span>의약품에 관한 약물이상반응 및 주의점</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPOAD05"
+                >
+                    
+                    
+                    <a href="/PPOAD05"
+                       onclick="subMenu(this)"
+                    >
+                        <span>약물이상반응 발생시 대처법</span>
+                    </a>
+                    
+                    
+                </li>
+            </ul>
+        
+    
+                    
+                </li>
+                <li class="_menu_0 menu_PPO0000  hasChild"
+                >
+                    
+                    
+                    <a href="#none"
+                       onclick="subMenu(this)"
+                    >
+                        <span>안전사용정보</span>
+                    </a>
+                    
+                    
+                        
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_1 menu_PPOAA01"
+                >
+                    
+                    
+                    <a href="/PPOAA01"
+                       onclick="subMenu(this)"
+                    >
+                        <span>소비자를 위한 의약품 안전정보</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPOAA02"
+                >
+                    
+                    
+                    <a href="/PPOAA02"
+                       onclick="subMenu(this)"
+                    >
+                        <span>의약품 안전사용 매뉴얼</span>
+                    </a>
+                    
+                    
+                </li>
+            </ul>
+        
+    
+                    
+                </li>
+                <li class="_menu_0 menu_PPOAE00"
+                >
+                    
+                    
+                    <a href="/PPOAE00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>안전상비의약품</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_0 menu_PPOAF00"
+                >
+                    
+                    
+                    <a href="/PPOAF00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>많이 사용되는 일반의약품 정보</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_0 menu_PPP0000  hasChild"
+                >
+                    
+                    
+                    <a href="#none"
+                       onclick="subMenu(this)"
+                    >
+                        <span>의약품정보</span>
+                    </a>
+                    
+                    
+                        
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_1 menu_PPPAA00"
+                >
+                    
+                    
+                    <a href="/PPPAA00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>DUR품목조회</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPPAB00"
+                >
+                    
+                    
+                    <a href="/PPPAB00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>안전상비약</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPPAC00"
+                >
+                    
+                    
+                    <a href="/PPPAC00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>의약품특허정보</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPPAD00"
+                >
+                    
+                    
+                    <a href="/PPPAD00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>해외특허정보</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPPAF00"
+                >
+                    
+                    
+                    <a href="/PPPAF00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>심판현황</span>
+                    </a>
+                    
+                    
+                </li>
+            </ul>
+        
+    
+                    
+                </li>
+                <li class="_menu_0 menu_PPQAA00"
+                >
+                    
+                    
+                    <a href="/PPQAA00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>민원진행현황</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_0 menu_PPR0000  hasChild"
+                >
+                    
+                    
+                    <a href="#none"
+                       onclick="subMenu(this)"
+                    >
+                        <span>코로나19</span>
+                    </a>
+                    
+                    
+                        
+        <!--
+            20191029
+                - notOutputChildArr : 하위메뉴가 추가되지 않을 메뉴 리스트(하위메뉴를 포함하면서 링크가 연결된 메뉴) 추가
+         -->
+        
+            
+            <ul>
+                <li class="_menu_1 menu_PPRAA00"
+                >
+                    
+                    
+                    <a href="/PPRAA00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>임상시험 현황</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPRAB00"
+                >
+                    
+                    
+                    <a href="/PPRAB00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>마스크 허가 현황</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPRAC00"
+                >
+                    
+                    
+                    <a href="/PPRAC00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>코로나 치료제</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPRAD00"
+                >
+                    
+                    
+                    <a href="/PPRAD00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>코로나 백신</span>
+                    </a>
+                    
+                    
+                </li>
+                <li class="_menu_1 menu_PPRAE00"
+                >
+                    
+                    
+                    <a href="/PPRAE00"
+                       onclick="subMenu(this)"
+                    >
+                        <span>긴급사용승인현황</span>
+                    </a>
+                    
+                    
+                </li>
+            </ul>
+        
+    
+                    
+                </li>
+            </ul>
+        
+    
+            </div>
+        </nav>
+    </header>
+</div>
+<!-- //header -->
+
+<!-- container_wrap -->
+<div class="container_wrap">
+    <!-- container
+    menu : HOMEPAGE
+    cm : HOMEPAGE
+    cm command : PP00000
+    -->
+    
+    
+
+    <div id="container" class="ext_main">  <!-- main일 경우  class="ext_main" 추가  -->
+        <div id="con_body">
+                <form id="searchForm" action="/pbp/CCBAJ01/getList" method="get" onsubmit="return goSearch()"> <!--  -->
+                
+                    <fieldset id="searchFiled">
+                        <legend class="hidden">게시물 검색</legend>
+                        <input type="hidden" name="totalPages" id="totalPages" value="1" />
+                        <input type="hidden" name="page" id="page" value="1" />
+                        <input type="hidden" name="limit" id="limit" value="10" />
+                        <input type="hidden" name="sort" id="sort" value="" />
+                        <input type="hidden" name="sortOrder" id="sortOrder" value="" />
+                        <input type="hidden" name="durSeq" id="durSeq" />
+                        <input type="hidden" name="searchYn" id="searchYn" value="" />
+                        
+                        <div class="board_search">
+                            <ul class="search_layout2">
+                                
+                                <li class="layout_sum">
+                                <label for="searchTypeCode">DUR유형</label>
+                                    <select name="searchTypeCode" id="searchTypeCode" title="DUR유형">
+                                        <option value="">-전체-</option>
+                                        <option value="A" selected="selected">병용금기</option>
+                                        <option value="B">연령금기</option>
+                                        <option value="C">임부금기</option>
+                                        <option value="F">노인주의</option>
+                                        <option value="D">용량주의</option>
+                                        <option value="E">투여기간주의</option>
+                                        <option value="G">효능군중복주의</option>
+                                        <option value="I">첨가제주의</option>
+                                        <option value="J">수유부주의</option>
+                                    </select>
+                                </li>
+                                <li>
+                                    <label for="searchName">DUR성분명</label>
+                                    <input type="text" class="imActive" name="searchName" id="searchName" title="DUR성분명" value="펜타닐" />
+                                </li>
+                   
+                            </ul>
+                            <p class="btn_board_search">
+                                <button type="submit" class="btn_small" name="btnSearch" id="btnSearch" title="검색">검색</button>
+                                <button type="button" class="btn_reset" title="초기화" onclick="resetForm()">초기화</button>
+                            </p>
+                        </div>
+                    </fieldset>
+                </form>
+
+            <div id="list">
+                <div class="board_count">
+                    <span>
+        <span title="총 2건" >총 2건</span>
+    </span>
+                    <button type="button" class="btn_small btn_base btn_point2" title="새창열림"
+                            onclick="javascript:pbpPopup(&#39;/pbp/CCBAJ01/getDurInfo&#39;, &#39;DUR적정사용정보&#39;, 900, 0, 0, 0); return false;">의약품적정사용정보(DUR)개요</button>
+                    <button type="button" class="btn_small btn_base btn_point2" title="새창열림"
+                            onclick="javascript:pbpPopup(&#39;/pbp/CCBBB01/getDurHelpInfo&#39;, &#39;DUR적정사용정보&#39;, 700, 0, 0, 0); return false;">의약품적정사용정보(DUR)종류</button>
+                    <button type="button" class="btn_small btn_icon" onclick="downExcelFile()">
+                        <span class="icon_xls">엑셀다운로드</span>
+                    </button>
+                    <div class="page_list">
+        <p class="select_title">
+            <button type="button" title="10개씩보기 목록 펼치기" aria-label="페이지 표시 개수 선택" aria-haspopup="listbox" aria-expanded="false">10개씩보기</button>
+        </p>
+        <ul>
+            <li>
+                <button type="button">10개씩보기</button>
+                
+            </li>
+            <li>
+                
+                <button type="button" onclick="changePageSize(20)">20개씩보기</button>
+            </li>
+            <li>
+                
+                <button type="button" onclick="changePageSize(30)">30개씩보기</button>
+            </li>
+            <li>
+                
+                <button type="button" onclick="changePageSize(40)">40개씩보기</button>
+            </li>
+            <li>
+                
+                <button type="button" onclick="changePageSize(50)">50개씩보기</button>
+            </li>
+        </ul>
+    </div>
+                </div>
+                <div class="divScroll tb_scroll_x">
+                    <table class="tb_list">
+                        <caption><span>DUR성분고시 :: 순번, 단일/복합, DUR성분, DUR유형, 내용, 비고 정보제공 </span></caption>
+                        <colgroup>
+                            <col style="width:10%">
+                            <col style="width:23%">
+                            <col style="width:10%">
+                            <col style="width:10%">
+                            <col style="width:20%">
+                            <col style="width:27%">
+                        </colgroup>
+                        
+                        <thead>
+                            <tr>
+                                
+        <th scope="col" >
+            <a href="#" class="durMixType sort"
+               id="durMixType"
+               onclick="javascript:sort(&#39;durMixType&#39;, &#39;DESC&#39;); return false;"
+            >단일/복합</a>
+        </th>
+    
+                                
+        <th scope="col" >
+            <a href="#" class="mainIngrName_ sort"
+               id="mainIngrName_"
+               onclick="javascript:sort(&#39;mainIngrName_&#39;, &#39;DESC&#39;); return false;"
+            >DUR성분</a>
+        </th>
+    
+                                
+        <th scope="col" >
+            <a href="#" class="typeCode sort"
+               id="typeCode"
+               onclick="javascript:sort(&#39;typeCode&#39;, &#39;DESC&#39;); return false;"
+            >DUR유형</a>
+        </th>
+    
+                                
+        <th scope="col" >
+            <a href="#" class="shapeName_ sort"
+               id="shapeName_"
+               onclick="javascript:sort(&#39;shapeName_&#39;, &#39;DESC&#39;); return false;"
+            >제형</a>
+        </th>
+    
+                                
+        <th scope="col" >
+            <a href="#" class="prohbtCont sort"
+               id="prohbtCont"
+               onclick="javascript:sort(&#39;prohbtCont&#39;, &#39;DESC&#39;); return false;"
+            >내용</a>
+        </th>
+    
+                                
+        <th scope="col" >
+            <a href="#" class="remark sort"
+               id="remark"
+               onclick="javascript:sort(&#39;remark&#39;, &#39;DESC&#39;); return false;"
+            >비고</a>
+        </th>
+    
+                            </tr>
+                            
+                            
+                            
+                            
+                            
+                            
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <span class="s-th">단일/복합</span>
+                                    <span>단일</span>
+                                </td>
+                                <td class="al_l tb_horizontal">
+                                    <span class="s-th">DUR성분</span>
+                                    <a href="/pbp/CCBAJ01/getInfo?searchName=%ED%8E%9C%ED%83%80%EB%8B%90&amp;searchTypeCode=A&amp;durSeq=6044&amp;typeCode=A&amp;ingrCode=D001697">롤라티닙 - 펜타닐</a>
+                                </td>
+                                <td>
+                                    <span class="s-th">DUR유형</span>
+                                    <span>병용금기</span>
+                                </td>
+                                <div>
+                                    <td>
+                                        <span class="s-th">제형</span>
+                                        <span></span>
+                                    </td>
+                                </div>
+                                <td>
+                                    
+                                    
+                                    
+                                    <div>
+                                        <span class="s-th">내용</span>
+                                        <span></span>
+                                    </div>
+                                </td>
+                                
+                                <td>
+                                    
+                                    <div>
+                                        <span class="s-th">비고</span>
+                                        <span></span>
+                                    </div>
+                                </td>
+                                
+                            </tr>
+                            <tr>
+                                <td>
+                                    <span class="s-th">단일/복합</span>
+                                    <span>단일</span>
+                                </td>
+                                <td class="al_l tb_horizontal">
+                                    <span class="s-th">DUR성분</span>
+                                    <a href="/pbp/CCBAJ01/getInfo?searchName=%ED%8E%9C%ED%83%80%EB%8B%90&amp;searchTypeCode=A&amp;durSeq=6042&amp;typeCode=A&amp;ingrCode=D001697">롤라티닙 - 알펜타닐</a>
+                                </td>
+                                <td>
+                                    <span class="s-th">DUR유형</span>
+                                    <span>병용금기</span>
+                                </td>
+                                <div>
+                                    <td>
+                                        <span class="s-th">제형</span>
+                                        <span></span>
+                                    </td>
+                                </div>
+                                <td>
+                                    
+                                    
+                                    
+                                    <div>
+                                        <span class="s-th">내용</span>
+                                        <span></span>
+                                    </div>
+                                </td>
+                                
+                                <td>
+                                    
+                                    <div>
+                                        <span class="s-th">비고</span>
+                                        <span></span>
+                                    </div>
+                                </td>
+                                
+                            </tr>
+                        </tbody>
+                        
+                    </table>
+                </div>
+                <div>
+                    <span style="color: red;">* DUR성분 : 성분1 - 성분2</span>
+                </div>
+                <div class="spDiv" id="paging_div" style="text-align:center;">
+        <p class="page_navi">
+            <button type="button" title="처음페이지"
+                    class="page_first disabled">처음페이지</button>
+            
+
+            <button type="button" title="이전페이지"
+                    class="page_prev disabled">이전페이지</button>
+            
+
+            
+                <a href="#list" class="on"
+                   title="현재페이지">1</a>
+                
+            
+
+            <button type="button" title="다음페이지"
+                    class="page_next disabled">다음페이지</button>
+            
+
+            <button type="button" title="마지막페이지"
+                    class="page_last disabled">마지막페이지</button>
+            
+        </p>
+    </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- //container -->
+</div>
+<!-- //container_wrap -->
+
+<!-- footer -->
+<div class="footer_wrap">
+
+    <footer id="footer">
+        <p class="fnb">
+            <!--<a href="https://www.mfds.go.kr/wpge/m_30/de010802l001.do" th:title="'개인정보처리방침 새창열림'" target="_blank" style="text-decoration: underline; color: black">개인정보처리방침</a>-->
+            <a href="/privacyPolicy" title="개인정보처리방침 새창열림" target="_blank" style="text-decoration: underline; color: black">개인정보처리방침</a>
+            <!-- <a href="#" title="이메일무단수집거부"  target="_blank">이메일무단수집거부</a> -->
+            <a href="https://www.mfds.go.kr/wpge/m_34/de010803l001.do" title="저작권정책 새창열림" target="_blank">저작권정책</a>
+            <!--<a href="https://www.mfds.go.kr/usr/member_301/list.do" title="새창열림" target="_blank">전화번호</a> 2021.02.25일 주석 https://mfds.go.kr/wpge/m_271/de010705l0001.do로 변경-->
+            <a href="https://mfds.go.kr/wpge/m_271/de010705l0001.do" title="전화번호 새창열림" target="_blank">전화번호</a>
+            <a href="https://www.mfds.go.kr/wpge/m_278/de010706l0001.do" title="찾아오시는 길 새창열림" target="_blank">찾아오시는 길</a>
+            <a href="/PPEAA02" title="공공데이터 제공안내 현재창으로 열림">공공데이터 제공안내</a>
+            <a href="/cntnts/81" title="관련사이트 현재창으로 열림">관련사이트</a>
+            <a href="http://www.mfds.go.kr/brd/m_617/list.do" title="국가별 규제정보 새창열림" target="_blank">국가별 규제정보</a>
+            <a href="http://113366.com/nedrug" title="원격지원 새창열림" target="_blank">원격지원</a>
+        </p>
+        <!--sns1221추가-->
+        <div class="sns-link">
+            <a href="https://blog.naver.com/kfdazzang" title="blog-naver 새창열림" target="_blank"><span class="sound-only"><img src="/resources/images/layout/sns_n_blog.png" alt="blog-naver" height="26" width="26" style="padding : 0px 3px 0px 0px;"></span></a>
+            <a href="https://www.facebook.com/mfds" title="facebook 새창열림" target="_blank"><span class="sound-only"><img src="/resources/images/layout/sns_facebook.png" alt="facebook" height="26" width="26" style="padding : 0px 3px 0px 0px;"></span></a>
+            <a href="https://twitter.com/themfds" title="twitter 새창열림" target="_blank"><span class="sound-only"><img src="/resources/images/layout/sns_twitter.png" alt="twitter" height="26" width="26" style="padding : 0px 3px 0px 0px;"></span></a>
+            <a href="https://www.instagram.com/mfdskorea" title="instagram 새창열림" target="_blank"><span class="sound-only"><img src="/resources/images/layout/sns_instagram.png" alt="instagram" height="26" width="26" style="padding : 0px 3px 0px 0px;"></span></a>
+            <a href="https://www.youtube.com/user/theKFDA" title="youtube 새창열림" target="_blank"><span class="sound-only"><img src="/resources/images/layout/sns_youtube.png" alt="youtube" height="26" width="26" style="padding : 0px 0px 0px 0px;"></span></a>
+        </div>
+        <!--sns1221추가-->
+        <!--  <img th:if="${!@viewUtil.isMobile()}" style="margin-right: 30px; float: left; height: 50px; margin-top: 5px;" src="/resources/images/layout/footer_logo.png" alt="로고 이미지 입니다." />   -->
+        
+        <div class="footer_box">
+            <div class="footer_block">
+                <address><a onclick="javascript:pbpPopup(&#39;/pbp/CCBBB01T/getItemDetail?itemSeq=200500904&#39;, &#39;의약품상세정보&#39;, 1200, 0, 0, 0); return false;">우</a>)28159 충청북도 청주시 흥덕구 오송읍 오송생명2로 187</address>
+                <address>오송보건의료행정타운 식품의약품안전처</address>
+                <!--<p class="footer_info"><span>종합민원센터 : 1577-1255</span> <span>정보화도움터(시스템문의) : TEL-043-23
+                4-3100 / FAX-050-2604-7949</span>-->
+                <p class="footer_info">식약처 민원업무 및 정책 등 문의 : 1577-1255 <br>(9:00~18:00,공휴일 제외)(유료)
+
+                </p>
+            </div>
+            <div class="footer_block">
+                <address><a onclick="javascript:pbpPopup(&#39;/pbp/CCBBB01T/getItemDetail?itemSeq=200500904&#39;, &#39;의약품상세정보&#39;, 1200, 0, 0, 0); return false;">우</a>)14051 경기도 안양시 동안구 부림로 169번길 30(관양동,안양농협)</address>
+                <address>한국의약품안전관리원</address> <!-- 의약품통합정보시스템팀 문구 저게_2023.06 -->
+                <!--<p class="footer_info"><span>종합민원센터 : 1577-1255</span> <span>정보화도움터(시스템문의) : TEL-043-23
+                4-3100 / FAX-050-2604-7949</span>-->
+                <p class="footer_info">의약품 안전나라 관련 기능문의:1544-9563 <br>(9:00~18:00,공휴일 제외)(유료)</p>
+            </div>
+        </div>
+        <img class="wa_mark" title="한국웹접근성인증평가원 웹접근성 인증마크(2026.06.15~2027.06.14)" alt="한국웹접근성인증평가원 웹접근성 인증마크(2026.06.15~2027.06.14)" src="/resources/images/layout/wa_mark.png">
+        <p class="copy">Copyright ⓒ Ministry of Food and Drug Safety. All Rights Reserved. </p>
+        <p class="footer_info">
+            <span class="timestamp">build.timestmap : 2026-12-14 17:30:21 #E3번</span>
+        </p>
+        <div class="btn_area">
+            <a onclick="tempGoPCPage();" class="mobile_pc center">PC버전</a><!-- 20190809 모바일버전에서 PC버전으로 이동시 무한로딩이 일어나는 문제 개선을 위해 임시로 구현한 내용. 문제 해결시 원복이 필요함. -->
+        </div>
+        
+        
+
+    </footer>
+</div>
+<!-- //footer -->
+<div class="mo-menu-pop con_hide">
+    <div class="mo-pop-bg"></div>
+    <div class="mo-menu">
+        <div class="mo-header">
+            <span><button class="mo-close" type="button">닫기</button><a href="">로그인</a><a href="">회원가입</a></span>
+            <span><a href="">사이트맵</a><a href="">고객지원</a><a href="">법령/자료실</a></span>
+        </div>
+
+
+
+        
+
+    </div>
+
+</div>
+<noscript class="noScriptTitle">자바스크립트를 지원하지 않는 브라우저에서는 일부 기능을 사용하실 수 없습니다.</noscript>
+
+<script>
+    $(function(){
+        $("a[href='/PPAAN00']").attr('href', '/rpd/acmsltreport');
+
+        //이노릭스 agent 사용 여부 20201110 KHS
+        
+    });
+    //2020-11-11 이노릭스 Agent 설치 동의여부 팝업 호출 khs 시작
+    function fn_inoAgentYn() {
+        window.open('/NEXACRO/launch.html?screenid=Portal_screen&formpath=Ext_popup::CCAAC02P020','_blank','height=330,width=610,location=no,status=no,scrollbars=yes');
+    }
+
+    function fn_setAgreeYn(agreeYn) {
+        $("#inoAgentYn").val(agreeYn);
+    }
+    //2020-11-11 이노릭스 Agent 설치 동의여부 팝업 호출 khs 끝
+
+    $(function(){
+        // 의약품산업지원포털에서 넘어온 경우(?origin=)
+        // 로그인 상태면 바로 포털로 이동
+        // 비로그인이면 origin 을 탭 세션에 보관하고 로그인을 시작한다
+        // (로그인 성공 처리 rest.login / requestRestLogin 이 보관값으로 /index?origin= 으로 다시 보냄)
+        var origin = new URLSearchParams(window.location.search).get('origin');
+        if (!origin) {
+            if (window.location.pathname.indexOf('/login') !== 0) {
+                sessionStorage.removeItem('indSupReturnOrigin');
+            }
+            return;
+        }
+
+        var req = new XMLHttpRequest();
+        req.open('POST', '/ext/isLoggedIn', true);
+        req.onload = function() {
+            var resp = null;
+            if (req.status === 200) {
+                try { resp = JSON.parse(req.responseText); } catch (e) {}
+            }
+            if (resp && resp.status === 'OK') {
+                goIndPortal(origin);
+            } else {
+                sessionStorage.setItem('indSupReturnOrigin', origin);
+                if (window.location.hostname.indexOf('mfds.go.kr') > -1) {
+                    anyidAdaptor.ssoLoginPage('', '');   // 운영
+                } else {
+                    location.href = '/login'  // 개발·로컬
+                }
+            }
+        };
+        req.send();
+    });
+
+    // SSO 토큰을 발급받아 포털 콜백으로 POST 제출한다
+    function goIndPortal(origin) {
+        var basePath;
+        try {
+            basePath = new URL(origin).pathname.replace(/\/+$/, '');
+        } catch (e) {
+            console.warn('[indSup SSO] origin 해석 실패 — 포털 이동 중단', origin);
+            return;
+        }
+        var tokenReq = new XMLHttpRequest();
+        tokenReq.open('POST', '/ext/indSup-ssoToken?origin=' + encodeURIComponent(origin), true);
+        tokenReq.onload = function() {
+            if (!tokenReq.responseText || tokenReq.responseText === 'UNAUTHORIZED') return;
+            var form = document.createElement('form');
+            form.method = 'POST';
+            form.action = origin + '/api/auth/sso/callback';
+            form.style.display = 'none';
+            var fields = { s: tokenReq.responseText, param: 'redirectUri=' + basePath + '/sso/entry?ssoDone=Y' };
+            for (var key in fields) {
+                var input = document.createElement('input');
+                input.type = 'hidden';
+                input.name = key;
+                input.value = fields[key];
+                form.appendChild(input);
+            }
+            document.body.appendChild(form);
+            form.submit();
+        };
+        tokenReq.send();
+    }
+
+</script>
+
+<!--2020-11-11 이노릭스 Agent 설치 동의여부  khs 시작-->
+
+<!--2020-11-11 이노릭스 Agent 설치 동의여부  khs 끝-->
+</body>
+</html>

@@ -1,0 +1,494 @@
+{
+  "retrieved_utc": "2026-11-15T10:03:09.822954+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-167442",
+  "status": 200,
+  "body": {
+    "dbId": 167442,
+    "displayName": "G-protein gamma subunit [plasma membrane]",
+    "stId": "R-HSA-167442",
+    "stIdVersion": "R-HSA-167442.2",
+    "maxDepth": 2,
+    "name": [
+      "G-protein gamma subunit"
+    ],
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 876,
+        "displayName": "plasma membrane",
+        "accession": "0005886",
+        "databaseName": "GO",
+        "definition": "\"The membrane surrounding a cell that separates the cell from its external environment. It consists of a phospholipid bilayer and associated proteins.\" [ISBN:0716731363]",
+        "name": "plasma membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005886",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "inferredTo": [
+      {
+        "dbId": 10010970,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-MMU-167442",
+        "stIdVersion": "R-MMU-167442.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10133203,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-RNO-167442",
+        "stIdVersion": "R-RNO-167442.1",
+        "maxDepth": 3,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10271055,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-CFA-167442",
+        "stIdVersion": "R-CFA-167442.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10378421,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-BTA-167442",
+        "stIdVersion": "R-BTA-167442.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10493016,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-SSC-167442",
+        "stIdVersion": "R-SSC-167442.1",
+        "maxDepth": 3,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10605701,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-DRE-167442",
+        "stIdVersion": "R-DRE-167442.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10697123,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-XTR-167442",
+        "stIdVersion": "R-XTR-167442.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10778608,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-GGA-167442",
+        "stIdVersion": "R-GGA-167442.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10889200,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-DME-167442",
+        "stIdVersion": "R-DME-167442.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10962577,
+        "displayName": "G-protein gamma subunit [plasma membrane]",
+        "stId": "R-CEL-167442",
+        "stIdVersion": "R-CEL-167442.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein gamma subunit"
+        ],
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 11050330,
+        "displayName": "Ghost homologue of G-protein gamma subunit [plasma membrane]",
+        "stId": "R-DDI-167442",
+        "stIdVersion": "R-DDI-167442.1",
+        "maxDepth": 1,
+        "name": [
+          "Ghost homologue of G-protein gamma subunit"
+        ],
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          167442
+        ],
+        "className": "Genes and Transcripts",
+        "inDisease": false,
+        "schemaClass": "GenomeEncodedEntity"
+      }
+    ],
+    "hasMember": [
+      {
+        "dbId": 164380,
+        "displayName": "GNG2 [plasma membrane]",
+        "stId": "R-HSA-164380",
+        "stIdVersion": "R-HSA-164380.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG2",
+          "G-protein gamma 2 (GBG2) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "memberOf": [
+          167442
+        ],
+        "endCoordinate": 68,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "hasCandidate": [
+      {
+        "dbId": 164376,
+        "displayName": "GNG3 [plasma membrane]",
+        "stId": "R-HSA-164376",
+        "stIdVersion": "R-HSA-164376.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG3",
+          "G-protein gamma 3 (GBG3) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 72,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 164350,
+        "displayName": "GNG4 [plasma membrane]",
+        "stId": "R-HSA-164350",
+        "stIdVersion": "R-HSA-164350.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG4",
+          "G-protein gamma 4 (GBG4) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 72,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 164383,
+        "displayName": "GNG5 [plasma membrane]",
+        "stId": "R-HSA-164383",
+        "stIdVersion": "R-HSA-164383.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG5",
+          "G-protein gamma 5 (GBG5) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 65,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 164325,
+        "displayName": "GNG7 [plasma membrane]",
+        "stId": "R-HSA-164325",
+        "stIdVersion": "R-HSA-164325.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG7",
+          "G-protein gamma 7 (GBG7) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 65,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 164371,
+        "displayName": "GNG8 [plasma membrane]",
+        "stId": "R-HSA-164371",
+        "stIdVersion": "R-HSA-164371.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG8",
+          "G-protein gamma 8 (GBG8) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 67,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 167440,
+        "displayName": "GNGT2 [plasma membrane]",
+        "stId": "R-HSA-167440",
+        "stIdVersion": "R-HSA-167440.1",
+        "maxDepth": 1,
+        "name": [
+          "GNGT2",
+          "G-protein gamma 9 (GBGT2) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 66,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 164344,
+        "displayName": "GNG10 [plasma membrane]",
+        "stId": "R-HSA-164344",
+        "stIdVersion": "R-HSA-164344.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG10",
+          "G-protein gamma10 (GBG10) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 65,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 164329,
+        "displayName": "GNG11 [plasma membrane]",
+        "stId": "R-HSA-164329",
+        "stIdVersion": "R-HSA-164329.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG11",
+          "G-protein gamma 11 (GBG11) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 70,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 164367,
+        "displayName": "GNG12 [plasma membrane]",
+        "stId": "R-HSA-164367",
+        "stIdVersion": "R-HSA-164367.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG12",
+          "G-protein gamma12 (GBG12) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 69,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 164346,
+        "displayName": "GNG13 [plasma membrane]",
+        "stId": "R-HSA-164346",
+        "stIdVersion": "R-HSA-164346.1",
+        "maxDepth": 1,
+        "name": [
+          "GNG13",
+          "G-protein gamma 13 (GBG13) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 64,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 167428,
+        "displayName": "GNGT1 [plasma membrane]",
+        "stId": "R-HSA-167428",
+        "stIdVersion": "R-HSA-167428.1",
+        "maxDepth": 1,
+        "name": [
+          "GNGT1",
+          "G-protein gamma 1(GBG1) subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          167442
+        ],
+        "endCoordinate": 71,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      }
+    ],
+    "className": "Set",
+    "inDisease": false,
+    "schemaClass": "CandidateSet"
+  }
+}

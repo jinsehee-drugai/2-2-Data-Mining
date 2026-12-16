@@ -1,0 +1,253 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:17.183006+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-167418",
+  "status": 200,
+  "body": {
+    "dbId": 167418,
+    "displayName": "G protein-GDP complex [plasma membrane]",
+    "stId": "R-HSA-167418",
+    "stIdVersion": "R-HSA-167418.2",
+    "maxDepth": 4,
+    "name": [
+      "G protein-GDP complex"
+    ],
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 876,
+        "displayName": "plasma membrane",
+        "accession": "0005886",
+        "databaseName": "GO",
+        "definition": "\"The membrane surrounding a cell that separates the cell from its external environment. It consists of a phospholipid bilayer and associated proteins.\" [ISBN:0716731363]",
+        "name": "plasma membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005886",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "inferredTo": [
+      {
+        "dbId": 10015084,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-MMU-167418",
+        "stIdVersion": "R-MMU-167418.1",
+        "maxDepth": 4,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 10138788,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-RNO-167418",
+        "stIdVersion": "R-RNO-167418.1",
+        "maxDepth": 5,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 10274870,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-CFA-167418",
+        "stIdVersion": "R-CFA-167418.1",
+        "maxDepth": 4,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 10382607,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-BTA-167418",
+        "stIdVersion": "R-BTA-167418.1",
+        "maxDepth": 4,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 10497263,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-SSC-167418",
+        "stIdVersion": "R-SSC-167418.1",
+        "maxDepth": 5,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 10609282,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-DRE-167418",
+        "stIdVersion": "R-DRE-167418.1",
+        "maxDepth": 5,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 10700239,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-XTR-167418",
+        "stIdVersion": "R-XTR-167418.1",
+        "maxDepth": 5,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 10782118,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-GGA-167418",
+        "stIdVersion": "R-GGA-167418.1",
+        "maxDepth": 4,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 10964578,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-CEL-167418",
+        "stIdVersion": "R-CEL-167418.1",
+        "maxDepth": 4,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      }
+    ],
+    "hasComponent": [
+      {
+        "dbId": 167434,
+        "displayName": "G-protein beta-gamma complex [plasma membrane]",
+        "stId": "R-HSA-167434",
+        "stIdVersion": "R-HSA-167434.3",
+        "maxDepth": 3,
+        "name": [
+          "G-protein beta-gamma complex"
+        ],
+        "speciesName": "Homo sapiens",
+        "componentOf": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 111864,
+        "displayName": "G-protein alpha:GDP [plasma membrane]",
+        "stId": "R-HSA-111864",
+        "stIdVersion": "R-HSA-111864.1",
+        "maxDepth": 3,
+        "name": [
+          "G-protein alpha:GDP"
+        ],
+        "speciesName": "Homo sapiens",
+        "componentOf": [
+          167418
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      }
+    ],
+    "includedLocation": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "\"The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.\" [GOC:hjd, GOC:jl]",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "inDisease": false,
+    "schemaClass": "Complex",
+    "className": "Complex"
+  }
+}

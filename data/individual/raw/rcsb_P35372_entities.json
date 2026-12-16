@@ -1,0 +1,120 @@
+{
+  "query_id" : "4d18ef31-eb09-4ec4-bae6-1794eb528ba0",
+  "result_type" : "polymer_entity",
+  "total_count" : 38,
+  "result_set" : [ {
+    "identifier" : "10TL_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "10TM_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "23SO_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "8EF5_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8EF6_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8EFB_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8EFL_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8EFO_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8EFQ_5",
+    "score" : 1.0
+  }, {
+    "identifier" : "8F7Q_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8F7R_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8K9K_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8K9L_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "8Y72_5",
+    "score" : 1.0
+  }, {
+    "identifier" : "8Y73_5",
+    "score" : 1.0
+  }, {
+    "identifier" : "9MQH_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "9MQI_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "9MQJ_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PA2_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PA3_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PA5_2",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PPQ_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PU5_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PUD_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PXU_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PXV_5",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PXW_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PXX_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PXY_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PY2_1",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PY3_3",
+    "score" : 1.0
+  }, {
+    "identifier" : "9PY4_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9VJT_5",
+    "score" : 1.0
+  }, {
+    "identifier" : "9WST_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9XC6_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9YH3_3",
+    "score" : 1.0
+  }, {
+    "identifier" : "9YH4_4",
+    "score" : 1.0
+  }, {
+    "identifier" : "9YH5_3",
+    "score" : 1.0
+  } ]
+}

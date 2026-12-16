@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 498
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "1",
+      "safetyreportid": "10047236",
+      "primarysourcecountry": "US",
+      "occurcountry": "US",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20141002",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnesslifethreatening": "1",
+      "receivedateformat": "102",
+      "receivedate": "20140331",
+      "receiptdateformat": "102",
+      "receiptdate": "20140331",
+      "fulfillexpeditecriteria": "2",
+      "companynumb": "US-MYLANLABS-2013S1022719",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "MYLAN",
+        "duplicatenumb": "US-MYLANLABS-2013S1022719"
+      },
+      "primarysource": {
+        "reportercountry": "US",
+        "qualification": "1"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientonsetage": "37",
+        "patientonsetageunit": "801",
+        "patientsex": "2",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "17.0",
+            "reactionmeddrapt": "Apnoea",
+            "reactionoutcome": "1"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "FENTANYL TRANSDERMAL SYSTEM",
+            "drugauthorizationnumb": "076258",
+            "drugstructuredosagenumb": "50",
+            "drugstructuredosageunit": "004",
+            "drugseparatedosagenumb": "1",
+            "drugintervaldosageunitnumb": "1",
+            "drugintervaldosagedefinition": "805",
+            "drugdosagetext": "CHANGES Q. 72 HOURS.",
+            "drugdosageform": "TRANSDERMAL PATCH",
+            "drugadministrationroute": "062",
+            "drugindication": "CANCER PAIN",
+            "drugstartdateformat": "102",
+            "drugstartdate": "20130929",
+            "drugenddateformat": "102",
+            "drugenddate": "20131002",
+            "actiondrug": "1"
+          }
+        ]
+      }
+    }
+  ]
+}

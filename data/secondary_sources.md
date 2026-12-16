@@ -1,0 +1,1 @@
+Published Table 2 https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2802898 . All nine withdrawal cases; retain >30 as a bound. The clinical cohort is separate from the Zenodo ventilation dataset.

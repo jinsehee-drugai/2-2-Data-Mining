@@ -1,0 +1,440 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:25.488640+00:00",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A10215864+AND+SRC%3AMED&format=json&resultType=core",
+  "status": 200,
+  "body": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "EXT_ID:10215864 AND SRC:MED",
+      "internalQuery": "EXT_ID:10215864 AND SRC:MED",
+      "resultType": "CORE",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "10215864",
+          "source": "MED",
+          "pmid": "10215864",
+          "doi": "10.1046/j.1432-1327.1999.00301.x",
+          "title": "Nonselective coupling of the human mu-opioid receptor to multiple inhibitory G-protein isoforms.",
+          "authorString": "Gaibelet G, Meilhoc E, Riond J, Saves I, Exner T, Liaubet L, Nürnberg B, Masson JM, Emorine LJ.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Gaibelet G",
+                "lastName": "Gaibelet",
+                "firstName": "G",
+                "initials": "G",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-4279-4983"
+                },
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "CNRS (Unité propre 9062), Institut National des Sciences Appliquées, Institut de Pharmacologie et de Biologie Structurale, Toulouse, France."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Meilhoc E",
+                "lastName": "Meilhoc",
+                "firstName": "E",
+                "initials": "E"
+              },
+              {
+                "fullName": "Riond J",
+                "lastName": "Riond",
+                "firstName": "J",
+                "initials": "J",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-6281-2376"
+                }
+              },
+              {
+                "fullName": "Saves I",
+                "lastName": "Saves",
+                "firstName": "I",
+                "initials": "I"
+              },
+              {
+                "fullName": "Exner T",
+                "lastName": "Exner",
+                "firstName": "T",
+                "initials": "T"
+              },
+              {
+                "fullName": "Liaubet L",
+                "lastName": "Liaubet",
+                "firstName": "L",
+                "initials": "L",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0003-0201-0264"
+                }
+              },
+              {
+                "fullName": "Nürnberg B",
+                "lastName": "Nürnberg",
+                "firstName": "B",
+                "initials": "B",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0002-5995-6555"
+                }
+              },
+              {
+                "fullName": "Masson JM",
+                "lastName": "Masson",
+                "firstName": "J M",
+                "initials": "JM"
+              },
+              {
+                "fullName": "Emorine LJ",
+                "lastName": "Emorine",
+                "firstName": "L J",
+                "initials": "LJ"
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0002-4279-4983"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-5995-6555"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0002-6281-2376"
+              },
+              {
+                "type": "ORCID",
+                "value": "0000-0003-0201-0264"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "related_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "2",
+            "volume": "261",
+            "journalIssueId": 899589,
+            "dateOfPublication": "1999 Apr",
+            "monthOfPublication": 4,
+            "yearOfPublication": 1999,
+            "journal": {
+              "medlineAbbreviation": "Eur J Biochem",
+              "title": "European journal of biochemistry",
+              "essn": "1432-1033",
+              "issn": "0014-2956",
+              "isoabbreviation": "Eur J Biochem",
+              "nlmid": "0107600"
+            },
+            "printPublicationDate": "1999-04-01"
+          },
+          "pubYear": "1999",
+          "pageInfo": "517-523",
+          "abstractText": "The human mu-opioid receptor was expressed in Saccharomyces cerevisiae. Binding of [3H]diprenorphine to yeast spheroplasts was specific and saturable (Kd = 1 nm, Bmax = 0.2-1 pmol x mg-1 of membrane proteins). Inhibition of [3H]diprenorphine binding by antagonists and agonists with varying opioid selectivities (mu, delta and kappa) occurred with the same order of potency as in mammalian tissues. Affinities of antagonists were the same with yeast spheroplasts as in reference tissues whereas those of agonists, except etorphine and buprenorphine, were 10-fold to 100-fold lower. Addition of heterotrimeric Gi,o-proteins purified from bovine brain shifted the mu-opioid receptor into a high-affinity state for agonists. Using individually purified Galpha-subunits re-associated with betagamma-dimers, we showed that alphao1, alphao2, alphai1, alphai2 and alphai3 reconstituted high-affinity agonist binding with equal efficiency. This suggests that the structural determinants of the mu-opioid receptor responsible for G-protein coupling are not able to confer a high degree of specificity towards any member of the Gi,o family. The selective effects of opioid observed in specialized tissues upon opioid stimulation may be a result of regulation of G-protein activity by cell-specific factors which should conveniently be analysed using the reconstitution assay described here.",
+          "affiliation": "CNRS (Unité propre 9062), Institut National des Sciences Appliquées, Institut de Pharmacologie et de Biologie Structurale, Toulouse, France.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Research Support, Non-U.S. Gov't",
+              "Journal Article"
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Spheroplasts",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Saccharomyces cerevisiae",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Buprenorphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Diprenorphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Etorphine",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "GTP-Binding Proteins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Enkephalins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptors, Opioid, mu",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "AI",
+                      "qualifierName": "antagonists & inhibitors"
+                    },
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "AG",
+                      "qualifierName": "agonists"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Protein Isoforms",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Recombinant Proteins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Guanylyl Imidodiphosphate",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Gene Expression",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Transformation, Genetic"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Binding Sites"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Binding, Competitive"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Protein Binding"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Enkephalins",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Protein Isoforms",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Guanylyl Imidodiphosphate",
+                "registryNumber": "34273-04-6"
+              },
+              {
+                "name": "Recombinant Proteins",
+                "registryNumber": "0"
+              },
+              {
+                "name": "GTP-Binding Proteins",
+                "registryNumber": "EC 3.6.1.-"
+              },
+              {
+                "name": "Receptors, Opioid, mu",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-",
+                "registryNumber": "100929-53-1"
+              },
+              {
+                "name": "Buprenorphine",
+                "registryNumber": "40D3SCR4GZ"
+              },
+              {
+                "name": "Etorphine",
+                "registryNumber": "42M2Y6NU9O"
+              },
+              {
+                "name": "Diprenorphine",
+                "registryNumber": "1F0L5N25ZZ"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1046/j.1432-1327.1999.00301.x"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 16,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "N",
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "1999-05-17",
+          "dateOfCreation": "1999-04-24",
+          "dateOfRevision": "2019-06-20",
+          "firstPublicationDate": "1999-04-01",
+          "firstIndexDate": "2008-01-29",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

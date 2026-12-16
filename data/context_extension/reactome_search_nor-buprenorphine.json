@@ -1,0 +1,1950 @@
+{
+  "retrieved_utc": "2026-11-15T10:04:35.135388+00:00",
+  "url": "https://reactome.org/ContentService/search/query?query=nor-buprenorphine&species=Homo+sapiens&cluster=true&rows=100",
+  "status": 200,
+  "body": {
+    "results": [
+      {
+        "entries": [
+          {
+            "dbId": "427339",
+            "stId": "R-HSA-427339",
+            "id": "R-HSA-427339",
+            "name": "NoRC",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "427410",
+            "stId": "R-HSA-427410",
+            "id": "R-HSA-427410",
+            "name": "NoRC:pRNA:HDAC:DNMT",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374911",
+            "stId": "R-HSA-374911",
+            "id": "R-HSA-374911",
+            "name": "Noradrenalin loaded synaptic vesicle",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "clathrin-coated endocytic vesicle"
+            ],
+            "compartmentAccession": [
+              "0045334"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374939",
+            "stId": "R-HSA-374939",
+            "id": "R-HSA-374939",
+            "name": "Docked Noradrenalin loaded synaptic vesicle",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "6790880",
+            "stId": "R-HSA-6790880",
+            "id": "R-HSA-6790880",
+            "name": "UTPA complex",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Complex",
+        "entriesCount": 5,
+        "rowCount": 5
+      },
+      {
+        "entries": [
+          {
+            "dbId": "374896",
+            "stId": "R-HSA-374896",
+            "id": "R-HSA-374896",
+            "name": "Uptake of Noradrenaline",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Noradrenaline is cleared from the synaptic cleft by Noaradrenaline uptake transporter. This reaction is carried out by neurons as well as astrocytes.",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374909",
+            "stId": "R-HSA-374909",
+            "id": "R-HSA-374909",
+            "name": "Catabolism of Noradrenaline",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Noradrenaline is degraded by Monoamine oxidase A, which contains FAD as a cofactor. Monoamine oxidase is located in the outer mitochondrial membrane facing the cytoplasm. Monoamine oxidase functions as a monomer and is functional both is astrocyes and neurons.",
+            "compartmentNames": [
+              "cytosol",
+              "mitochondrial outer membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005741"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374899",
+            "stId": "R-HSA-374899",
+            "id": "R-HSA-374899",
+            "name": "Release of noradrenaline  at the synapse",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Once vesicles are docked, primed and ready to be released fusion of the synaptic vesicle with the plasma membrane can be triggered by an influx of Ca2+ through the voltage gated Ca2+ channels (N, P/Q and R type). Ca2+ influx initiates a cascade of events in which the Ca2+ sensing protein, synaptotagmin-1 (sty-1) is central. Sty-1 promotes the membrane fusion between the synaptic vesicle and the plasma membrane by Ca2+ dependant induction of membrane curvature. Synaptotagmin competes with SNARE complex binding in a Ca2+ dependent manner thereby displacing complexin-1 and causing membrane curvature and fusion of the synaptic vesicle with the plasma membrane. The fusion is characterized by the formation of a trans SNARE complex in which SNAP 25, syntaxin and synaptobrevin along with VGLUT1, the glutamate transporter, synaptotagmin, and Rab3a either become a part of the plasma membrane or membrane delimited in the vesicular membrane. Vesicle fusion ultimately results in the release of the noradrenalin into the synaptic cleft.",
+            "compartmentNames": [
+              "extracellular region",
+              "plasma membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005576",
+              "0005886",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "209891",
+            "stId": "R-HSA-209891",
+            "id": "R-HSA-209891",
+            "name": "Dopamine is oxidised to noradrenaline",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Dopamine beta-hydroxylase (DBH; dopamine beta-monooxygenase) is a copper-containing glycoprotein consisting of four identical subunits and catalyzes the oxidation of dopamine to norepinephrine. It requires ascorbic acid as an electron donor. DBH is localized in the norepinephrinergic and epinephrinergic neurons in the central nervous system. The enzyme exists in the secretory vesicles as both soluble and membrane-bound forms. The soluble form is secreted with catecholamines by exocytosis whereas the membrane-bound form is recycled into the vesicles.",
+            "compartmentNames": [
+              "secretory granule lumen"
+            ],
+            "compartmentAccession": [
+              "0034774"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "209903",
+            "stId": "R-HSA-209903",
+            "id": "R-HSA-209903",
+            "name": "Noradrenaline is converted to adrenaline",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Phenylethanolamine N-methyltransferase (PNMT) is the terminal enzyme in catecholamine biosynthesis. It performs transmethylation of noradrenaline to adrenaline using S-adenosyl L-methionine (SAM) as the methyl donor.",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "351604",
+            "stId": "R-HSA-351604",
+            "id": "R-HSA-351604",
+            "name": "Noradrenaline translocates to the cytosol",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "While noradrenaline is synthesized in the secretory vesicle, its conversion to adrenaline is mediated by a cytosolic enzyme. The process by which noradrenaline is transported across the vesicle membrane has not been worked out, however.",
+            "compartmentNames": [
+              "secretory granule membrane"
+            ],
+            "compartmentAccession": [
+              "0030667"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374919",
+            "stId": "R-HSA-374919",
+            "id": "R-HSA-374919",
+            "name": "Noradrenaline clearance from the synaptic cleft",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Noradrenaline is cleared from the synaptic cleft by Noaradrenaline uptake transporter. This reaction is carried out by neurons as well as astrocytes.",
+            "compartmentNames": [
+              "extracellular region",
+              "plasma membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005576",
+              "0005886",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5227490",
+            "stId": "R-HSA-5227490",
+            "id": "R-HSA-5227490",
+            "name": "NoRC:HDAC:DNMT methylates cytosine of the rRNA genes",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "From research with human cells (Espada et al. 2007) and inferences from mouse cell models, cytosine residues in the main promoter of silenced rRNA gene copiess are methylated by DNMT1 and DNMT3B. DNMT3B directly binds a triple helix formed by pRNA and the main promoter of rDNA. The methylated cytosines prevent binding of the UBF transcription factor, thus preventing transcription of silenced rRNA gene copies. Histone deacetylation is required for DNA methylation.",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "433672",
+            "stId": "R-HSA-433672",
+            "id": "R-HSA-433672",
+            "name": "NoRC:HDAC:DNMT deacetylates histone H4 and methylates histone H3",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "As inferred from mouse cell models, histones in silenced rRNA gene copies are deacetylated by HDAC1 (and possibly HDAC2), which is part of the SIN3-HDAC complex bound to NoRC. The PHD domain of the TIP5 (BAZ2A) component of NoRC binds acetylated lysine-16 of histone H4. The residues of histone H4 that are deacetylatd are lysine-5, lysine-8, and lysine-12.<br>In the main promoters of silenced rRNA gene copies, histone H3 is methylated on lysine-9 (H3K9) by an unknown histone methyltransferase. H3K9 methylation is still observed when deacetylation is inhibited, therefore histone methylation does not depend on deacetylation. However histone deacetylation is required for DNA methylation. Significantly more dimethylation than trimethylation is observed.",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374922",
+            "stId": "R-HSA-374922",
+            "id": "R-HSA-374922",
+            "name": "Noradrenalin synaptic vesicle docking and priming",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Docking and priming of clathrin sculpted Noradrenaline loaded transport vesicle occurs once the synaptic vesicle has moved from the cytoplasm to a region apposed to the plasma membrane. The details of the docking and priming recation have been worked out using synaptic vesicle loaded with glutamate and similar reactions may occur during the transport cycle of noradrenaline. The vesicle is held in close apposition to the plasma membrane by several proteins that bridge the synaptic vesicle to the plasma membrane. Some of these proteins are in the plasma membrane while others are in the synaptic vesicle. Vesicle fusion is preceded by a priming event where molecular interactions between the docked vesicle and the plasma membrane undergo changes. The molecules in the docking and the priming process are known, however, the exact sequence and the precise molecular changes involved in docking and priming are not well dissected. In this reaction the process of docking and priming has been condensed. It is known that Munc18 along with its interactors is critical for membrane docking and fusion events while Munc 13 along with its interacting proteins is central to priming. Munc 13 could act as a positive regulator for the priming recation. Finally the primed fusion complex is clamped in the pre-fusion form by a Complexin. Complexins are Ca2+ independent cytosolic proteins that bind to partly or fully assembled SNARE complexes. Complexins play both a positive and a negative role in the release process.<br>",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "2395257",
+            "stId": "R-HSA-2395257",
+            "id": "R-HSA-2395257",
+            "name": "Formation of dehydro-hydroxylysino-norleucine cross-links",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Allysine residues condense with hydroxylysine residues to form the aldimine dehydro-hydroxylysino-norleucine (deH-HLNL), first identified by Bailey & Peach (1968).",
+            "compartmentNames": [
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005576"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "508282",
+            "stId": "R-HSA-508282",
+            "id": "R-HSA-508282",
+            "name": "SYK is a substrate for JAK1",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Studies have shown that coexpression of Syk with catalytically active Jak1 results in Syk phosphorylation whereas coexpression of Syk with catalytically active Jak3 does not, suggesting that IL-2 driven phosphorylation of Syk is driven by Jak1 (Zhou et al. 2000).",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "400071",
+            "stId": "R-HSA-400071",
+            "id": "R-HSA-400071",
+            "name": "Alpha-2A,alpha-2C Adrenergic Receptors bind adrenaline or noradrenaline",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The pancreatic beta cell contains Alpha2A and Alpha2C Adrenergic Receptors. These are G-protein coupled receptors that can bind either adrenaline or noradrenaline.",
+            "compartmentNames": [
+              "plasma membrane",
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005886",
+              "0005576"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "427409",
+            "stId": "R-HSA-427409",
+            "id": "R-HSA-427409",
+            "name": "Nucleolar Remodelling Complex (NoRC) binds intergenic region of rDNA",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "As inferred from mouse cell models, the Nucleolar Remodeling Complex (NoRC) comprises TIP5 (BAZ2A) and the chromatin remodeller SNF2H (SMARCA5). The TAM domain of TIP5 (BAZ2A) binds promoter-associated RNA (pRNA) transcribed from the intergenic spacer region of rDNA (Anosova et al. 2015). Binding is not sequence-specific but depends on the secondary structure of the RNA. The pRNA bound by TIP5 is required to direct the complex to the main promoter of the rRNA gene possibly by triple helix formation between pRNA and the rDNA. The PHD domain of TIP5 binds histone H4 acetylated at lysine-16. Transcription Termination Factor-I (TTF-I) binds to a promoter-proximal terminator (T0 site) in the rDNA and interacts with the TIP5 subunit of NoRC. NoRC also interacts with the SIN3-HDAC complex, HDAC1, HDAC2, DNMT1, and DNMT3B. DNMT3B interacts with a triple helix formed by pRNA and the rDNA. HDAC1 and DNMT1 have been shown to be required for proper DNA methylation of silenced rRNA gene copies (Espada et al. 2007).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "451942",
+            "stId": "R-HSA-451942",
+            "id": "R-HSA-451942",
+            "name": "Within the IL-2R complex JAK3 phosphorylates JAK1",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Receptor activation involves JAK1 and JAK3 as T-cells from mice lacking either kinase are unable to respond to cytokines that utilize the Common gamma chain (Rodig et al. 1998, Park et al. 1995). Naturally occurring JAK3 mutations prevent binding to the Interleukin-2 receptor, leading to severe immunodeficiency due to a lack of signaling (Macchi et al. 1995, Russell et al. 1995). Mechanistic models of receptor activation suggest that assembly of the quaternary receptor and the consequent proximity of JAK1 and JAK3, bound to the cytoplasmic domains of the beta and gamma chains, is the trigger for JAK activation (Ellery et al. 2000). JAK3 is thought to activate JAK1, as JAK3 does not require tyrosine phosphorylation to activate its kinase activity (Liu et al. 1997), and JAK3 has been demonstrated to phosphorylate JAK1 in response to IL-2 (Kawahara et al. 1995). JAK3 also becomes phosphorylated in response to IL-2 (Johnston et al. 1994), either by JAK1 trans-activation or by an indirect mechanism. The activated JAKs then phosphorylate critical tyrosine residues within IL2RB.",
+            "compartmentNames": [
+              "cytosol",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "4551649",
+            "stId": "R-HSA-4551649",
+            "id": "R-HSA-4551649",
+            "name": "RANBP2 SUMOylates RANBP2 with SUMO1",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "RANBP2 SUMOylates RANBP2 at lysine-2592, lysine-2650, and lysine-2723 with SUMO1 (Pichler et al. 2002, Pichler et al. 2004, Cooper et al. 2005). RANBP2 does not resemble HECT or RING type SUMO E3 ligases and instead uses hydrophobic interactions with UBE2I (UBC9) to catalyze SUMOylation.",
+            "compartmentNames": [
+              "nuclear envelope",
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005635",
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "68603",
+            "stId": "R-HSA-68603",
+            "id": "R-HSA-68603",
+            "name": "ORC5 binds ORC2:ORC3",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "ORC5 forms a heterotrimer with ORC2 and ORC3. ATP is not required for the formation of this complex <span class=\"highlighting\" >nor</span> for its maintenance (Ranjan and Gossen 2006; Siddiqui and Stillman 2007).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "399947",
+            "stId": "R-HSA-399947",
+            "id": "R-HSA-399947",
+            "name": "Tyrosine phosphorylation of CRMPs by Fes",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Fes bound to Plexin-A is able to phosphorylate all five forms of CRMP, though neither specific sites <span class=\"highlighting\" >nor</span> the consequence of tyrosine phosphorylation in CRMP's have yet been investigated directly.",
+            "compartmentNames": [
+              "cytosol",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "76500",
+            "stId": "R-HSA-76500",
+            "id": "R-HSA-76500",
+            "name": "TBXAS1 isomerises PGH2 to TXA2",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Thromboxane synthase (TBXAS1) aka CYP5A1 mediates the isomerisation of prostaglandin H2 (PGH2) to thromboxane A2 (TXA2) (Miyata et al. 2001, Chevalier et al. 2001).  This reaction is not coupled with any P450 reductase proteins <span class=\"highlighting\" >nor</span> consumes NADPH.",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "endoplasmic reticulum lumen"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005788"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "71239",
+            "stId": "R-HSA-71239",
+            "id": "R-HSA-71239",
+            "name": "2-aminomuconate semialdehyde + NAD+ + H2O => aminomuconate + NADH + H+",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "This reaction has been characterized in vitro using enzyme partially purified from cat liver (Ichiyama et al. 1965). The human event is inferred from the cat one. Neither the cat <span class=\"highlighting\" >nor</span> the human protein has been fully purified or sequenced.",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "193097",
+            "stId": "R-HSA-193097",
+            "id": "R-HSA-193097",
+            "name": "Pregnenolone translocates from the mitochondrial matrix to the cytosol",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Inferred from rat:\nPregenolone is translocated from the mitochondrial matrix to the cytosol. Neither transport proteins to mediate its movement across the inner mitochondrial membrane <span class=\"highlighting\" >nor</span> carrier proteins to facilitate its movement in the cytosol have been identified, and the mechanism of this translocation is unknown (Ray and Strott 1991).",
+            "compartmentNames": [
+              "mitochondrial matrix",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005759",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9921857",
+            "stId": "R-HSA-9921857",
+            "id": "R-HSA-9921857",
+            "name": "NS3 binds RIPK1",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "DENV NS3 protein interacts with Receptor-interacting serine/threonine-protein kinase 1 (RIPK1), inhibiting RIPK1-mediated necroptosis via decreased MLKL phosphorylation. The interaction does not involve NS3 protease activity, <span class=\"highlighting\" >nor</span> does it lead to increased RIPK1 degradation (Udawatte et al., 2022).",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "9683751",
+            "stId": "R-HSA-9683751",
+            "id": "R-HSA-9683751",
+            "name": "M protein gets N-glycosylated",
+            "type": "Reaction",
+            "exactType": "uncertain",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Protein M is exclusively N-glycosylated at asparagine 4 by an unknown glycosyltransferase. However, further processing of N-linked glycans is prevented in SARS-CoV-infected cells. Both the glycosylated and nonglycosylated M is incorporated into the virion. In summary, glycosylation of M is neither a prerequisite for intra-cellular transport <span class=\"highlighting\" >nor</span> for recruitment into the virion (Voss et al, 2006).",
+            "compartmentNames": [
+              "endoplasmic reticulum lumen"
+            ],
+            "compartmentAccession": [
+              "0005788"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "8873946",
+            "stId": "R-HSA-8873946",
+            "id": "R-HSA-8873946",
+            "name": "OTUD3 deubiquitinates PTEN",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "OTUD3 de-polyubiquitylates and stabilizes PTEN, effectively removing Lys 48-linked polyubiquitylation, but not monoubiquitylation <span class=\"highlighting\" >nor</span> the non-degradative Lys 63-linked polyubiquitylation of PTEN. In vitro OTUD3 efficiently removed the Lys 6, Lys 11, Lys 27 and Lys 48 types of ubiquitin chain on PTEN (Yuan et al. 2015).",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "8938853",
+            "stId": "R-HSA-8938853",
+            "id": "R-HSA-8938853",
+            "name": "CDK6 binds RUNX1",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "CDK6 binds to the Runt domain of RUNX1 and interferes with RUNX1 binding to DNA and transcription co-factors. Formation of the RUNX1:CBFB complex does not affect the ability of CDK6 to interact with RUNX1. Neither the catalytic activity <span class=\"highlighting\" >nor</span> the cyclin-binding activity of CDK6 are required for its association with RUNX1 (Fujimoto et al. 2007).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "1606345",
+            "stId": "R-HSA-1606345",
+            "id": "R-HSA-1606345",
+            "name": "Recruitment of IRF3 to activated ZBP1:TBK1",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "ZBP1 (DAI) dimer formation enables recruitment of TBK1 and IRF3 to the C-terminal region of DAI in response to cytosolic DNA in murine L929 cells. This interaction is DNA-dependent as ZBP1(DAI) mutants that lack DNA binding domains neither recruited TBK1 <span class=\"highlighting\" >nor</span> activated IRF3 (Takaoka A et al 2007). Activation of IRF-3 and possibly IRF-7 promotes IFN gene expression.",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "1606324",
+            "stId": "R-HSA-1606324",
+            "id": "R-HSA-1606324",
+            "name": "Recruitment TBK1 to dsDNA:ZBP1 followed by its activation",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "ZBP1 (DAI) dimer formation enables recruitment of TBK1 and IRF3 to the C-terminal region of DAI in response to cytosolic DNA in murine L929 cells. This interaction is DNA-dependent as ZBP1(DAI) mutants that lack DNA binding domains neither recruited TBK1 <span class=\"highlighting\" >nor</span> activated IRF3 (Takaoka A et al 2007). Activation of IRF-3 and possibly IRF-7 promotes IFN gene expression.",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "6811418",
+            "stId": "R-HSA-6811418",
+            "id": "R-HSA-6811418",
+            "name": "ARFGAPs stimulate ARF GTPase activity at the Golgi membrane",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The ARFGAP proteins stimulates ARF GTPase activity, promoting the release of the nascent COPI vesicle from the membrane and release of ARF:ADP (Tanigawa et al, 1993; reviewed in Beck et al, 2009; East and Kahn, 2011).  Although this reaction shows their dissociation, it is not clear whether ARFGAPs persist on the COPI vesicle after GTP hydrolysis, <span class=\"highlighting\" >nor</span> is it known when GBF is released from the nascent COPI vesicle.<br>",
+            "compartmentNames": [
+              "Golgi membrane"
+            ],
+            "compartmentAccession": [
+              "0000139"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "76496",
+            "stId": "R-HSA-76496",
+            "id": "R-HSA-76496",
+            "name": "PTGIS, CYP8A1 isomerise PGH2 to PGI2",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Prostacyclin synthase (PTGIS) aka CYP8A1 mediates the isomerisation of prostaglandin H2 (PGH2) to prostaglandin I2 (PGI2) aka prostacyclin (Wada et al. 2004).  This reaction is not coupled with any P450 reductase proteins <span class=\"highlighting\" >nor</span> consumes NADPH. Experiments on rats with thrombolytic models suggest endogenous MNA could be a stimulator of the COX2/PGI2 pathway and thus regulate an anti-thrombotic effect (Chlopicki et al. 2007).",
+            "compartmentNames": [
+              "endoplasmic reticulum membrane",
+              "endoplasmic reticulum lumen"
+            ],
+            "compartmentAccession": [
+              "0005789",
+              "0005788"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "6807877",
+            "stId": "R-HSA-6807877",
+            "id": "R-HSA-6807877",
+            "name": "ARFGAPs stimulate ARF GTPase activity",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The ARFGAP proteins stimulates ARF GTPase activity, promoting the release of the nascent COPI vesicle from the membrane and release of ARF:ADP (Tanigawa et al, 1993; reviewed in Beck et al, 2009; East and Kahn, 2011).  Although this reaction shows their dissociation, it is not clear whether ARFGAPs persist on the COPI vesicle after GTP hydrolysis, <span class=\"highlighting\" >nor</span> is it known when GBF is released from the nascent COPI vesicle.<br>",
+            "compartmentNames": [
+              "endoplasmic reticulum-Golgi intermediate compartment membrane"
+            ],
+            "compartmentAccession": [
+              "0033116"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "170088",
+            "stId": "R-HSA-170088",
+            "id": "R-HSA-170088",
+            "name": "Translocation of CCNA:p-T14-CDK1 to the nucleus",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "CCNA (Cyclin A:Cdc2) complexes translocate to the nucleus and may associate with condensing chromosomes in prophase  (Pines and Hunter 1991). Experiments with deletion mutants of chicken CCNA2 expressed in HeLa cells have shown that the nuclear localization of cyclin A correlates on its ability to bind to CDKs (Maridor et al. 1993), which was confirmed with human CCNA2 (Jackman et al. 2002). Neither CDK1 (Kong et al. 2000), <span class=\"highlighting\" >nor</span> CDK2 (Jackman et al. 2002), <span class=\"highlighting\" >nor</span> cyclin A (Jackman et al. 2002) possess nuclear localization signals (NLSs). Cell fusion assays have demonstrated that cyclin A shuttles between the nucleus and the cytoplasm, and its nuclear localization can be explained by a more rapid nuclear import than export (Jackman et al. 2002). Nuclear import of cyclin A depends on a functional RAN GTPase, while export does not depend on exportin 1 (Jackman et al. 2002). As nuclear localization experiments used CCNA2 constructs, CCNA2 is annotated as a CCNA set member, while CCNA1 is annotated as a set candidate.",
+            "compartmentNames": [
+              "nuclear envelope"
+            ],
+            "compartmentAccession": [
+              "0005635"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9926489",
+            "stId": "R-HSA-9926489",
+            "id": "R-HSA-9926489",
+            "name": "MITF-M binds STT3B gene",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "STT3B was identified as a target of MITF-M-dependent repression in melanoma cells by CRISPR- or si/shRNA-mediated knockdown, ChIP-seq and CUT-and-RUN DNA binding analysis (Laurette et al, 2015; Webster et al, 2014: Dilshat et al, 2021). Global DNA binding motif analysis identified a MITF-M binding site at the STT3B locus, but neither reporter gene <span class=\"highlighting\" >nor</span> mutational analysis with the identified motif has been conducted (Dilshat et al, 2021).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9694525",
+            "stId": "R-HSA-9694525",
+            "id": "R-HSA-9694525",
+            "name": "M protein gets N-glycosylated",
+            "type": "Reaction",
+            "exactType": "uncertain",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "This COVID-19 event has been created by a combination of computational inference (see https://reactome.org/documentation/inferred-events) from SARS-CoV-1 data and manual curation, as described in the summation for the overall SARS-CoV-2 infection pathway.<br><br>Protein M is exclusively N-glycosylated at one asparagine by an unknown glycosyltransferase. However, further processing of N-linked glycans is prevented in infected cells. Both the glycosylated and nonglycosylated M is incorporated into the virion. In summary, glycosylation of M is neither a prerequisite for intra-cellular transport <span class=\"highlighting\" >nor</span> for recruitment into the virion (Voss et al, 2006).",
+            "compartmentNames": [
+              "endoplasmic reticulum lumen"
+            ],
+            "compartmentAccession": [
+              "0005788"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "9942578",
+            "stId": "R-HSA-9942578",
+            "id": "R-HSA-9942578",
+            "name": "Phosphorylation of CDC25A by p38 MAPK",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "<p>p38 MAPK (MAPK14) phosphorylates full-length CDC25A in vitro on serine residues S76 and S124, but phosphorylates CDC25A peptide fragment only on serine residue S124 (Goloudina et al. 2003). The kinase inhibitor PD-169316, which inhibits p38 MAPKs alpha (MAPK14) and beta (MAPK11), has no effect on CDC25A levels after ultraviolet (UV) irradiation, but inhibits CDC25A degradation and G1/S checkpoint activation in response to osmotic stress, when cells are put in a hypertonic medium (Goloudina et al. 2003). While both S76 and S124 residues of CDC25A are phosphorylated in response to osmotic stress in a p38 MAPK-dependent manner, CDC25A S76A but not CDC25A S124A mutant is stable under osmotic stress (Goloudina et al. 2003). However, ectopic expression of neither CDC25A S76A <span class=\"highlighting\" >nor</span> CDC25A S124A <span class=\"highlighting\" >nor</span> the double mutant CDC25A S76A;S124A prevents the G1/S checkpoint activation under osmotic stress, implying additional regulatory mechanisms (Goloudina et al. 2003).</p><p>Based on studies in Xenopus, besides p38 MAPK, ERK kinases (MAPK1 and MAPK3) and their effector kinase RPS6KA1 (p90RSK) may also contribute to phosphorylation and SCF-BTrCP-mediated degradation of CDC25A (Isoda et al. 2009).</p>",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "199216",
+            "stId": "R-HSA-199216",
+            "id": "R-HSA-199216",
+            "name": "SLC25A16 transports cytosolic CoA-SH to mitochondrial matrix",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Graves disease carrier protein (SLC25A16), associated with the inner mitochondrial membrane, mediates the transport of cytosolic coenzyme A (CoA-SH) into the mitochondrial matrix. Evidence for this event is indirect. The protein has sequence motifs expected for a transport protein, and yeast cells deficient in its homologue, Leu5p, fail to accumulate mitochondrial CoA-SH and can be rescued by expression of SLC25A16, providing genetic evidence for a transport activity. At the same time, neither the yeast <span class=\"highlighting\" >nor</span> the human protein has been shown directly to function as a transporter (Prohl et al. 2001, Leonardi et al. 2007, Naquet et al. 2020).",
+            "compartmentNames": [
+              "mitochondrial inner membrane"
+            ],
+            "compartmentAccession": [
+              "0005743"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9851133",
+            "stId": "R-HSA-9851133",
+            "id": "R-HSA-9851133",
+            "name": "STAT3-, DNMT1 and NPM1-ALK-dependent ZAP70 gene silencing",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Expression of ZAP70 and other components of the TCR signaling pathway such as LAT, SLP76 and CD3 are downregulated by NPM1-ALK in a kinase dependent fashion. Repression of ZAP70 depends on STAT3 and DNMT1 and is coincident with increased methylation of 8 CpG islands in the intron 1- exon 2 boundary region (Ambrogio et al, 2009). Although STAT3 is known to induce hypermethylation of target genes by binding and recruiting DNMT1, in the case of ZAP70, neither direct binding of STAT3 to the ZAP70 promoter <span class=\"highlighting\" >nor</span> a direct interaction of STAT3 and DNMT1 has been demonstrated (Ambrogio et al, 2009; Zhang et al, 2005; Zhang et al, 2007).",
+            "compartmentNames": [
+              "nucleoplasm",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005654",
+              "0005829"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "8847887",
+            "stId": "R-HSA-8847887",
+            "id": "R-HSA-8847887",
+            "name": "RAB33B:GTP binds RIC1:RGP1",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Medial Golgi protein RAB33B binds to both components of the RAB6 GEF complex RIC1:RGP1, and interacts with the RIC1 subunit at a site that is distinct from the RAB6-interacting site.  Activated RAB33B does not change the RAB6-directed GEF activity of the RIC1:RGP1 complex, <span class=\"highlighting\" >nor</span> does it affect RAB6 binding, however overexpression of RAB33B leads to loss of RAB6 from the Golgi (Starr et al, 2010; Pusapati et al, 2012). The significance of the interaction between RAB33B and the RIC1:RGP1 complex remains to be elucidated, however it is possible that RAB6 and RAB33B form a sequential RAB cascade that contributes to COPI-dependent retrograde traffic from the trans- to medial- Golgi.",
+            "compartmentNames": [
+              "Golgi membrane"
+            ],
+            "compartmentAccession": [
+              "0000139"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "68610",
+            "stId": "R-HSA-68610",
+            "id": "R-HSA-68610",
+            "name": "Formation of ORC(2-5) complex",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "ORC4 forms a complex with the heterotrimer of ORC2, ORC3 and ORC5. The presence of ATP is required for the formation of this complex (Ranjan and Gossen 2006; Siddiqui and Stillman 2007).<br><br>While ORC2 (Radichev et al. 2006) and ORC3 (Brand et al. 2007) both possess a nuclear localization signal (NLS), no nuclear localization signal has been reported in ORC4 <span class=\"highlighting\" >nor</span> ORC5. ORC2 and ORC3 are known to associate both in the cytosol and in the nucleus (Brand et al. 2007). It is plausible that the ORC(2-5) complex forms in the cytosol and then translocates to the nucleus (Ohta et al. 2003, Ghosh et al. 2011), but additional experimental evidence is needed.<br><br>The ORC(2-5) complex exhibits a tightly autoinhibited conformation, with the winged-helix domain (WHD) of ORC2 completely blocking the central DNA-binding channel (Cheng et al. 2020, Jaremko et al. 2020).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9915442",
+            "stId": "R-HSA-9915442",
+            "id": "R-HSA-9915442",
+            "name": "EXOG cleaves RNA dinucleotide from nascent mitochondrial DNA",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The RNA primers that initiate the synthesis of mitochondrial DNA are removed by RNASEH1, which cleaves and removes all but two ribonucleotides, and a second nuclease, which removes the remaining two ribonucleotides (Al-Behadili et al. 2018). Neither the MGME1 <span class=\"highlighting\" >nor</span> DNA2 nucleases catalyze the removal of the diribonucleotide (Al-Behadili et al. 2018). In vitro, the mitochondrial nuclease EXOG cleaves the diribonucleotide from DNA 5′ end and provides ligatable DNA ends for LIG3 (Cymerman et al. 2008, Wu et al. 2019, Karlowicz et al. 2022). EXOG interacts with RNASEH1 both in vitro and in cellulo (Karlowicz et al. 2022). Depletion of EXOG by RNAi in human cells causes accumulation of single-strand breaks (Tann et al. 2011), however, loss of EXOG in rat cardiomyocytes was not observed to cause loss of mitochondrial DNA integrity (Tigchelaar et al. 2015). ",
+            "compartmentNames": [
+              "mitochondrial matrix"
+            ],
+            "compartmentAccession": [
+              "0005759"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "1369115",
+            "stId": "R-HSA-1369115",
+            "id": "R-HSA-1369115",
+            "name": "SHP2 is phosphorylated",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Prolactin stimulation leads to tyrosine phosphorylation of the C-terminal SH2 domain of SHP2 and requires JAK2 (Ali et al. 1996). This has a positive regulatory influence on PRLR signaling. SHP2 has a number of signaling-capable interactors such as signal regulatory proteins (SIRPs, Kharitonenkov et al. 1997), SH2-containing inositol phosphatase (SHIP, Liu et al. 1997), insulin receptor substrates 1 and 2 (Myers et al. 1998), JAK2 (Jiao et al. 1996) and GRB2 associated binder 2 (GAB2) an adaptor protein that links activated receptor tyrosine kinase and cytokine receptors to downstream signaling molecules. PRL stimulation leads to SHP2-GAB2 association, GAB2 tyrosine phosphorylation, and GAB2-PI3K p85 subunit association, though it is not clear that this is the order of events, <span class=\"highlighting\" >nor</span> that SHP2 serves as a link between PRLR and GAB2 (Ali & Ali 2000).",
+            "compartmentNames": [
+              "plasma membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005886",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "171141",
+            "stId": "R-HSA-171141",
+            "id": "R-HSA-171141",
+            "name": "LDL:LDLR complex [plasma membrane] => LDL:LDLR complex [clathrin-coated vesicle] (LDLRAP1-independent)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Low density lipoprotein (LDL) particles bound to their receptors (LDLR) in coated pits on the cell surface are taken up into clathrin-coated vesicles (Goldstein et al. 1979). In hepatocytes and lymphocytes, but not in fibroblasts, this process requires the presence of an additional protein, LDLRAP1 (ARH1). In human patients, LDLRAP1 deficiency is associated with hypercholesterolemia, emphasizing the central role of the liver in clearance of circulating LDL in vivo (Eden et al. 2002; Garuti et al. 2005; He et al. 2002; Michaely et al. 2004). In vitro, LDLRAP1 protein binds both to LDLR and to components of the clathrin coat, suggesting that it might play an essential bridging function during the movement of LDL:LDLR complexes into clathrin-coated vesicles. This role has not yet been demonstrated in vivo, however, <span class=\"highlighting\" >nor</span> is it clear what might substitute for such a bridging function in fibroblasts.",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "205289",
+            "stId": "R-HSA-205289",
+            "id": "R-HSA-205289",
+            "name": "Autophosphorylation of KIT",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The cytoplasmic domain of KIT contains a bipartite kinase domain separated by 77 residues. The first part of the catalytic domain contains the ATP binding region while the second part contains an activation loop. Both parts of the domain have a number of possible autophosphorylation sites. In contrast to many other tyrosine kinases, autophosphorylation of the activation loop does not seem to be involved in the activation of the kinase activity <span class=\"highlighting\" >nor</span> it is required for full kinase activity (DiNitto et al. 2010). Instead, phosphorylation sites in the juxtamembrane region are important for activation of the kinase activity. The dimerized KIT acts as both enzyme and substrate for itself and autophosphorylates these specific tyrosine residues with in the kinases domains in trans as well as tyrosine residues outside the kinase domain. The resulting phosphotyrosine residues serve as docking sites for a number of signal transduction molecules containing Src-homology 2 (SH2) and phosphotyrosine-binding (PTB) domains. A majority of the autophosphorylation sites reside outside the kinase domain.",
+            "compartmentNames": [
+              "plasma membrane",
+              "cytosol",
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005886",
+              "0005829",
+              "0005576"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9710914",
+            "stId": "R-HSA-9710914",
+            "id": "R-HSA-9710914",
+            "name": "ALK fusions bind GRB2",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "NPM-ALK, TFG-ALK and ATIC-ALK fusion proteins have been demonstrated to bind GRB2 by GST-pulldown and co-immunoprecipitation (Fujimoto et al, 1996; Trinei et al, 2000; Hernandez et al, 2002). In the case of NPM-ALK, GRB binding is independent of the recruitment of SHC and IRS1, as the GRB2 interaction is not abrogated by the mutation of the primary SHC and IRS binding site at Y567 (Fujimoto et al, 1996). Neither direct binding of GRB2 <span class=\"highlighting\" >nor</span> a defined GRB2 binding site have been identified in the context of an ALK fusion protein, and recruitment may be mediated by other adaptor proteins, including PTPN11 (Voena et al, 2007). GRB2 binding appears to contribute to the transformation potential of the ALK fusion proteins, possibly by linking to the MAP kinase signaling pathway (Fujimoto et al, 1996; reviewed in Palmer, 2009). In some ALK fusions, the fusion partner may also be responsible for activation of the MAP kinase signaling pathway, as is the case for EML4-ALK fusions (Hrustanovic et al 2015). ",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "5210921",
+            "stId": "R-HSA-5210921",
+            "id": "R-HSA-5210921",
+            "name": "pagA binds ANTXR1",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Extracellular pagA (also known as PA83 - full length Protective Antigen - Petosa et al. 1997) produced by Bacillus anthracis binds to either of two isoforms of ANTXR1 (Anthrax Toxin Receptor 1, also known as TEM8 - Bradley et al. 2001; Liu and Leppla 2003) in the plasma membrane of a target human cell. The physiological ligand for ANTXR1 is not known <span class=\"highlighting\" >nor</span> are the physiological roles of the two ANTRX1 isoforms. Although ANTXR1 can act as a relatively low affinity pagA receptor in tissue culture model systems, it does not play a primary role in anthrax toxin induced effects in mouse models (Liu et al. 2009). While some studies suggest that ANTXR1 is associated with palmitoylated LRP6 (low density lipoprotein receptor related protein 6 - Abrami et al. 2008) in the plasma membrane and that the latter molecule can function as a co-receptor (Wei et al. 2006), the role of LRP6 in PA83 uptake remains uncertain (reviewed by van der Goot & Young 2009) and no function for LRP6 is annotated here.",
+            "compartmentNames": [
+              "extracellular region",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005576",
+              "0005886"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "9013435",
+            "stId": "R-HSA-9013435",
+            "id": "R-HSA-9013435",
+            "name": "RHOD auto-activates",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "RHOD is a RHO GTPase that possesses an elevated intrinsic guanine nucleotide exchange activity (Jaiswal, Fansa et al. 2013) and has never been shown to interact with any guanine nucleotide exchange factor (GEF) except with ARHGEF2 in a high-throughput study by Paul et al. 2017, although no activation of RHOD by ARHGEF2 was demonstrated. The following GEFs were specifically shown to not interact <span class=\"highlighting\" >nor</span> activate RHOD: DOCK11 (Ruiz-Lafuente et al. 2015), ITSN1 (Jaiswal et al. 2013), MCF2 (Jaiswal et al. 2013), MCF2L (Jaiswal et al. 2013), PREX1 (Jaiswal et al. 2013), TIAM1 (Jaiswal et al. 2013), TRIO (Jaiswal et al. 2013) and VAV2 (Jaiswal et al. 2013). As GTP is more abundant in cells than GDP (Traut 1994), RHOD is thought to be present in a constitutively active state (Jaiswal, Fansa et al. et al. 2013).<br>RHOD localization depends on its activation state - inactive RHOD is mainly cytosolic, while GTP-bound RHOD is found at the plasma membrane and at vesicle membranes (Blom et al. 2018).",
+            "compartmentNames": [
+              "plasma membrane",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005886",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5617829",
+            "stId": "R-HSA-5617829",
+            "id": "R-HSA-5617829",
+            "name": "Assembly of IFT A complex",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The IFT A complex is believed to be composed of six components: WDR19/IFT144, IFT140, IFT122, TTC21B/IFT139, WDR35/IFT121 and IFT43 (Piperno et al, 1998; Cole and Snell, 2009; reviewed in Taschner et al, 2012). Each of these proteins was identified as a TULP3-interacting protein in human cells, supporting the notion established in other organisms that they are all components of the IFT A complex (Mukhopadhyay et al, 2010; reviewed in Taschner et al, 2012). The IFT A proteins are large and generally have similar domain organization, consisting of N-terminal WD motifs and C-terminal TPR repeats. These protein interaction domains may help the IFT A complex scaffold recruitment of the IFT B complex, as well as recruit ciliary cargo and motor proteins. Intriguingly, the domain structure of IFT A proteins is similar to that of nucleoporins and coat proteins and it has been suggested that they evolved from a coat protein precursor, consistent with a role in vesicle trafficking (Devos et al, 2004; Jekely and Arendt, 2006).<br>Details of protein-protein interactions within the IFT A complex are not known, <span class=\"highlighting\" >nor</span> are the details of how and where the complex assembles in a human cell.",
+            "compartmentNames": [
+              "cilium"
+            ],
+            "compartmentAccession": [
+              "0005929"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "192677",
+            "stId": "R-HSA-192677",
+            "id": "R-HSA-192677",
+            "name": "Newly synthesized vRNP for export",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The nascent vRNP complexes, one for each gene segment, contain the negative-sense viral RNA and polymerase proteins (PB1, PB2, PA, and NP).  In a model using negative-sense viral RNP reconstituted from transfected cells, there are multiple NP complexes and one polymerase complex arranged along a closed vRNA loop (Area et al., 2004).  The three-dimensional structure of NP has revealed that three NP molecules form a stable trimer, interacting through beta-sheets b5, b6, and b7 in the C-terminal domain of the protein (Ye, 2006), with the viral RNA wrapping around the outside of the complex.  Viral RNA from purified virions is present in an RNase-sensitive complex with NP and PB1, PB2, and PA, consistent with this structural model (Baudin et al, 1994; Ruigrok et al., 1995; Klumpp et al., 1997).  It is not clear what controls the fate of vRNP, whether it is destined to become a template for transcription, for replication, or for export into the cytoplasm for packaging into virions at the plasma membrane, <span class=\"highlighting\" >nor</span> how distinct sub-nuclear localization and NP distribution at the nuclear matrix might mark, or polarize, a vRNP for export (Elton, 2005; Takizawa et al., 2006).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "3315483",
+            "stId": "R-HSA-3315483",
+            "id": "R-HSA-3315483",
+            "name": "Phosphorylated SMAD2/3 MH2 Domain Mutants do not bind SMAD4",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Phosphorylated SMAD2 and SMAD3 MH2 domain mutants cannot form heterotrimers with SMAD4 (Fleming et al. 2013), leading to the loss of TGF-beta-induced regulation of gene expression and aberrant cell differentiation and proliferation.<br><br>SMAD2 MH2 domain mutants SMAD2 A354T, SMAD2 D300A, SMAD2 D300N and SMAD2 P305L, as well as SMAD3 MH2 domain mutants SMAD3 D258N and SMAD3 R268C are annotated as characterized mutant set members based on structural and/or functional studies (Fleming et al. 2013). SMAD2 mutants SMAD2 D300V and SMAD2 P305Q, and SMAD3 mutant SMAD2 R268C are annotated as candidate members of the mutant set, based on sequence similarity with characterized mutants.<br><br>As SMAD2 and SMAD3 MH2 domain mutations mainly affect amino acid residues involved in SMAD oligomerization (Fleming et al. 2013) and not residues involved in SMAD2/SMAD3 binding to ZFYVE9 (SARA) <span class=\"highlighting\" >nor</span> the phosphorylation motif (Wu et al. 2000), it is assumed that SARA can recruit SMAD2/3 MH2 domain mutants to activated TGF-beta receptor 1 (TGFBR1), and that SMAD2/3 MH2 domain mutants can be phosphorylated by TGFBR1, after which they would dissociate from TGFBR1, similarly to the wild-type SMAD2 and SMAD3. This has not been directly experimentally examined.",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "9851142",
+            "stId": "R-HSA-9851142",
+            "id": "R-HSA-9851142",
+            "name": "TYK2-dependent STAT1 and STAT3 phosphorylation",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "STAT1 and STAT3 are phosphorylated in ALK+ and ALK- ALCL in a manner that depends on active TYK2. Knockout or inhibition of TYK2 in ALCL human and mouse models abrogates STAT1 and STAT3 phosphorylation, decreases expression of MCL1 and increases cell death, implicating a TYK2-STAT-MCL signaling cascade in ALCL cell survival (Prutsch et al, 2019). Direct phosphorylation of STAT1 and STAT3 by TYK2 has not been demonstrated, <span class=\"highlighting\" >nor</span> has direct binding of either STAT to the promoter of the MCL1 gene, despite previous evidence supporting a JAK/STAT/MCL1 pathway (Prutsch et al, 2019; Rassidakis et al, 2002). Moreover, although autocrine stimulation of IL10 and IL22 has been implicated in the activation of TYK2 in these cells, the precise mechanism for TYK2 upregulation in ALCLs has not been determined (Prutsch et al, 2019).<br>STAT3 is a known effector of NPM1-ALK-mediated signaling, but the role of STAT1 is somewhat less clear (Crescenzo et al, 2015; Chiarle et al, 2005; reviewed in Chiarle, 2008). STAT1 has been described as a tumor suppressor in ALCL, and one study showed that STAT1 is downregulated in ALCL in an NPM1-ALK- and proteasome-dependent fashion (Wu et al, 2015; Avalle et al, 2012; Zhang and Liu, 2017).",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "9684238",
+            "stId": "R-HSA-9684238",
+            "id": "R-HSA-9684238",
+            "name": "E and N are recruited to the M lattice",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Formation of an M lattice nucleates recruitment of other structural proteins including N, E and S (reviewed in Masters, 2006; Fung and Liu, 2019; Ujike and Taguchi, 2015). Expression of M and N or M and E have been shown to be sufficient to support release of viral like particles (VLPs), with co-expression of all three promoting release of significant numbers of VLPs (Huang et al, 2004; Ho et al, 2004; Hsieh et al, 2005; Mortola and Roy, 2004; Siu et al, 2008). Neither the S protein <span class=\"highlighting\" >nor</span> the genomic RNA are required for release of these otherwise morphologically normal particles, but both are incorporated if co-expressed (Siu et al, 2008).<br>E protein is a small, integral membrane protein that is present in low amounts in the mature virion. It forms homo-oligomers and may exist as a homopentamer (Torres et al, 2005). E is palmitoylated and N-glycosylated, although the significance of these modifications is not clear (Liao et al, 2006; Yuan et al, 2006). E is recruited to the M lattice through interactions between the transmembrane domains of both proteins, and plays multiple roles in virion assembly and host interactions, including membrane budding, induction of apoptosis and membrane permeability (Hsieh et al, 2008; Chen et al, 2009; reviewed in Schoeman and Fielding, 2019; Liu et al, 2016).<br>The ribonucleoprotein complex is recruited to the assembling virion through interactions with the M C-terminal tail, and appears to be independent of viral RNA (Hsieh et al, 2008; Hatakeyama et al, 2008; He et al, 2004; Luo et al, 2006; reviewed in Ujike and Taguchi, 2015).\n",
+            "compartmentNames": [
+              "endoplasmic reticulum-Golgi intermediate compartment membrane"
+            ],
+            "compartmentAccession": [
+              "0033116"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "201669",
+            "stId": "R-HSA-201669",
+            "id": "R-HSA-201669",
+            "name": "Beta-catenin translocates to the nucleus",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Although it is well established that stabilized beta-catenin is translocated to the nucleus upon WNT pathway activation, the mechanisms that control beta-catenin localization are not fully elucidated.  Beta-catenin has neither an NLS <span class=\"highlighting\" >nor</span> an NES, and its localization likely arises as the result of a complicated balance between shuttling and retention in both the nucleus and the cytoplasm (reviewed in MacDonald et al, 2009, Saito-Diaz et al, 2013). Nuclear entry of beta-catenin is independent of importins and RanGTPase (Fagotto et al, 1998; Yokoya et al, 1999) and beta-catenin has been suggested to interact directly with the nuclear pore complex by virtue of the structural similarity of its ARM domains to the importin-beta HEAT repeats (Kutay et al, 1997; Malik et al, 1997).  Beta-catenin may also 'piggy-back' into the nucleus in complex with other proteins such as FOXM1 (Zhang et al, 2011 ) or BCL9 (Townsley et al, 2004).  Once in the nucleus, interaction with TCF, BCL9 and Pygopus may function as an anchor for beta-catenin (Tolwinski and Wieschaus, 2001; Townsley et al, 2004; Krieghoff et al, 2006).  Many of the components of the destruction complex, including APC and AXIN are also found in the nucleus and are thought to contribute to beta-catenin localization (Henderson and Fagotto, 2002; Cong and Varmus, 2004).  Finally, recent work has revealed a role for Rac1 GTPase and Jun N-terminal kinase 2 (JNK2) in the nuclear localization of beta-catenin upon WNT pathway activation, although the mechanism for this remains to be elucidated (Wu et al, 2008).",
+            "compartmentNames": [
+              "cytosol",
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5665868",
+            "stId": "R-HSA-5665868",
+            "id": "R-HSA-5665868",
+            "name": "AMPK (complex) phosphorylates ULK1 (complex)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "In mammals, the ULK complex and the class III PI3 Kinase containing Beclin-1 complex jointly produce the phagophore membrane, the initial phase of autophagosome formation (Karanosis et al. 2013). It is not fully understood how ULK1 is modulated in response to environmental cues. Phosphorylation plays an essential role (Dunlop & Tee 2013), but it is not clear how phosphorylation of ULK1 (or ATG13) leads to regulation (Ravikumar et al. 2010). <span class=\"highlighting\" >Nor</span> is it clear what ULK1 kinase activity achieves, it is not required for formation of the core complex but may be important for the recruitment of other proteins or have a direct role in subsequent autophagosome formation. Exactly how the ULK1 complex transduces upstream signals to the downstream central autophagy pathway is unclear (Wong et al. 2013).<br><br>At least 30 phosphorylation sites have been identified on ULK1, although the majority of the responsible kinases and the functions of these phosphorylation events remain to be identified (Dorsey et al. 2009, Mack et al. 2012). During glucose starvation, several sites in human ULK1 (Ser-317 - Kim et al. 2011, S467, S556, T575, and S638 - Egan et al. 2011) are reported to be phosphorylated by AMPK and required for efficient autophagy (Kim et al. 2011, Egan et al. 2011). These five phosphorylations are annotated here. <br><br>ULK1 phosphorylation activates its kinase activity and leads to the inhibition of mTORC1, via phosphorylation of TSC2 and raptor (Kim et al. 2011). Two AMPK phosphorylation sites in ULK1 (S556 and T575) also appear to be 14-3-3 binding sites.",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "113454",
+            "stId": "R-HSA-113454",
+            "id": "R-HSA-113454",
+            "name": "RNA Polymerase III Termination and release of transcribed RNA",
+            "type": "Reaction",
+            "exactType": "dissociation",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Efficient transcript production requires efficient release of RNA polymerase at the terminator; slow release at the terminator of a short transcription unit quickly becomes rate limiting for transcription at steady state.  Although pol III autonomously recognizes sequence terminators, proteins that help to rapidly detach pol III from the terminator can affect the productivity of transcription if they eliminate termination as the rate-limiting step.<p>La, NF1 family proteins, PC4 and topoisomerase I have been proposed as accessory pol III transcription factors that facilitate multi-cycle transcription by hspol III, and are hence described as positive regulators of termination.<br>The biochemically purified NF1 family proteins exert strong effects on transcriptional termination and increase the number of rounds of transcription in vitro.  Detailed analysis of this effect has been confined to the VAI gene, which harbors consensus NF1 binding sites that overlap its two terminators and are essential for the transcription termination activity of NF1.  However, terminator-overlapping NF1 sites are not a general feature of hspol III-transcribed genes.  Involvement of NF1 proteins in transcription of genes lacking NF1-binding sites, conceivably through interaction with TFIIIC2, has been referred to (Wang et al., 2000) but not presented in concrete detail.  [<span class=\"highlighting\" >Nor</span> has the implicit conflict with the proposed essential character of NF1-binding sites at the VAI gene terminator been resolved.]  Biochemically purified NF1 has been reported to exert no effect on transcription in a highly purified system consisting only of recombinant TFIIIB, immunopurified TFIIIC and pol III (Wang et al., 2000).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "140700",
+            "stId": "R-HSA-140700",
+            "id": "R-HSA-140700",
+            "name": "prothrombin -> activated thrombin (factor IIa) + thrombin activation peptide (Xa catalyst)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Factor Xa catalyzes the activation of small amounts of thrombin. The amino terminal portion of prothrombin is released as an activation peptide, which can be cleaved further by activated thrombin. Neither the full-length activation peptide <span class=\"highlighting\" >nor</span> its cleavage products have known functions.<br><br>Factor Xa (aka Factor X heavy chain), a cleavage product of coagulation factor X (F10), is a vitamin K-dependent glycoprotein able to convert prothrombin to thrombin during the blood clotting process. Factor Xa is a target for direct oral anticoagulant (DOAC) drugs that are direct factor Xa inhibitors (the so-called 'xabans') and used in the treatment and prevention of thromboembolic disorders (Galanis et al. 2014). Rivaroxaban (brand name Xarelto) binds to and inhibits both free factor Xa and factor Xa bound in the prothrombinase complex (Va:Xa) (Roehrig et al. 2005). Rivaroxaban was the first medically approved drug of this class (Abrams & Emerson 2009, Misselwitz et al. 2011). In patients with non-valvular atrial fibrillation, 'xabans' appears to be as effective as warfarin in preventing nonhemorrhagic strokes and embolic events (Patel et al. 2011, Gomez-Outes et al. 2013). The most serious side-effect of rivaroxaban is GI bleeding, and with there being no antidote for rivaroxaban, bleeding events can be difficult to manage (Siegal et al. 2014). Other 'xabans' such as apixaban (Bhanwra & Ahluwalia 2014), edoxaban (Minor et al. 2015), eribaxaban (Bondarenko et al. 2013) and betrixaban (Zhang et al. 2009) share a similar mechanism of action to rivaroxaban (Nutescu et al. 2016). Unlike warfarin, the 'xabans' exhibit a predictable dose response and do not require routine coagulation monitoring.",
+            "compartmentNames": [
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005576"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5617820",
+            "stId": "R-HSA-5617820",
+            "id": "R-HSA-5617820",
+            "name": "Assembly of IFT B complex",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Based on studies done in C. reinhardtii, C. elegans and mouse, the human IFT B complex likely consists of, minimally, IFT20, RABL5/IFT22, HSPB11/IFT25, IFT27, IFT46, IFT52, TRAF3IP1/IFT54, IFT74, IFT80, IFT81, IFT88, CLUAP/QILIN, IFT70/TTC30, and TTC26/IFT56, with IFT172 being an additional candidate (Follit et al, 2009; Piperno and Mead, 1997; Cole et al, 1998; Cole, 2003; Ou, 2007; Hallbritter et al, 2013; reviewed in Taschner et al, 2012). Work in C. reinhardtii and mouse suggests that IFT B consists of a salt stable core complex of IFT88, IFT81, IFT74, IFT70, IFT52, IFT46 IFT 27, IFT25 and IFT22 with peripheral, weakly associated subunits IFT 172, IFT80, IFT57, CLUAP, TTC26 and IFT20 (Lucker et al, 2005; Lucker et al, 2010; Follit et al, 2009; Bhogaraju et al, 2011). In Chlamydomonas, core components IFT81 and IFT74 have been shown to interact directly and a stable sub-complex of IFT81/74/27/25 has been demonstrated (Lucker et al, 2005; Taschner et al, 2011). Human IFT81 and IFT74 have likewise been shown to directly interact and to form a tubulin-binding complex (Bhogaraju et al, 2013). A recent study has elucidated more detail of the protein-protein interactions that direct the assembly of the IFTB complex (Taschner et al, 2014). <br>This reaction shows putative human IFT B proteins assembling in a single step; details of how and when this assembly occurs are not shown, <span class=\"highlighting\" >nor</span> are the specific protein-protein interactions within the complex or details of how IFT B is regulated. Moreover, this reaction shows the formation of a presumptive IFT B* complex, lacking IFT20, to allow the recruitment of IFT20 from the Golgi compartment to be depicted.  ",
+            "compartmentNames": [
+              "cilium"
+            ],
+            "compartmentAccession": [
+              "0005929"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5635841",
+            "stId": "R-HSA-5635841",
+            "id": "R-HSA-5635841",
+            "name": "GLI proteins are phosphorylated",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Hh signaling induces phosphorylation of full-length GLI that coincides with its nuclear localization and transcription factor activity (Humke et al, 2010; reviewed in Hui and Angers, 2011).  Although this is depicted as occuring in the nucleus, the identity and location of the kinase(s) is not definitively known, <span class=\"highlighting\" >nor</span> is the ordering of the phosphorylation and translocation events (Wen et al, 2010; Humke et al, 2010; reviewed in Hui and Angers, 2011).  Both cytoplasmic/ciliary and nuclear full-length GLI proteins are likely subject to phosphorylation, and the interaction between the numerous regulatory events is not clear.  CDC2L1 was identified as a kinase that positively regulates Hh pathway activity, and it was shown to bind SUFU and promote the dissociation of the GLI1:SUFU complex in a kinase-dependent manner in mouse, but it has not been implicated in the phosphorylation of the GLI transcription factors themselves (Evangelista et al, 2008).  ULK3 is another kinase that positively regulates Hh signaling and has been proposed to phosphorylate GLI proteins to promote their transcriptional activity (Maloverjan et al, 2010a; Maloverjan et al, 2010b; reviewed in Maloverjan and Piirsoo, 2012).  DYRK family kinases are also implicated in the post-transcriptional regulation of the GLI proteins in both a positive and a negative manner (Mao et al, 2002; Lauth et al, 2010; Varjosalo et al, 2008).  <br>Once in the nucleus, phosphorylated GLI transcription factors bind to promoters of Hh-responsive genes such as PTCH1, PTCH2, GLI1 and HHIP to activate transcription (Vokes et al, 2007; Vokes et al 2007; Lee et al, 2010; reviewed in Briscoe and Therond, 2013).  The full-length transcriptionally active GLI proteins are labile and subject to SPOP-dependent proteolysis (Chen et al, 2009; Zhang et al, 2009; Wen et al, 2010).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5632668",
+            "stId": "R-HSA-5632668",
+            "id": "R-HSA-5632668",
+            "name": "SMO translocates to the cilium",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Binding of ligand to the PTCH receptor activates the Hh signaling pathway and results in the accumulation of SMO in the primary cilium (Denef et al, 2000; Corbit et al, 2005; Rohatgi et al, 2007; Milenkovic et al, 2009; Wang et al, 2009; Wilson et al, 2009; reviewed in Briscoe and Therond, 2013). Neither the mechanism for how PTCH represses SMO in the absence of ligand <span class=\"highlighting\" >nor</span> how this relief is lifted upon pathway activation are fully understood, however SMO translocation to the cilium appears to depend upon complex formation with beta-arrestin proteins and the anterograde motor protein KIF3A (Chen et al, 2004; Kovacs et al, 2008). GAS8, a SMO- and microtubule-binding protein, is also required for the ciliary localization of SMO, although the mechanism is not clear (Evron et al, 2011; reviewed in Evron et al, 2012). In response to pathway activation, SMO is phosphorylated in a CKI- and ADRBK1/GRK2-dependent fashion and undergoes a conformational change, both of which are required for downstream pathway activation; accumulation of SMO in the cilium is in itself not sufficient (Chen et al, 2011; Zhao et al, 2007; Chen et al, 2010; Rohatgi et al, 2009). In the primary cilium, SMO interacts with the Ellis-van Creveld syndrome proteins 1 and 2 (EVC1 and 2) in a SMO phosphorylation-dependent manner, and the interaction with EVC1 and 2 is required for downstream signal propagation (Yang et al, 2012; Dorn et al, 2012; Capparos-Martin et al, 2013; Pusapati et al, 2014; Yang et al, 2012). SMO activation results in the concentration of SUFU and the GLI proteins in the cilium, the dissociation of the SUFU:GLI complex and the nuclear accumulation of the full length activator form of the GLI proteins (reviewed in Briscoe and Therond, 2013).",
+            "compartmentNames": [
+              "endocytic vesicle membrane",
+              "ciliary membrane"
+            ],
+            "compartmentAccession": [
+              "0030666",
+              "0060170"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "69604",
+            "stId": "R-HSA-69604",
+            "id": "R-HSA-69604",
+            "name": "Phosphorylation of CDC25A by CHEK1",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "<p>DNA damage caused by ultraviolet light (UV), ionizing radiation (IR), or DNA damaging agents results in the phosphorylation of CDC25A (Zhao et al. 2002, Busino et al. 2003) on multiple serine residues, which inhibits CDC25A (Zhao et al. 2002) by promoting its binding to the E3 ubiquitin ligase complex SCF-BTrCP (Busino et al. 2003) and subsequent ubiquitination and proteasome-mediated degradation (Mailand et al. 2000, Busino et al. 2003, Xiao et al. 2003) in a TP53-independent manner (Mailand et al. 2000, Xiao et al. 2003).</p><p>A recombinant human CHEK1 (Chk1) forms a complex with and phosphorylates a recombinant human CDC25A (Sanchez et al. 1997). In vitro, CHEK1 phosphorylates CDC25A on serine and threonine residues but endogenous CDC25A is only phosphorylated on serine residues (Hassepass et al. 2003). Seven evolutionarily conserved serine residues in CDC25A (S76, S124, S156, S178, S185, S293, S505) correspond to the consensus CHEK1/CHEK2 phosphorylation motif Arg-X-X-Ser (Hassepass et al. 2003). CHEK1-mediated phosphorylation of CDC25A leads to a 3-fold decrease in <i>in vitro</i> kinase activity of CDC25A (Hassepass et al. 2003). Destruction of CDC25A in response to UV exposure is dependent on CHEK1 activity as it can be inhibited by CHEK1 inhibitors caffeine and UCN-01 (Mailand et al. 2000). CHEK1 phosphorylated residues of CDC25A include S76 (Goloudina et al. 2003, Hassepass et al. 2003, Jin et al. 2008), S124 (Zhao et al. 2002, Sorensen et al. 2003, Goloudina et al. 2003, Hassepass et al. 2003), S178 (Sorensen et al. 2003, Hassepass et al. 2003), S279 (Sorensen et al. 2003), and S293 (Sorensen et al. 2003). CHEK1-phosphorylated sites in CDC25A partially overlap with CHEK2-phosphorylated sites (Sorensen et al. 2003, Jin et al. 2008). Phosphorylation of S124, S178, S279 and S293 promotes both basal and IR-induced proteolysis of CDC25A, with quadruple serine to alanine substitution mutants exhibiting a significantly increased stability. S124 has been reported as the only site that affects CDC25A half-life when mutated to alanine alone (Sorensen et al. 2003), but also as the site whose substitution to alanine attenuates CDC25A degradation in response to IR but not UV (Goloudina et al. 2003), as well as the site whose alanine substitution has no effect on CDC25A stability upon UV treatment (Hassepass et al. 2003). The S76A substitution was reported to impair CDC25A degradation in response to both UV- (Goloudina et al. 2003, Hassepass et al. 2003) and IR-induced DNA damage (Goloudina et al. 2003). CDC25A S178A mutation did not prevent UV-induced CDC25A degradation (Hassepass et al. 2003). However, neither CDC25A S76A <span class=\"highlighting\" >nor</span> CDC25A S124A, <span class=\"highlighting\" >nor</span> the double mutant CDC25A S76A; S124A were able to prevent G1/S arrest after IR or UV, implying additional regulatory mechanisms (Goloudina et al. 2003). Ectopic expression of CDC25A S76A was initially reported to not prevent inhibition of CDK2 activity (Goloudina et al. 2003) and subsequently to prevent inhibition of CCNE:CDK2 activity (Hassepass et al. 2003).</p><p>CHEK1-mediated phosphorylation of CDC25A is required to induce the G1/S arrest and prevent radioresistant DNA synthesis upon IR treatment in HeLa cells and normal human diploid fibroblasts (Zhao et al. 2002, Sorensen et al. 2003). CHEK1 is necessary for UV- and IR-induced degradation of CDC25A, while CHEK2 depletion does not significantly contribute to stabilization of CDC25A in CHEK1-depleted human cells (Jin et al. 2008).</p><p>A recent study shows that, even in the absence of DNA damage, low cellular proliferation seen upon CHEK1 depletion is partially improved by co-depletion of CDC25A, suggesting that CHEK1 may also control normal cell cycle progression through induction of CDC25A degradation (Goto et al. 2019).</p>",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "381283",
+            "stId": "R-HSA-381283",
+            "id": "R-HSA-381283",
+            "name": "Expression of PPARG",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "As inferred from mouse homologs, ZNF467 (ZFP467) binds the promoter of the PPARG gene and recruits a histone deacetylase complex to activate transcription of PPARG.<br>Activation of PPARG transcription by CEPBA is inferred from mouse.<br>As inferred from mouse, NF-kappaB inhibits expression of PPARG in pre-adipocytes (Chae and Kwak 2003). TNFalpha represses PPARG via NF-kappaB (Chae and Kwak 2003, Kurebayashi et al. 2001, Xing et al. 1997).<br>The transcription factors CEBPB, CEBPD, and KLF5 simultaneously bind the PPARG promoter and synergistically activate transcription of the PPARG gene. These three factors activate transcription after initial stimulation of adipocyte differentiation but then are replaced by CEBPA within 10 days. CEBPA and other factors may be responsible for long term maintenance of PPARG expression and the differentiated state.<br>Pre-adipose tissue contains both the widely expressed PPARG isoform 1 mRNA and  the more tissue-specific PPARG isoform 2. The PPARG isoform 2 mRNA is translated to yield PPARG isoform 2 protein, which has 505 amino acid residues (57 KDa) and is the longest of the 4 observed variants. Isoform 2 is specific to preadipose and adipose tissue (Mukherjee et al. 1997). Confusingly, the longest variant is called isoform 1 in some publications.<br>In mouse, by 10 days after induction of adipocyte differentiation Cebpa, but neither Cebpb <span class=\"highlighting\" >nor</span> Cebpd, is detectable at the Pparg promoter. While adipocyte differentiation can proceed without Cebpa, adipocytes differentiated from Cebpa-knockout cells are insulin insensitive due to a defect in Glut4 (Slc2a4) vesicle trafficking.<br>The adipogenesis regulatory factor (ADIRF, aka AFRO, APM2, C10orf116) promotes adipogenic differentiation and stimulates transcription initiation of master adipogenesis factors like PPARG and CEBPA (Ni et al. 2013).<br>As inferred from mouse, SREBP1A and SREBP2 bind to the PPARG1 and PPARG2 promoters and activate transcription.<br>As inferred from mouse, TGF-beta inhibits expression of PPARG.<br>ZNF638 cooperates together with CEBPB and CEBPD at the promoter of the PPARG gene to activate transcription (inferred from mouse homologs).<br>As inferred from mouse 3T3-L1 cells, Wnt-1 and Wnt-10b inhibit PPARG expression (Ross et al. 2000, Bennett et al. 2002) by activating COUP-TFII (NR2F2) which recruits the SMRT repressor complex to the PPARG gene (Okamura et al. 2009).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9816275",
+            "stId": "R-HSA-9816275",
+            "id": "R-HSA-9816275",
+            "name": "CDH1 is proteolytically cleaved in Golgi",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "<p>Correct proteolytic cleavage of the proprotein of CDH1 (E-cadherin) is required for its adhesive function but not for association with alpha-, gamma-, and beta-catenins, <span class=\"highlighting\" >nor</span> for the presentation at the plasma membrane (Ozawa and Kemler 1990). The proprotein cleavage site sequence in CDH1, the RQKR (Arg-Gln-Lys-Arg) motif after which the cleavage occurs, is evolutionarily conserved (Ozawa and Kemler 1990), and corresponds to the FURIN consensus cleavage site (Posthaus et al. 1998). In insect cells expressing recombinant mouse CDH1 in which proprotein is not efficiently removed, co-expression of recombinant human FURIN enables proprotein cleavage (Pothouse et al. 1998). In human breast cancer cell line MCF7, FURIN inhibitors prevent proprotein removal from CDH1 (Geng et al. 2012). In the human colon carcinoma cell line Lo-Vo, which is FURIN-deficient, CDH1 proprotein is properly removed, suggesting that other Golgi proprotein convertases contribute to CDH1 processing (Posthaus et al. 1998). In human HepG2 cell line, siRNA-mediated knockdown of FURIN or PCSK7 (PC7) or the use of FURIN inhibitors all decrease CDH1 proprotein cleavage (Bessonnard et al. 2015). PCSK6 (PACE4) is able to partially compensate CDH1 proprotein cleavage in mouse embryonic cells in which Furin and Pcsk7 genes have been knocked out (Bessonnard et al. 2015). Both recombinant mouse PC7 (PCSK7) and recombinant mouse FURIN were shown to localize to the trans-Golgi network (TGN) in human cell lines and cleave the proprotein of recombinant mouse CDH1 (Ginefra et al. 2018).</p><p>JUP (commonly known as Plakoglobin or gamma-catenin) was first reported to associate with CDH1 in the mouse NIH3T3 cell line (Ozawa et al. 1989), and then in the canine MDCK cell line (Reynolds et al. 1994). In human cancer cell line A431, it was shown that binding of JUP to CDH1 is mutually exclusive with CTNNB1 binding to CDH1 (Butz and Kemler 1994; Chitaev and Troyanovsky 1998). While the role of JUP in CDH1 posttranslational processing has not been studied, it was found, in a study using human breast cancer cell lines, that O-glycosylation of the cytosolic tail of CDH1 in apoptosis, which prevents its trafficking to the plasma membrane, does not interfere with its binding to JUP (Zhu et al. 2001), suggesting that JUP associates with CDH1 at a similar point as CTNNB1, so that CDH1 bound to JUP would undergo proteolytic processing in the Golgi. Different cell types show different ratios of CDH1:CTNNB1 and CDH1:JUP complexes (Butz and Kemler 1994).</p>",
+            "compartmentNames": [
+              "Golgi lumen",
+              "Golgi membrane"
+            ],
+            "compartmentAccession": [
+              "0005796",
+              "0000139"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9843112",
+            "stId": "R-HSA-9843112",
+            "id": "R-HSA-9843112",
+            "name": "PPARG binds RXRA",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "PPARG (peroxisome proliferator activated receptor gamma) forms an obligate, evolutionarily conserved heterodimer with RXRA (retinoid X receptor alpha). The heterodimer was initially named ARF6 and isolated from HIB-1B cell line, derived from a brown adipose tissue tumor of a transgenic mouse, as a transcription factor complex bound to an adipocyte-specific enhancer of the Fabp4 (aP2) gene, and involved in stimulation of Fabp4 gene transcription. In this study, it could not be determined whether the PPARG isoform bound to RXRA was PPARG1 (PPARgamma1) or PPARG2 (PPARgamma2), although PPARG2 was much more abundant in HIB-1B cells (Tontonoz et al. 1994).<br><br>The dimerization of PPARG and RXRA involves several heterodimer interfaces, of which the interface in the ligand binding domain (LBD) was studied in most detail (Chandra et al. 2008). Analysis of the crystal structure of a heterodimer composed of recombinant ligand binding domains (LBDs) of PPARG and RXRA, where RXRA LBD was bound to the ligand 9-cis-retinoic acid and PPARG LBD was bound to one of the synthetic agonists, either rosiglitazone or GI262570, in the presence of the coactivator NCOA1 (SRC1), showed that the heterodimer was asymmetric (Gampe et al. 2000).<br><br>Three splicing isoforms have been reported for both mouse and human RXRA, named RXRA1 (RXRalpha1), RXRA2 (RXRalpha2), and RXRA3 (RXRalpha3), where RXRA1 is the canonical and most thoroughly studied isoform. All three isoforms are able to form a complex with PPARG and activate transcription of reporter gene constructs in a ligand-dependent manner. However, due to differential expression in different tissues, it is uncertain whether complexes of PPARG and RXRA2 or RXRA3 are physiologically relevant. Neither RXRA2 <span class=\"highlighting\" >nor</span> RXRA3 were detected in adipocytes (Kojo et al. 2004). Therefore, only the canonical RXRA (corresponding to RXRA1) is shown in this pathway.<br><br>Based on mouse studies, PHLDA1 (TDAG51) inhibits formation of heterodimers of PPARG and RXRA by competing with RXRA for binding to PPARG. Consequently, PHLDA1 inhibits transcription of PPARG target genes such as aP2 (FABP4) (Kim et al. 2021). Mouse Phlda1 is only expressed at early stages of adipogenic lineage, and its levels rapidly decrease at the onset of adipogenic differentiation (Burton et al. 2004). Phlda1 knockout mice develop mature-onset obesity, hepatic steatosis, and insulin resistance (Basseri et al. 2013). Phlda1 knockdown increases the level of nuclear Pparg and Pparg activity, and alleviates neuronal apoptosis induced by mitochondrial dysfunction and endoplasmic reticulum stress (Liu et al. 2023).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9605313",
+            "stId": "R-HSA-9605313",
+            "id": "R-HSA-9605313",
+            "name": "Defective MUTYH mutants do not cleave adenine mispaired with 8-oxoguanine",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "MUTYH alpha-3 isoform (MUTYH-3) mutants MUTYH-3 Y165C and MUTYH-3 G382D have impaired ability to cleave adenine mispaired with 8-oxoguanine (OGUA:Ade, also known as 8-oxoG:A), and also show a reduced binding to the OGUA:Ade substrate (Jones et al. 2002, Chmiel et al. 2003, Wooden et al. 2004, Parker et al. 2005, Ali et al. 2008, Molatore et al. 2010, D'Agostino et al. 2010, Raetz et al. 2012). Impairment of catalytic activity was confirmed for the corresponding MUTYH gamma-3 isoform (MUTYH-6) mutants, MUTYH-6 Y151C and MUTYH-6 G368D (Gotto et al. 2010). Residues Y165 and G382 are conserved in mutY of Escherichia coli (Y82 and G253). Introduction of Y82C and G253D mutations into E. coli mutY significantly reduces the catalytic activity of bacterial mutY towards the OGUA:Ade substrate (Al-Tassan et al. 2002, Chmiel et al. 2003). MUTYH-3 Y165C and MUTYH-3 G382D are the two most common MUTYH mutations in patients of European origin affected by MUTYH-associated polyposis (MAP), also known as familial adenomatous polyposis 2 (FAP2) (Sieber et al. 2003, Sampson et al. 2003).<br><br>MUTYH-3 Q324H was reported as the most prevalent mutant in Japanese MAP patients (Yanaru-Fujisawa et al. 2008), and results in partial impairment of MUTYH DNA glycosylase activity (Ali et al. 2008). Q324H is a common polymorphism in some populations (Sampson et al. 2003, Raetz et al. 2012) but is associated with reduced catalytic activity of MUTYH and predisposition to cancer (Raetz et al. 2012).<br><br>MUTYH mutant MUTYH-3 R227W is unable to bind and process the OGUA:Ade substrate, while the MUTYH-3 V232F mutant shows severely reduced binding and catalytic activity towards OGUA:Ade. Neither MUTYH-3 R227W <span class=\"highlighting\" >nor</span> MUTYH-3 V232F can complement the mutY deficient E. coli cells (Bai et al. 2005). Mutation R231L lies in the same region and MUTYH-3 R231L mutants also show impaired binding to OGUA:Ade and no glycosylase activity. As expected, MUTYH-3 R231L was unable to complement E. coli mutY mutants (Bai et al. 2007). MUTYH-3 R231H mutant, defective in DNA binding and glycosylase activity, was reported in both adenomatous polyposis (Ali et al. 2008) and lung squamous cell carcinoma.<br><br>MUTYH-3 A459D mutant shows significantly reduced repair of OGUA:Ade mismatch and cannot complement the defective mutY in E. coli (Alhopuro et al. 2005).<br><br>Mutants MUTYH-3 G272E and MUTYH-3 A359V, reported in Japanese patients with adenomatous polyposis and wild-type APC gene, have impaired DNA glycosylase activity, based on studies with mouse Mutyh proteins carrying synonymous mutations. Affected residues, G272 and A359, are conserved in prokaryotic mutY and mouse Mutyh (Yanaru-Fujisawa et al. 2008). MUTYH-3 A359S mutant was reported in medulloblastoma (Pugh et al. 2012). This mutant has not been functionally tested, but is predicted to be pathogenic and is annotated as a candidate LOF mutant.<br><br>Mutants MUTYH-3 R260Q and MUTYH-3 P281L show impaired DNA binding and glycosylase activity, with MUTYH-3 P281L being more severely affected (Ali et al. 2008). In addition to adenomatous polyposis, MUTYH-3 R260Q was reported in stomach cancer and primary sclerosing cholangitis, a risk factor for development of cholangiocarcinoma (Forsbring et al. 2009). MUTYH-3 R260W mutant was detected in melanoma, skin squamous cell carcinoma, and chondrosarcoma (Tarpey et al. 2013, Pickering et al. 2014, Li et al. 2015). R260W substitution is predicted to be pathogenic, but has not been functionally tested, and therefore MUTYH-3 R260W was annotated as a candidate LOF mutant.<br><br>Mutants MUTYH-3 P391L and MUTYH-3 Q324R show reduced DNA glycosylase activity. While MUTYH-3 Q324R is able to complement E. coli mutY mutants, MUTYH-3 P391L is not (Kundu et al. 2009). MUTYH-6 P377L, a gamma-3 isoform mutant corresponding to MUTYH-3 P391L, is also not functional (Goto et al. 2010, Shinmura et al. 2012).<br><br>Loss-of-function of MAP-associated MUTYH mutants MUTYH-3 R171W, MUTYH-3 W138_M139insIW (also known as MUTYH 137insIW) and MUTYH-3 E466del was confirmed by expression of recombinant human proteins in Mutyh knockout mouse cells and measuring accumulation of OGUA in the genome and hypersensitivity to oxidative stress (Molatore et al. 2010), as well as by in vitro evaluation of their catalytic activity using the surface plasmon resonance technology (D'Agostino et al. 2010). Loss-of-function was also confirmed for MUTYH-6 E452del mutant, which corresponds to MUTYH-3 E466del (Goto et al. 2010).<br><br>Frameshift mutations in MUTYH, which result in MUTYH protein truncation, also occur in MAP patients. The nonsense mutants MUTYH-3 Y90*, MUTYH-3 Q377* and MUTYH-3 E466*, and frameshift mutant MUTYH-3 A368fs26* (commonly known as MUTYH 1103delC) are neither able to bind target DNA <span class=\"highlighting\" >nor</span> excise adenine mispaired with OGUA (Ali et al. 2008).<br><br>Impaired catalytic activity was shown for MUTYH gamma-3 isoform mutants MUTYH-6 I195V, MUTYH-6 M255V, MUTYH-6 R154H and MUTYH-3 L360P, but the corresponding alpha-3 isoform mutants have not been tested (Goto et al. 2010, Shinmura et al. 2012). A MUTYH missense mutation corresponding to R154H was reported in pancreatic ductal adenocarcinoma (Witkiewicz et al. 2015).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "9770560",
+            "stId": "R-HSA-9770560",
+            "id": "R-HSA-9770560",
+            "name": "Formation of the CPSF complex",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "<p>The cleavage and polyadenylation specificity factor (CPSF) is the central pre-mRNA 3′-end processing complex. The CPSF complex consists of six proteins: CPSF1 (CPSF160) , CPSF2 (CPSF100), CPSF3 (CPSF73), CPSF4 (CPSF30), WDR33, and FIP1L1 (FIP1) (Shi et al. 2009, Schönemann et al. 2014, Clerici et al. 2017). Although it co‑immunoprecipitates with the CPSF complex and is sometimes listed as its subunit (Shi et al. 2009), SYMPK (symplekin) is not stably associated with the CPSF complex <span class=\"highlighting\" >nor</span> required for its activity (Schönemann et al. 2014). Rather, SYMPK functions as a scaffold, bridging CPSF with other cleavage and polyadenylation (CPA) complex  factors, such as CSTF (Takagaki and Manley 2000). The CPSF complex is organized into two functional submodules: the mPSF (PAS recognition) module and the mCF (cleavage factor) module (Zhang et al. 2020).</p><p>mPSF, consisting of CPSF1, WDR33, CPSF4, and FIP1L1, directly recognizes the poly(A) signal (PAS, in the form of the AAUAAA hexamer) and is sufficient for AAUAAA-dependent polyadenylation (Schönemann et al. 2014; Clerici et al. 2017). WDR33 and CPSF4 both contact the AAUAAA hexamer, while CPSF1 scaffolds WDR33 and CPSF4 for high-affinity PAS binding (Sun et al. 2018; Hamilton et al. 2019). WDR33 recognizes the AAUAAA hexamer, and provides sequence specificity in both pre‑mRNA cleavage and polyadenylation (Schönemann et al. 2014; Clerici et al. 2017; Sun et al. 2018; Hamilton et al. 2019). CPSF4 is also an RNA‑binding protein and contributes to binding to the AAUAAA hexamer (Schönemann et al. 2014; Clerici et al. 2017; Sun et al. 2018; Hamilton et al. 2019).  FIP1L1 bridges mPSF to RNA upstream U-rich elements and to PAP (poly(A) polymerase) (Kaufmann et al. 2004).</p><p>mCF consists of CPSF2 and CPSF3 (CPSF73). CPSF3 is the endonuclease that cleaves the pre-mRNA downstream from the poly(A) site in a metal-dependent reaction, as its activity depends on Zn2+ binding, with CPSF2 as its non-catalytic partner (Ryan et al. 2004; Mandel et al. 2006; Shi et al. 2009; Schönemann et al. 2014).</p><p>CPSF4 orchestrates the assembly of the core CPSF by bridging CPSF1:WDR33 subcomplex with FIP1L1 (Clerici et al. 2017). The CPSF1:WDR33 heterodimer functions as an interaction platform, recruiting CPSF2 and CPSF3 subunits to the core CPSF (Clerici et al. 2017).</p><p>RBBP6 protein (human ortholog of yeast Mpe1) acts as a conserved activator (Casañal et al. 2017; Hill et al. 2019) of the CPSF endonuclease in reconstituted human CPA systems (Boreikaite et al. 2022; Schmidt et al. 2022).</p>",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5610763",
+            "stId": "R-HSA-5610763",
+            "id": "R-HSA-5610763",
+            "name": "PTCH1 inhibits accumulation of SMO in the primary cilium in the absence of Hh signal",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "In the absence of Hh ligand, the Hh receptor PTCH inhibits signaling by negatively regulating the activity of SMO, a candidate member of the GPCR superfamily that transduces the Hh signal to downstream pathway components (reviewed in Ayers and Therond, 2010; Briscoe and Therond, 2013).  Neither the mechanism by which SMO activates Hh signaling <span class=\"highlighting\" >nor</span> the manner in which PTCH represses this activty are fully elucidated, but these may involve regulation of putative SMO ligand(s) or changes in cellular localization, protein conformation and phosphorylation status, among other possibilities (reviewed in Briscoe and Therond, 2013; Ayers and Therond; 2010). <br>PTCH is a 7 transmembrane protein that is localized to the primary cilium in the absence of Hh ligand (Rohatgi et al, 2007).  PTCH regulates SMO in a non-stoichiometric manner and there is little evidence that endogenous PTCH and SMO interact directly (Taipale et al, 2002; reviewed in Huangfu and Anderson, 2006).  PTCH has a sterol sensing domain (SSD) and structural similarity to bacterial RND transporters.  Mutation in conserved motifs in the RND domain abrogate the ability of PTCH to negatively regulate SMO activity (Taipale et al, 2002). The transmembrane heptahelical domain of SMO has been shown to bind to a number of natural and synthetic molecules, many of which are structurally related to sterols, and this binding can activate or repress SMO activity (Mas et al, 2010; Dwyer et al, 2007; Nachtergaele et al, 2012; Corcoran et al, 2006).  Together, these data suggest a speculative model where PTCH regulates SMO activity by controlling the flux of sterol-related SMO agonists and/or antagonists, although this has not been fully substantiated (Khaliullina et al, 2009; reviewed in Rohatgi and Scott, 2007; Briscoe and Therond, 2013).<br>In the absence of Hh signal, SMO is largely found in intracellular vesicles, with a fraction localized to the plasma membrane (Milenkovic et al, 2009; Huangfu et al, 2006; Corbit et al, 2005; Rohatgi et al, 2007; Wang et al, 2009; Wilson et al, 2009).  Like GLI2, 3 and SUFU, however, SMO may traffic through the cilium in the absence of ligand (Wilson et al, 2009; Kim et al, 2009).  SMO and PTCH appear to have opposing localizations in both the 'off' and 'on' state, with PTCH exiting and SMO entering the cilium upon Hh pathway activation (Denef et al, 2000; Rohatgi et al, 2007; reviewed in Goetz and Anderson, 2010; Hui and Angers, 2011).  Clearance of PTCH from the ciliary membrane in the presence of Hh is promoted by its ubiquitination by the E3 ligase SMURF (Huang et al, 2013; Yue et al, 2014)<br>Like the Drosophila homologue, vertebrate SMO appears to exists as a constitutive dimer.  Dimerization is mediated by the N-terminal Cys-rich domain (CRD) and is required for  function (Zhao et al, 2007).  The C-terminal tail of SMO has arginine-rich clusters that appear to regulate the conformation of the tails in the dimer, maintaining the SMO dimer in an inactive state. In Drosophila, the inhibitory effect of the arginine-rich region is counteracted upon Hh pathway activation by PKA-mediated phosphorylation of adjacent serine residues.  This promotes an open tail conformation that is required for cell surface accumulation and signaling (Zhao et al, 2007; Chen et al, 2010).  These consensus PKA motifs are not conserved in the vertebrate SMO C-terminal tail, and a role for PKA-mediated phosphorylation and direct activation of SMO appears not to hold true in mammalian cells (Zhao et al, 2007; Tuson et al, 2011).   A similar activating phosphorylation of vertebrate SMO may be CK1 or GRK2-dependent (Chen et al, 2011).",
+            "compartmentNames": [
+              "endocytic vesicle membrane"
+            ],
+            "compartmentAccession": [
+              "0030666"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "69598",
+            "stId": "R-HSA-69598",
+            "id": "R-HSA-69598",
+            "name": "Ubiquitination of phosphorylated CDC25A",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "<p>Exposure of various human cell lines to ultraviolet (UV) light leads to rapid appearance of polyubiquitinated CDC25A (PolyUb-CDC25A) (Mailand et al. 2000). Instability of CDC25A during interphase and upon exposure to ionizing radiation (IR) is dependent on the SCF-BTrCP (Skp1:Cullin:F-box) E3 ubiquitin ligase complex (Donzelli et al. 2002, Busino et al. 2003, Jin et al. 2003). CDC25A co-immunoprecipitates (co-IPs) with SCF subunits CUL1 and SKP1 (Donzelli et al. 2002). Association of CDC25A with CUL1 increases upon IR treatment and CDC25A associates only with the active, neddylated form of CUL1 (Jin et al. 2003). CDC25A does not co-IP with SKP2 (Busino et al. 2003) and ectopic expression of a dominant-negative SKP2 mutant does not lead to accumulation of CDC25A (Jin et al. 2003). Of the multiple screened F-box subunits of the SCF complex, only BTRC and FBXW11 were found to interact with CDC25A in vivo (Busino et al. 2003) and in vitro (Jin et al. 2003), and the association increased upon IR treatment (Jin et al. 2003).</p><p>Degradation of CDC25A S124A mutant in interphase cells is substantially delayed, implying that the phosphorylation of CDC25A at S124 is the prerequisite for SCF-BTrCP mediated CDC25A proteolysis (Donzelli et al. 2002). In the study by Jin et al. 2003, phosphorylation of CDC25A at S124 was found to not be required for CDC25A ubiquitination in vitro. A quadruple serine-to-alanine substitution mutant of CDC25A, lacking CHEK1 phosphorylation sites S124, S178, S279, and S293 was found to still be ubiquitinated by SCF-BTrCP, but shorter ubiquitin conjugates were produced compared to wild-type CDC25A (Jin et al. 2003). CHEK1-mediated phosphorylation of CDC25A at S76 however, was found to be required for SCF-BTrCP-mediated ubiquitination of CDC25A (Jin et a. 2003). CDC25A that co-IPs with BTRC and FBXW11 is hyperphosphorylated (Busino et al. 2003). The DSGXXXXS motif in CDC25A, which includes S82 and S88, corresponds to DSGXXS or DSGXXXS phosphodegron motifs frequently seen in SCF-BTrCP substrates, which interact with the beta-propeller of BTRC/FBXW11 (Busino et al. 2003, Jin et al. 2003). Phosphorylation of both serines in this motif is a known requirement for SCF-BTrCP substrate binding and degradation and, accordingly, CDC25A S28A;S88A double mutant does not interact with BTRC or FBXW11 and exhibits a prolonged half-life (Busino et al. 2003). Ubiquitination of CDC25A S82A mutant by SCF-BTrCP is impaired, while CDC25A S88A mutant is ubiquitinated with efficiency similar to that of the wild-type CDC25A (Jin et al. 2003). Neither S82 <span class=\"highlighting\" >nor</span> S88 are CHEK1 phosphorylation sites (Jin et al. 2003). D81 in the CDC25A phosphodegron is required for interaction with a conserved arginine residue in BTRC/FBXW11 (R475 in BTRC, corresponds to R412 in FBXW11) and SCF-BTrCP-mediated ubiquitination of CDC25A (Jin et al. 2003). CDC25A S79A mutant is not ubiquitinated by SCF-BTrCP, and phosphorylation of CDC25A at S76, S79, S82, and S88 is required for efficient binding to and ubiquitination by SCF-BTrCP (Jin et al. 2003). Donzelli et al. 2004 confirmed the requirement for S76 and S82 phosphorylation for CDC25A association with and ubiquitination by the SCF-BTrCP but reported that phosphorylation of CDC25A at S88 was dispensable. While CDC25A S76A mutant could still associate with SCF-BTrCP, it could not be ubiquitinated, leading to a model in which phosphorylated S82 is a docking site for SCF-BTrCP and phosphorylation of S76 is a priming step for S82 phosphorylation (Donzelli et al. 2004). Kinases that phosphorylate CDC25A on S82 and require a priming phosphorylation on S76, leading to ubiquitin-mediated degradation of CDC25A, are NEK11 (Melixetian et al. 2009) and Casein kinases I CK1alpha (CSNK1A1) and CK1epsilon (CSNK1E) (Honaker and Piwnica-Worms 2010, Piao et al. 2011). In the light of all this evidence, products of CDC25A phosphorylation by NEK11 and CK1, phosphorylated on S82, are annotated as substrates of the SCF-BTrCP complex.</p><p>Expression of a dominant-negative BTRC mutant leads to accumulation of phosphorylated CDC25A (Jin et al. 2003). Expression of a CUL1 mutant that interferes with degradation of SCF substrates leads to stabilization of CDC25A (Donzelli et al. 2002). Expression of a dominant-negative mutant of CUL1, which binds to SKP1 but not RBX1, results in accumulation of CDC25A and other SCF-BTrCP substrates both in the absence of DNA damage and upon IR treatment (Jin et al. 2003). Addition of a recombinant BTRC to HeLa cell extracts (Busino et al. 2003) or ectopic overexpression of BTRC in HEK293T cells (Jin et al. 2003) stimulates ubiquitination of the wild-type CDC25A, while ubiquitination of CDC25A S82A;S88A double mutant is impaired (Busino et al. 2003). Knockdown of BTRC and FBXW11 by siRNA leads to accumulation of CDC25A protein without affecting CDC25A mRNA level, and the accumulated CDC25A is hyperphosphorylated if cells are pre-treated with IR (Busino et al. 2003, Jin et al. 2003). BTRC- and FBXW11-depleted cells show radioresistant DNA synthesis phenotype that can be rescued by CDC25A depletion (Busino et al. 2003).</p><p>It was reported that during the normal cell cycle CDC25A is phosphorylated on S88 by the Cyclin A:CDK2 complex (CCNA:CDK2), constituting a negative-feedback loop that limits the duration of CDC25A activity (Ditano et al. 2021).</p><p>Xenopus CDC25A does not have a DSG but a DAG motif at a corresponding site, and both Xenopus DAG and human DSG motifs are embedded in the PEST domain-like sequence (Kanemori et al. 2005). The Xenopus DAG motif is required for Xenopus CHEK1-induced degradation of Xenopus CDC25A (xCDC25A) but PEST domain deletion mutants of xCDC25A can still bind to BTRC, although much less efficiently (Kanemori et al. 2005). An additional DDG motif, conserved between Xenopus (amino acid residues 226 and 231) and human (amino acid residues 215-220) CDC25A, which resembles a doubly phosphorylated DSG motif, with aspartate residues mimicking phosphorylated serines, contributes to binding of xCDC25A to BTRC and to ubiquitin-mediated degradation of xCDC25A (Kanemori et al. 2005).</p>",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Reaction",
+        "entriesCount": 65,
+        "rowCount": 65
+      },
+      {
+        "entries": [
+          {
+            "dbId": "181430",
+            "stId": "R-HSA-181430",
+            "id": "R-HSA-181430",
+            "name": "Norepinephrine Neurotransmitter Release Cycle",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Noradrenalin release cycle consists of reacidification of the empty clathrin sculpted monoamine transport vesicle, loading of dopamine into reacidified clathrin coated monamine transport vesicle, conversion of dopamine into Noradrenalin, docking and priming of the noradrenalin synaptic veiscle and then release of noradrenalin synaptic vesicle. In the peripheral nervous system in the peripheral nervous system noradrenalin is stored in large and small dense vesicles and is realesed  from large vesicles.",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "400042",
+            "stId": "R-HSA-400042",
+            "id": "R-HSA-400042",
+            "name": "Adrenaline,noradrenaline inhibits insulin secretion",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The catecholamines adrenaline (epinephrine) and noradrenaline (norepinephrine) inhibit insulin secretion from pancreatic beta cells. Four effects are seen in the cells:<br>1. Inhibition of exocytosis of secretory granules, the major effect.<br>2. Opening of ATP-sensitive potassium channels (KATP channels) and repolarization of the cell.<br>3. Closing of L-type voltage-dependent calcium channels and inhibition of calcium influx.<br>4. Inhibition of adenylyl cyclase activity.<br>The first event in adrenaline/noradrenaline signaling in beta cells is the binding of adrenaline or noradrenaline to alpha-2 adrenergic receptors, which are G-protein coupled receptors. Binding activates the alpha subunits in heterotrimeric Gi and Go complexes to exchange GDP for GTP, forming the active G alpha:GTP complex. Experiments using specific antibodies against the alpha subunits in mice show that Gi alpha-1, Gi alpha-2, and Go alpha-2 are responsible for adrenergic effects. The exact beta and gamma subunits of the heterotrimeric G-proteins are unknown.<br>After activation by GTP, the heterotrimeric complex dissociates into the G alpha:GTP complex and the beta:gamma complex. The G alpha:GTP complex causes the inhibition of exocytosis by an unknown mechanism that involves protein acylation. This is responsible for most of the observed inhibition of insulin secretion. Additionally, the G alpha:GTP complex activates (opens) KATP channels, allowing the cell to repolarize. The beta:gamma complex inhibits (closes) voltage-dependent calcium channels, reducing the intracellular calcium concentration, and inhibits adenylyl cyclase, reducing the intracellular cAMP concentration.",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "427413",
+            "stId": "R-HSA-427413",
+            "id": "R-HSA-427413",
+            "name": "NoRC negatively regulates rRNA expression",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The Nucleolar Remodeling Complex (NoRC) comprising TIP5 (BAZ2A) and the chromatin remodeller SNF2H (SMARCA5) silences rRNA gene (reviewed in Santoro and Grummt 2001, Grummt 2007, Preuss and Pikaard 2007, Birch and Zommerdijk 2008, McStay and Grummt 2008, Grummt and Langst 2013). The TAM domain of TIP5 (BAZ2A) binds promoter-associated RNA (pRNA) transcribed from the intergenic spacer region of rDNA. The pRNA bound by TIP5 is required to direct the complex to the main promoter of the rRNA gene possibly by triple helix formation between pRNA and the rDNA. The PHD domain of TIP5 binds histone H4 acetylated at lysine-16. Transcription Termination Factor-I (TTF-I) binds to a promoter-proximal terminator (T0 site) in the rDNA and interacts with the TIP5 subunit of NoRC. NoRC also interacts with the SIN3-HDAC complex, HDAC1, HDAC2, DNMT1, and DNMT3B. DNMT3B interacts with a triple helix formed by pRNA and the rDNA. HDAC1, DNMT1, and DNMT3B have been shown to be required for proper DNA methylation of silenced rRNA gene copies, although the catalytic activity of DNMT3B was not required.",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "112310",
+            "stId": "R-HSA-112310",
+            "id": "R-HSA-112310",
+            "name": "Neurotransmitter release cycle",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Neurotransmitter is stored in the synaptic vesicle in the pre-synaptic terminal prior to its release in the synaptic cleft upon depolarization of the pre-synaptic membrane. The release of the neurotransmitter is a multi-step process that is controlled by electrical signals passing through the axons in form of action potential. Neurotransmitters include glutamate, acetylcholine, <span class=\"highlighting\" >nor</span>-epinephrine,  dopamine and seratonin. Each of the neurotransmitter cycle is independently described.",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "917937",
+            "stId": "R-HSA-917937",
+            "id": "R-HSA-917937",
+            "name": "Iron uptake and transport",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The transport of iron between cells is mediated by transferrin. However, iron can also enter and leave cells not only by itself, but also in the form of heme and siderophores. When entering the cell via the main path (by transferrin endocytosis), its goal is not the (still elusive) chelated iron pool in the cytosol <span class=\"highlighting\" >nor</span> the lysosomes but the mitochondria, where heme is synthesized and iron-sulfur clusters are assembled (Kurz et al,2008, Hower et al 2009, Richardson et al 2010).",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "1614635",
+            "stId": "R-HSA-1614635",
+            "id": "R-HSA-1614635",
+            "name": "Sulfur amino acid metabolism",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The main sulfur amino acids are methionine, cysteine, homocysteine and taurine. Of these, the first two are proteinogenic.<br><br>This group of reactions contains all processes that 1) break down sulfur amino acids, 2) interconvert between them, and 3) synthesize them from solved sulfide which comes from sulfate assimilation and reduction. Only plants and microorganisms employ all processes. Humans cannot de novo synthesize any sulfur amino acid, <span class=\"highlighting\" >nor</span> convert cysteine to methionine (Brosnan & Brosnan, 2006).",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "194441",
+            "stId": "R-HSA-194441",
+            "id": "R-HSA-194441",
+            "name": "Metabolism of non-coding RNA",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The term non-coding is commonly employed for RNA that does not encode a protein, but this does not mean that such RNAs do not contain information <span class=\"highlighting\" >nor</span> have function. There is considerable evidence that the majority of mammalian and other complex organism's genomes is transcribed into non-coding RNAs, many of which are alternatively spliced and/or processed into smaller products. Around 98% of all transcriptional output in humans is non-coding RNA. RNA-mediated gene regulation is widespread in higher eukaryotes and complex genetic phenomena like RNA interference are mediated by such RNAs.  These non-coding RNAs are a growing list and include rRNAs, tRNAs, snRNAs, snoRNAs siRNAs, 7SL RNA, 7SK RNA, the RNA component of RNase P RNA, the RNA component of RNase MRP, and the RNA component of telomerase.",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "168276",
+            "stId": "R-HSA-168276",
+            "id": "R-HSA-168276",
+            "name": "NS1 Mediated Effects on Host Pathways",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Viral NS1 protein is a nuclear, dimeric protein that is highly expressed in infected cells and has dsRNA-binding activity. The RNA-binding domain lies within the N-terminal portion of the protein. The NS1 RNA-binding domain forms a symmetric homodimer with a six-helical fold. Mutational analysis has demonstrated that dimer formation is crucial for RNA-binding. The basic residues are believed to make contact with the phosphate backbone of the RNA which is consistent with an observed lack of sequence specificity. Neither NS1 <span class=\"highlighting\" >nor</span> its bound RNA undergo any significant structural changes upon binding. The NS1 dimer spans the minor groove of canonical A-form dsRNA. The non-RNA binding portion of NS1 has been termed the effector domain and includes binding sites for host cell poly (A)-binding protein II (PABII) and the 30kDa subunit of cleavage and polyadenylation specificity factor (CPSF).",
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": true
+          },
+          {
+            "dbId": "9933947",
+            "stId": "R-HSA-9933947",
+            "id": "R-HSA-9933947",
+            "name": "Formation of the non-canonical BAF (ncBAF) complex",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "A non-canonical form of the BAF complex (ncBAF) was identified in mammalian cells by gradient sedimentation and by IP-mass spectrometry studies against SMARCA4 or BRD9  (Alpsoy and Dykhuizen, 2018; Gatchalian et al, 2018; Mashtalir et al, 2018; Mashtalir et al, 2020; Michel et al, 2018; reviewed in Innis and Cabot, 2020). Unlike cBAF and pBAF, ncBAF does not contain SMARCE1 or SMARCB1, <span class=\"highlighting\" >nor</span> does it contain ARID1A/ARID1B, ARID2 or any BAF45/DPF family member; ncBAF is characterized by inclusion of complex-specific subunits BIRCA or BICRAL (also known as GLTSCR1 and GLTSCR1L, respectively) and BRD9 (Alpsoy and Dykhuizen, 2018; Gatchalian et al, 2018; Mashtalir et al, 2018; Mashtalir et al, 2020; Michel et al, 2018). ncBAF localizes to CTCF binding sites and plays a role in prostate cancer, synovial sarcomas, some leukemias and and rhabdoid tumors (Michel et al, 2018; Alpsoy and Dykhuizen, 2018; Hohmann et al, 2015; reviewed in Innis and Cabot, 2020). ",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "9013424",
+            "stId": "R-HSA-9013424",
+            "id": "R-HSA-9013424",
+            "name": "RHOV GTPase cycle",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "RHOV (also known as Chp) is an atypical RHO GTPase that is thought to be constitutively active due to its high intrinsic guanine nucleotide exchange activity. No guanine nucleotide exchange factors (GEFs) <span class=\"highlighting\" >nor</span> GTPase activator proteins (GAPs) that act on RHOV have been identified. RHOV is expressed at very low levels. The expression of RHOV is detected during embryonic development in fish (Tay et al. 2010), frog (Guémar et al. 2007) and chicken (Notarnicola et al. 2008). RHOV is involved in neural crest formation, where its expression is induced downstream of WNT signaling. RHOV is thought to regulate cell adhesion, as its zebrafish orthologue is required for proper localization of E-cadherin and beta-catenin at adherens junctions. RHOV activates JNK and induces apoptosis in rat pheochromocytoma cell line PC12 (Shepelev et al 2011) and in macrophages (Song et al. 2015).<br><br>RHOV gene overexpression is a molecular marker of human lung adenocarcinoma (Shepelev and Korobko 2013, Shukla et al. 2017, Ma et al. 2020, Zhang et al. 2020), where RHOV is likely to act as an oncogene (Chen et al. 2021).<br><br>For review, please refer to Faure and Fort 2015, and Hodge and Ridley 2020.",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "73843",
+            "stId": "R-HSA-73843",
+            "id": "R-HSA-73843",
+            "name": "5-Phosphoribose 1-diphosphate biosynthesis",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "5-Phospho-alpha-D-ribose 1-diphosphate (PRPP) is a key intermediate in both the de novo and salvage pathways of purine and pyrimidine synthesis.  PRPP and the enzymatic activity responsible for its synthesis were first described by Kornberg et al. (1955). The enzyme, phosphoribosyl pyrophosphate synthetase 1, has been purified from human erythrocytes and characterized biochemically. The purified enzyme readily forms multimers; its smallest active form appears to be a dimer and for simplicity it is annotated as a dimer here. It specifically catalyzes the transfer of pyrophosphate from ATP or dATP to D-ribose 5-phosphate, and has an absolute requirement for Mg++ and orthophosphate (Fox and Kelley 1971; Roth et al. 1974). The significance of the reaction with dATP in vivo is unclear, as the concentration of cytosolic dATP is normally much lower than that of ATP. The importance of this enzyme for purine synthesis in vivo has been established by demonstrating excess phosphoribosyl pyrophosphate synthetase activity, correlated with elevated enzyme levels or altered enzyme properties, in individuals whose rates of uric acid production are constitutively abnormally high (Becker and Kim 1987; Roessler et al. 1993).<P>Molecular cloning studies have revealed the existence of two additional genes that encode phosphoribosyl pyrophosphate synthetase-like proteins, one widely expressed (phosphoribosyl pyrophosphate synthetase 2) and one whose expression appears to be confined to the testis (phosphoribosyl pyrophosphate synthetase 1-like 1) (Taira et al. 1989; 1991). Neither of these proteins has been purified and characterized enzymatically, <span class=\"highlighting\" >nor</span> have variations in the abundance or sequence of either protein been associated with alterations in human nucleotide metabolism (Roessler et al. 1993; Becker et al. 1996), so their dimerization and ability to catalyze the synthesis of PRPP from D-ribose 5-phosphate are inferred here on the basis of their predicted amino acid sequence similarity to phosphoribosyl pyrophosphate synthetase 1.",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "9616334",
+            "stId": "R-HSA-9616334",
+            "id": "R-HSA-9616334",
+            "name": "Defective Base Excision Repair Associated with NEIL1",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "NEIL1 is an enzyme with dual DNA glycosylase and beta/delta lyase activity involved in base excision repair pathway (BER), the primary repair pathway for oxidative DNA damage. NEIL1 can detect and remove DNA damage resulting from oxidation of adenine, guanine and thymine, in the form of 4,6-diamino-5-formamidopyrimidine (FapyA), 2,6-diamino-4-hydroxy-5-formamidopyrimidine (FapyG), and thymine glycol (Tg), respectively. NEIL1 can also detect and remove dihydrouracil (DHU), which results from deamination of cytosine. Several low frequency NEIL1 polymorphisms, present in about 1% of general population in the United States have been reported. Different polymorphisms have different effects on NEIL1 function, and it was suggested that NEIL1 polymorphisms and NEIL1 deficiency or haploinsuficiency may be involved in predisposition to cancer and in metabolic syndrome (Roy et al. 2007, Vartanian et al. 2006, Sampath et al. 2011, Prakash et al. 2014). One polymorphism, NEIL1 G83D, is associated with primary sclerosing cholangitis and cholangiocarcinoma (Forsbring et al. 2009). NEIL1 G83D variant exhibits impaired DNA glycosylase activity towards different damaged DNA bases (Roy et al. 2007, Prakash et al. 2014) and induces genomic instability (Galick et al. 2017).<br>NEIL1 E28del, an in frame deletion variant of NEIL1 reported in gastric (stomach) cancer, where glutamate at position 28 is deleted, does not cleave Tg from damaged DNA (Shinmura et al. 2004).<br>NEIL1 Q282TER, a NEIL1 variant which lacks the putative nuclear localization signal (NLS), localizes to the cytosol and is therefore not able to access damaged DNA substrates, but its involvement in cancer is uncertain (Shinmura et al. 2015).<br>Reduced expression of NEIL1 and NEIL2 genes, accompanied with increased NEIL3 gene expression was detected in various cancers. NEIL1 gene silencing by promoter hypermethylation may be one of the underlying mechanisms for reduced NEIL1 expression in cancer (Shinmura et al. 2016).<br>Infection with the Hepatitis C virus (HCV) leads to decreased NEIL1 expression in liver cells, through an unknown mechanism (Pal et al. 2010).<br>Mice that are double knockout for Neil1 and Nthl1 genes accumulate DNA damage in the form of FapyA and FapyG and are more prone to development of lung adenocarcinoma than single Neil1 or Nthl1 gene knockouts (Chan et al. 2009). Another study reported that Neil1 knockout mice did not show a predisposition to tumour formation, and neither did double knockouts of Neil1 and Neil2, <span class=\"highlighting\" >nor</span> triple knockouts of Neil1, Neil2 and Neil3. Neil1 knockout mice are obese, consistent with the metabolic syndrome, but double knockouts of Neil1 and Neil2 do not display obesity (Rolseth et al. 2017).<br>",
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": true
+          },
+          {
+            "dbId": "9033807",
+            "stId": "R-HSA-9033807",
+            "id": "R-HSA-9033807",
+            "name": "ABO blood group biosynthesis",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Perhaps the most important and widely studied blood group is the ABO blood group. It consists of antigens found on the outer surface of red cells and corresponding antibodies in plasma. The majority of the world's population (~80%) are 'secretors' which means that the antigens present in their blood will also be found in other body fluids such as saliva. An individual can be a Secretor (Se) or a non-secretor (se) and this is completely independent of whether the individual is of blood type A, B, AB, or O. From a very early age, the immune system develops antibodies against whichever ABO blood group antigens are not found on the individual's RBCs. Thus, a blood group A individual will have anti-B antibodies and a blood group B individual will have anti-A antibodies. Individuals with the most common blood group, O,  will have both anti-A and anti-B in their plasma. Blood group AB is the least common, and these individuals will have neither anti-A <span class=\"highlighting\" >nor</span> anti-B in their plasma.<br><br>The primary structure of these antigens is an oligosaccharide precursor sequence on to which one or more sugars are attached at specific locations. The blood group oligosaccharide antigens A, B and H are produced by enzymes expressed by these genes and form the basis of the ABO 'blood type' phenotypes. A and B antigens were originally identified on red blood cells (RBCs) but later identified on other cell types and in bodily secretions. The ABO blood group system is important in blood transfusion, cell/tissue/organ transplantation and forensic evidence at crime scenes.<br><br>The H antigen is formed with the addition of a fucose sugar onto one of two precursor oligosaccharide sequences (Type 1 chains are Gal β1,3 GlcNAc β1,3 Gal R and Type 2 chains are Gal β1,4 GlcNAc β1,3 Gal R; where R is a glycoprotein (Type 1) or glycosphingolipid (Type 2). Type 2 chains are only found on RBCs, epithelial cells and endothelial cells. The <i>H</i> gene expressed in hematopoietic cells produces α-1,2-fucosyltransferase 1 (FUT1) which adds a fucose to Type 2 chains to form the H antigen in non-secretors. Type 1 chains are found in secretors. The <i>Se</i> gene expressed in secretory glands produces α-1,2-fucosyltransferase 2 (FUT2) which adds a fucose to Type 1 chains to form the H antigen in secretors.<br><br>The H antigen is abundant in individuals with blood group O and is the essential precursor for the production of A and B antigens. A and B antigens are formed by the action of glycosyltransferases encoded by functional alleles at the ABO genetic locus. The co dominant A allele encodes A transferase, which transfers an N acetylgalactosamine (GalNAc) sugar to the H antigen forming the A antigen. Similarly, the co dominant B allele encodes B transferase, which transfers a galactose (Gal) sugar to the H antigen forming the B antigen. Individuals who have both A and B alleles form the AB antigen. Individuals who are homozygous for the recessive O allele express the H antigen but do not form A or B antigens as they lack both the glycosyltransferase enzymes for their formation. Mutant alleles of the corresponding FUT1 or FUT2 genes result in either a H– phenotype (Bombay phenotype, Oh) or a weak H phenotype (para Bombay) where the affected individual cannot form H, A or B antigens (Kaneko et al. 1997, Koda et al. 1997). The biosyntheses of the A, B and H antigens are described in this section (Ewald & Sumner 2016, Scharberg et al. 2016).<br>",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "83936",
+            "stId": "R-HSA-83936",
+            "id": "R-HSA-83936",
+            "name": "Transport of nucleosides and free purine and pyrimidine bases across the plasma membrane",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Two families of transport proteins mediate the movement of nucleosides and free purine and pyrimidine bases across the plasma membrane.  Equilibrative nucleoside transporters allow the movement of these molecules along concentration gradients into or out of cells (Baldwin et al. 2003); concentrative nucleoside transporters actively transport nucleosides into cells by coupling their transport to the inward movement of sodium ions (Gray et al. 2003).<P>Of the four human equilibrative nucleoside transporters, two are well characterized.  SLC29A1 (solute carrier family 29 (nucleoside transporters), member 1) mediates the transport of nucleosides across the plasma membrane.  SLC29A2 (solute carrier family 29 (nucleoside transporters), member 2) mediates the transport of both nucleosides and free bases.  Transporter specificities were determined by expressing cloned human genes in Xenopus oocytes or in mammalian cultured cell lines whose own nucleotide transporters had been disrupted by mutation.  These studies establish that the transport processes are specific and saturable, and that the multiple nucleotides and bases compete for a single binding site on each transporter.  Some features of  SLC29A2 specificity are complex.  For example, in the Xenopus oocyte system, radiolabeled uracil and adenine are taken up, and an excess of either molecule inhibits uptake of radiolabeled hypoxanthine, while in the cultured mammalian cell system, neither adenine <span class=\"highlighting\" >nor</span> uracil can inhibit uptake of radiolabeled uridine.  If these results reflect ENT2 function in vivo, they indicate that the net movement of a nucleoside or base across the cell membrane is determined not only by its own concentrations in the extracellular space and the cytosol, but also by the concentrations of the other nucleosides and bases competing for access to the transporter.<P>The human genome encodes three concentrative transporters, SLC28A1, 2, and 3 (solute carrier family 28 (sodium-coupled nucleoside transporter), member 1, 2, and 3).  All three genes have been cloned, and expression of the human proteins in Xenopus oocytes has allowed their transport properties to be determined.  SLC28A1 mediates the uptake of pyrimidine nucleosides and adenosine (Ritzel et al. 1997); SLC28A2 the uptake of purine nucleosides and uridine (Wang et al. 1997); and SLC28A3 the uptake of purine and pyrimidine nucleosides (Ritzel et al. 2001).  Amino acid sequence motifs that determine the specificities of these transporters have been identified in studies of chimeric and mutant proteins (Loewen et al. 1999).  SLC28A3 protein co-transports two sodium ions per nucleoside; SLC28A1 and 2 transport one sodium per nucleoside (Ritzel et al. 2001).<P>Physiological roles for nucleoside and base transport include provision of nucleosides to cells with little capacity to synthesize these molecules de novo, and regulation of extracellular levels of adenosine, which is released from muscle during intense exercise and has signaling properties.  In kidney and intestinal epithelia, the combination of apically localized CNT transporters and basolaterally localized ENT transporters provides a mechanism for net transport of nucleosides (Mangravite et al. 2003).  These transporters also mediate the uptake of nucleoside analogs used clinically as anti-viral and anti-tumor drugs.<P>Orthologs of human concentrative and equilibrative transporter proteins have been identified in many eukaryotes, but functional studies of transporters even from organisms closely related to humans (e.g. rat, Gerstin et al. 2002) have revealed differences in substrate specificities.  Prediction of drug uptake and other functions of these molecules by human - model organism orthology is thus risky.",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "9851695",
+            "stId": "R-HSA-9851695",
+            "id": "R-HSA-9851695",
+            "name": "Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "During adipogenesis, the KMT2D (MLL4) complex preferentially localizes to active enhancers, marked by the presence of mono- or dimethylated histone H3 lysine-4 (H3K4me1/2, residue K4 corresponds to residue K5 in nascent histone H3), acetylated H3 lysine-27 (H3K27ac), and the presence of RNA Pol II. KMT2D localizes to these active enhancers together with the adipogenic transcription factors CEBPB, CEBPA, and PPARG, and is especially enriched at active enhancers that are co-occupied by CEBP and PPARG (Lee et al. 2013). Single Kmt2c (Mll3) knockout in mouse brown preadipocytes led to a modest decrease of H3K4me1, while double Kmt2c;Kmt2d (Mll4) knockout led to a global decrease of H3K4me1/2 (Lee et al. 2013). Most MLL4-binding sites are marked by both H3K4me1 and H3K4me2 during adipogenesis (Lee et al. 2013). Double knockout of Kmt2c and Kmt2d in differentiating mouse adipocytes prevented increase in H3K4me1/2, H3K27ac, Mediator complex and RNA Pol II on adipogenic enhancers, specifically on Cebpa-positive and Pparg-positive gene loci (Lee et al. 2013). KMT2D-dependent deposition of H3K4me1/2 marks was also detected on some adipogenic promoters, but was less pronounced than on adipogenic enhancers (Lee et al. 2013). Deletion of Kmt2d significantly decreased expression of genes associated with Kmt2d-positive adipogenic enhancers (Lee et al. 2013). The expression of KMT2C, the catalytic subunit of the MLL3 complex, is upregulated during brown adipocyte differentiation (Son et al. 2016).<br><br>Transgenic mice that express catalytically inactive form of Kmt2c (Lee, Saha et al. 2008; Lee, Lee et al. 2008) or that have a heterozygous loss of Kmt2d (Kim et al. 2016) are resistant to fatty liver formation induced by high-fat diet. Expression of a large portion of high-fat diet induced genes in mouse liver requires Kmt2d (Kim et al. 2016). Among the defined transcription factors that promote high-fat diet-induced hepatic steatosis (ChREBP, SREBP1c, LXRs, and PPARG), ChREBP and SREBP1c do not interact with KMT2C/D (Kim et al. 2016).<br><br>Gomisin N, a lignan isolated from magnolia-vine (Schisandra chinensis) was shown to inhibit, without cytotoxic effects, differentiation of mouse 3T3-L1 preadipocytes by inhibiting mitotic clonal expansion during early adipogenesis (Jang et al. 2017). Gomisin N treatment reduces KMT2D but not KMT2C mRNA levels, and also reduces the mRNA level of adipogenic transcription factors CEBPB, CEBPA, and PPARG, as well as their targets FABP4 (aP2) and FASN (FAS), inhibiting lipid accumulation and formation of lipid droplets in 3T3-L1 preadipocytes (Jang et al. 2017). In vivo, Gomisin N treatment in high-fat diet–fed mice reduced body weight and epididymal adipose tissue mass, and inhibited adipocyte enlargement. Moreover, in adipose tissue of high-fat diet–fed mice, Gomisin N alleviated hepatic steatosis and improved overall metabolic parameters (Jang et al. 2017).<br><br>The epigenomic reader BRD4, essential for both white and brown adipose tissue development but dispensable for adipose tissue maintenance, is enriched on active enhancers during the initial stages of adipogenesis and on promoters that associate with enhancers at terminal stages of adipogenesis (Lee et al. 2017). More than 90% of Brd4 genomic binding sites lose Brd4 in mouse preadipocytes that are double knockout for Kmt2c and Kmt2d (Lee et al. 2017). The majority of Brd4-bound enhancers are co-occupied by Kmt2d, Ep300 (p300), Cebpa or Cebpb, and Pparg (Lee et al. 2017). Brd4 knockout does not affect binding of Cebpb and Kmt2d to adipogenesis target genes <span class=\"highlighting\" >nor</span> does it affect deposition of activating epigenetic marks, H3K4me1 and H3K27ac, at these genes, but it reduces binding of transcriptional machinery (e.g. Med1, Tbp, RNA Pol II, Cdk9) and eRNA (enhancer RNA) production (Lee et al. 2017). Brd2 and Brd3 may be able to partially compensate for the loss of Brd4 (Lee et al. 2017). Inhibition of Brd proteins by synthetic inhibitor JQ1 inhibits expression of Pparg targets Cepba, Fabp4 and Adipoq induced by rosiglitazone, a synthetic Pparg agonist (Lee et al. 2017). Brd4 was shown to physically associate with Cebpb (Lee et al. 2017). Conditional knockout mice in which Brd4 gene is deleted in progenitor cells of brown adipose tissue and muscle lineages die immediately after birth because of breathing impairment, exhibiting severe reduction in muscle mass and brown adipose tissue (Lee et al. 2017).<br><br>Based on mouse studies, at the onset of white and brown adipogenesis the accessory subunit of MLL3 and MLL4 complexes, PAGR1 (also known as PA1) is needed for induction of CEBPB and CEBPD transcription factors (Lee et al. 2020). Based on a study in immortalized mouse brown adipocytes, PAGR1 is recruited to the CEBPB gene promoter by activated CREB1, which is phosphorylated at serine residue S133 (p-S133-CREB1) (Lee et al. 2020). Based on a study in mouse white preadipocyte cell line 3T3-L1, PAGR1 is recruited to CEBPD gene promoter by ligand-activated glucocorticoid receptor (GR) (Lee et al. 2020).<br><br>Based on a study conducted using the mouse 3T3-L1 white preadipocyte cell line as a model system, dehydroleucodine, a sesquiterpene lactone isolated from Artemisia douglasiana (California mugwort) halts mitotic clonal expansion at the initiation of white adipogenesis (Abood et al. 2017). Dehydroleucodine decreases the phosphorylation of ERKs and AKT, as well as levels of CCNA, CCND, CDK2, and CDK4, while increasing the level of p27 (CDKN1B), resulting in G0/G1 cell cycle arrest of mouse white preadipocytes (Abood et al. 2017). Dehydroleucodine also downregulates JMJD2B and KMT2D, leading to downregulation of CEBPB and PPARG, respectively (Abood et al. 2017).<br><br>Expression of the histone 3 mutant H3.3 K4M in mouse brown preadipocytes impairs adipose tissue development, but when H3.3 K4M is expressed in already differentiated mouse brown adipocytes, the maintenance and thermogenic function of brown adipose tissue are not affected (Jang et al. 2019). ",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Pathway",
+        "entriesCount": 15,
+        "rowCount": 15
+      },
+      {
+        "entries": [
+          {
+            "dbId": "73683",
+            "stId": "R-HSA-73683",
+            "id": "R-HSA-73683",
+            "name": "UBTF",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "UBTF",
+            "referenceIdentifier": "P17480",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P17480",
+            "disease": false
+          },
+          {
+            "dbId": "8938004",
+            "stId": "R-HSA-8938004",
+            "id": "R-HSA-8938004",
+            "name": "NR4A3",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "NR4A3",
+            "referenceIdentifier": "Q92570",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q92570",
+            "disease": false
+          },
+          {
+            "dbId": "76039",
+            "stId": "R-HSA-76039",
+            "id": "R-HSA-76039",
+            "name": "p-UBTF",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "UBTF",
+            "referenceIdentifier": "P17480",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P17480",
+            "disease": false
+          }
+        ],
+        "typeName": "Protein",
+        "entriesCount": 3,
+        "rowCount": 3
+      },
+      {
+        "entries": [
+          {
+            "dbId": "013089",
+            "stId": "R-ICO-013089",
+            "id": "R-ICO-013089",
+            "name": "NoRC",
+            "type": "Icon",
+            "exactType": "Icon",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "An ISWI complex that contains an ATPase subunit of the ISWI family (specifically SNF2H in mammals, which contain two ISWI homologs) and a Tip5 homolog. In mammals, NoRC is involved in regulation of transcription from RNAP I and RNA polymerase III promoters",
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "iconName": "NoRC",
+            "iconCategories": [
+              "protein"
+            ],
+            "iconCuratorName": "Bruce May",
+            "iconCuratorOrcidId": "0000-0001-5193-0855",
+            "iconDesignerName": "Cristoffer Sevilla",
+            "iconDesignerUrl": "https://graphsolutions.co.uk",
+            "iconReferences": [
+              "0090536",
+              "GO:0090536"
+            ],
+            "iconPhysicalEntities": [
+              {
+                "stId": "R-HSA-427320",
+                "type": "ReferenceGeneProduct",
+                "name": "BAZ2A",
+                "compartments": "nucleoplasm",
+                "displayName": "BAZ2A [nucleoplasm]"
+              },
+              {
+                "stId": "uniprot:Q9UIF9",
+                "type": "ReferenceGeneProduct",
+                "name": "BAZ2A",
+                "compartments": "null",
+                "displayName": "BAZ2A [null]"
+              },
+              {
+                "stId": "R-HSA-417140",
+                "type": "ReferenceGeneProduct",
+                "name": "SMARCA5",
+                "compartments": "nucleoplasm",
+                "displayName": "SMARCA5 [nucleoplasm]"
+              },
+              {
+                "stId": "uniprot:O60264",
+                "type": "ReferenceGeneProduct",
+                "name": "SMARCA5",
+                "compartments": "null",
+                "displayName": "SMARCA5 [null]"
+              }
+            ],
+            "iconEhlds": [
+              "R-HSA-5250941"
+            ],
+            "icon": true
+          }
+        ],
+        "typeName": "Icon",
+        "entriesCount": 1,
+        "rowCount": 1
+      }
+    ],
+    "rowCount": 89,
+    "numberOfGroups": 5,
+    "numberOfMatches": 89
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28"
+  },
+  "results": [
+    {
+      "term": "DRUG ABUSE",
+      "count": 12939
+    },
+    {
+      "term": "DRUG INEFFECTIVE",
+      "count": 10478
+    },
+    {
+      "term": "PAIN",
+      "count": 10025
+    },
+    {
+      "term": "OVERDOSE",
+      "count": 9057
+    },
+    {
+      "term": "DEATH",
+      "count": 8299
+    },
+    {
+      "term": "TOXICITY TO VARIOUS AGENTS",
+      "count": 8116
+    },
+    {
+      "term": "NAUSEA",
+      "count": 7234
+    },
+    {
+      "term": "DRUG DEPENDENCE",
+      "count": 6702
+    },
+    {
+      "term": "VOMITING",
+      "count": 5175
+    },
+    {
+      "term": "FATIGUE",
+      "count": 4553
+    },
+    {
+      "term": "DEPENDENCE",
+      "count": 4462
+    },
+    {
+      "term": "PRODUCT ADHESION ISSUE",
+      "count": 4290
+    },
+    {
+      "term": "DRUG WITHDRAWAL SYNDROME",
+      "count": 4208
+    },
+    {
+      "term": "OFF LABEL USE",
+      "count": 4192
+    },
+    {
+      "term": "DYSPNOEA",
+      "count": 4128
+    },
+    {
+      "term": "HYPOTENSION",
+      "count": 3897
+    },
+    {
+      "term": "DIARRHOEA",
+      "count": 3851
+    },
+    {
+      "term": "PRODUCT QUALITY ISSUE",
+      "count": 3671
+    },
+    {
+      "term": "DRUG INTERACTION",
+      "count": 3565
+    },
+    {
+      "term": "CARDIAC ARREST",
+      "count": 3453
+    },
+    {
+      "term": "WRONG TECHNIQUE IN DRUG USAGE PROCESS",
+      "count": 3368
+    },
+    {
+      "term": "ANXIETY",
+      "count": 3237
+    },
+    {
+      "term": "SOMNOLENCE",
+      "count": 3163
+    },
+    {
+      "term": "EMOTIONAL DISTRESS",
+      "count": 3148
+    },
+    {
+      "term": "MALAISE",
+      "count": 3036
+    },
+    {
+      "term": "HEADACHE",
+      "count": 3006
+    },
+    {
+      "term": "PYREXIA",
+      "count": 2957
+    },
+    {
+      "term": "DIZZINESS",
+      "count": 2939
+    },
+    {
+      "term": "PNEUMONIA",
+      "count": 2834
+    },
+    {
+      "term": "ASTHENIA",
+      "count": 2824
+    },
+    {
+      "term": "FALL",
+      "count": 2678
+    },
+    {
+      "term": "CONSTIPATION",
+      "count": 2670
+    },
+    {
+      "term": "HYPERHIDROSIS",
+      "count": 2555
+    },
+    {
+      "term": "WEIGHT DECREASED",
+      "count": 2526
+    },
+    {
+      "term": "WITHDRAWAL SYNDROME",
+      "count": 2491
+    },
+    {
+      "term": "BACK PAIN",
+      "count": 2454
+    },
+    {
+      "term": "DEPRESSION",
+      "count": 2423
+    },
+    {
+      "term": "CONFUSIONAL STATE",
+      "count": 2377
+    },
+    {
+      "term": "INSOMNIA",
+      "count": 2354
+    },
+    {
+      "term": "ABDOMINAL PAIN",
+      "count": 2261
+    },
+    {
+      "term": "WRONG TECHNIQUE IN PRODUCT USAGE PROCESS",
+      "count": 2230
+    },
+    {
+      "term": "RESPIRATORY ARREST",
+      "count": 2194
+    },
+    {
+      "term": "CARDIO-RESPIRATORY ARREST",
+      "count": 2161
+    },
+    {
+      "term": "RENAL FAILURE",
+      "count": 2155
+    },
+    {
+      "term": "ANAEMIA",
+      "count": 2120
+    },
+    {
+      "term": "ACUTE KIDNEY INJURY",
+      "count": 2043
+    },
+    {
+      "term": "ARTHRALGIA",
+      "count": 2030
+    },
+    {
+      "term": "DRUG EFFECT DECREASED",
+      "count": 1983
+    },
+    {
+      "term": "DECREASED APPETITE",
+      "count": 1951
+    },
+    {
+      "term": "HYPERTENSION",
+      "count": 1916
+    },
+    {
+      "term": "DRUG HYPERSENSITIVITY",
+      "count": 1892
+    },
+    {
+      "term": "RASH",
+      "count": 1889
+    },
+    {
+      "term": "CONDITION AGGRAVATED",
+      "count": 1868
+    },
+    {
+      "term": "LOSS OF CONSCIOUSNESS",
+      "count": 1828
+    },
+    {
+      "term": "FEELING ABNORMAL",
+      "count": 1791
+    },
+    {
+      "term": "PAIN IN EXTREMITY",
+      "count": 1737
+    },
+    {
+      "term": "COMPLETED SUICIDE",
+      "count": 1715
+    },
+    {
+      "term": "SEROTONIN SYNDROME",
+      "count": 1663
+    },
+    {
+      "term": "TREMOR",
+      "count": 1624
+    },
+    {
+      "term": "GENERAL PHYSICAL HEALTH DETERIORATION",
+      "count": 1622
+    },
+    {
+      "term": "RESPIRATORY FAILURE",
+      "count": 1612
+    },
+    {
+      "term": "PRURITUS",
+      "count": 1611
+    },
+    {
+      "term": "DEHYDRATION",
+      "count": 1597
+    },
+    {
+      "term": "TACHYCARDIA",
+      "count": 1570
+    },
+    {
+      "term": "ANAPHYLACTIC REACTION",
+      "count": 1553
+    },
+    {
+      "term": "SEPSIS",
+      "count": 1531
+    },
+    {
+      "term": "BRADYCARDIA",
+      "count": 1515
+    },
+    {
+      "term": "GAIT DISTURBANCE",
+      "count": 1512
+    },
+    {
+      "term": "ILL-DEFINED DISORDER",
+      "count": 1475
+    },
+    {
+      "term": "CHEST PAIN",
+      "count": 1411
+    },
+    {
+      "term": "UNRESPONSIVE TO STIMULI",
+      "count": 1403
+    },
+    {
+      "term": "FOETAL EXPOSURE DURING PREGNANCY",
+      "count": 1402
+    },
+    {
+      "term": "INJURY",
+      "count": 1345
+    },
+    {
+      "term": "RESPIRATORY DEPRESSION",
+      "count": 1319
+    },
+    {
+      "term": "DRUG DIVERSION",
+      "count": 1315
+    },
+    {
+      "term": "AGITATION",
+      "count": 1309
+    },
+    {
+      "term": "ACCIDENTAL OVERDOSE",
+      "count": 1307
+    },
+    {
+      "term": "OXYGEN SATURATION DECREASED",
+      "count": 1299
+    },
+    {
+      "term": "UNEVALUABLE EVENT",
+      "count": 1267
+    },
+    {
+      "term": "URINARY TRACT INFECTION",
+      "count": 1261
+    },
+    {
+      "term": "MUSCLE SPASMS",
+      "count": 1240
+    },
+    {
+      "term": "DEPRESSED LEVEL OF CONSCIOUSNESS",
+      "count": 1233
+    },
+    {
+      "term": "RENAL IMPAIRMENT",
+      "count": 1222
+    },
+    {
+      "term": "INAPPROPRIATE SCHEDULE OF DRUG ADMINISTRATION",
+      "count": 1165
+    },
+    {
+      "term": "MALIGNANT NEOPLASM PROGRESSION",
+      "count": 1145
+    },
+    {
+      "term": "ABDOMINAL PAIN UPPER",
+      "count": 1131
+    },
+    {
+      "term": "ERYTHEMA",
+      "count": 1130
+    },
+    {
+      "term": "CHILLS",
+      "count": 1123
+    },
+    {
+      "term": "HYPOXIA",
+      "count": 1119
+    },
+    {
+      "term": "MATERNAL EXPOSURE DURING PREGNANCY",
+      "count": 1098
+    },
+    {
+      "term": "INTENTIONAL PRODUCT MISUSE",
+      "count": 1093
+    },
+    {
+      "term": "THROMBOCYTOPENIA",
+      "count": 1088
+    },
+    {
+      "term": "PRODUCT USE IN UNAPPROVED INDICATION",
+      "count": 1086
+    },
+    {
+      "term": "OEDEMA PERIPHERAL",
+      "count": 1078
+    },
+    {
+      "term": "BLOOD PRESSURE INCREASED",
+      "count": 1077
+    },
+    {
+      "term": "INADEQUATE ANALGESIA",
+      "count": 1065
+    },
+    {
+      "term": "PULMONARY OEDEMA",
+      "count": 1065
+    },
+    {
+      "term": "DELIRIUM",
+      "count": 1041
+    },
+    {
+      "term": "DRUG DOSE OMISSION",
+      "count": 1040
+    },
+    {
+      "term": "HYPOAESTHESIA",
+      "count": 1040
+    }
+  ]
+}

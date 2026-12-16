@@ -1,0 +1,3 @@
+﻿drug,matched,error,selection
+buprenorphine,0,No exact full InChIKey match; name-only assay join withheld.,"first eight indexed Ki (=, nM); target filter; not exhaustive"
+fentanyl,8,,"first eight indexed Ki (=, nM); target filter; not exhaustive"

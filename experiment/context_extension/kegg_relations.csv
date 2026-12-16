@@ -1,0 +1,4 @@
+pathway,from_entry,to_entry,from_genes,to_genes,type,subtypes,limit
+hsa05032,78,167,hsa:4988,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,PPrel,activation,"grouped map relation, not a measured pairwise edge"
+hsa05032,95,280,hsa:4988,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,PPrel,activation,"grouped map relation, not a measured pairwise edge"
+hsa05032,379,95,hsa:156 hsa:157 hsa:2868 hsa:2869 hsa:2870,hsa:4988,PPrel,activation;phosphorylation,"grouped map relation, not a measured pairwise edge"

@@ -1,0 +1,22 @@
+{
+  "1": {
+    "file": "equations/eq1.xml",
+    "text": "Relative drop in breathing (%) = (Baseline − Lowest breathing) / Baseline × 100"
+  },
+  "2": {
+    "file": "equations/eq2.xml",
+    "text": "Difference (percentage points) = Relative drop on the placebo-pretreatment day − Relative drop on the buprenorphine day"
+  },
+  "3": {
+    "file": "equations/eq3.xml",
+    "text": "Adjusted p = Original p × (Number of comparisons − Rank + 1)"
+  },
+  "4": {
+    "file": "equations/eq4.xml",
+    "text": "Example (opioid-tolerant patients, relative drop): 0.0002438 × (6 − 1 + 1) = 0.0015"
+  },
+  "5": {
+    "file": "equations/eq5.xml",
+    "text": "Exposure ratio = (Exposure area on the day buprenorphine came first) / (Exposure area on the day placebo came first)"
+  }
+}

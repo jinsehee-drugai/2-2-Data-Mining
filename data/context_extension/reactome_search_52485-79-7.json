@@ -1,0 +1,859 @@
+{
+  "retrieved_utc": "2026-11-15T10:04:30.638240+00:00",
+  "url": "https://reactome.org/ContentService/search/query?query=52485-79-7&species=Homo+sapiens&cluster=true&rows=100",
+  "status": 200,
+  "body": {
+    "results": [
+      {
+        "entries": [
+          {
+            "dbId": "9017006",
+            "stId": "R-HSA-9017006",
+            "id": "R-HSA-9017006",
+            "name": "DEFB130A(1-<span class=\"highlighting\" >79</span>)",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "DEFB130A",
+            "referenceIdentifier": "P0DP74",
+            "compartmentNames": [
+              "Golgi lumen"
+            ],
+            "compartmentAccession": [
+              "0005796"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P0DP74",
+            "disease": false
+          },
+          {
+            "dbId": "9017009",
+            "stId": "R-HSA-9017009",
+            "id": "R-HSA-9017009",
+            "name": "DEFB130B(1-<span class=\"highlighting\" >79</span>)",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "DEFB130B",
+            "referenceIdentifier": "P0DP73",
+            "compartmentNames": [
+              "Golgi lumen"
+            ],
+            "compartmentAccession": [
+              "0005796"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P0DP73",
+            "disease": false
+          },
+          {
+            "dbId": "164278",
+            "stId": "R-HSA-164278",
+            "id": "R-HSA-164278",
+            "name": "UQCRFS1(<span class=\"highlighting\" >79</span>-274)",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "UQCRFS1",
+            "referenceIdentifier": "P47985",
+            "compartmentNames": [
+              "mitochondrial inner membrane"
+            ],
+            "compartmentAccession": [
+              "0005743"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P47985",
+            "disease": false
+          },
+          {
+            "dbId": "9721113",
+            "stId": "R-HSA-9721113",
+            "id": "R-HSA-9721113",
+            "name": "TP53 M44Sfs*<span class=\"highlighting\" >79</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "TP53",
+            "referenceIdentifier": "P04637",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P04637",
+            "disease": true
+          },
+          {
+            "dbId": "9721129",
+            "stId": "R-HSA-9721129",
+            "id": "R-HSA-9721129",
+            "name": "TP53 M44Cfs*<span class=\"highlighting\" >79</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "TP53",
+            "referenceIdentifier": "P04637",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P04637",
+            "disease": true
+          },
+          {
+            "dbId": "9719446",
+            "stId": "R-HSA-9719446",
+            "id": "R-HSA-9719446",
+            "name": "TP53 S37Cfs*<span class=\"highlighting\" >79</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "TP53",
+            "referenceIdentifier": "P04637",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P04637",
+            "disease": true
+          },
+          {
+            "dbId": "9721417",
+            "stId": "R-HSA-9721417",
+            "id": "R-HSA-9721417",
+            "name": "TP53 G266Dfs*<span class=\"highlighting\" >79</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "TP53",
+            "referenceIdentifier": "P04637",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P04637",
+            "disease": true
+          },
+          {
+            "dbId": "9952321",
+            "stId": "R-HSA-9952321",
+            "id": "R-HSA-9952321",
+            "name": "KMT2D I4440Mfs*<span class=\"highlighting\" >79</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "KMT2D",
+            "referenceIdentifier": "O14686",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/O14686",
+            "disease": true
+          },
+          {
+            "dbId": "9719836",
+            "stId": "R-HSA-9719836",
+            "id": "R-HSA-9719836",
+            "name": "TP53 A69Cfs*<span class=\"highlighting\" >79</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "TP53",
+            "referenceIdentifier": "P04637",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P04637",
+            "disease": true
+          },
+          {
+            "dbId": "9720370",
+            "stId": "R-HSA-9720370",
+            "id": "R-HSA-9720370",
+            "name": "TP53 R65Cfs*<span class=\"highlighting\" >79</span>",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "TP53",
+            "referenceIdentifier": "P04637",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P04637",
+            "disease": true
+          },
+          {
+            "dbId": "2730660",
+            "stId": "R-HSA-2730660",
+            "id": "R-HSA-2730660",
+            "name": "UNC79",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "UNC79",
+            "referenceIdentifier": "Q9P2D8",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q9P2D8",
+            "disease": false
+          },
+          {
+            "dbId": "3110233",
+            "stId": "R-HSA-3110233",
+            "id": "R-HSA-3110233",
+            "name": "ZNF79",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "ZNF79",
+            "referenceIdentifier": "Q15937",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q15937",
+            "disease": false
+          },
+          {
+            "dbId": "6809643",
+            "stId": "R-HSA-6809643",
+            "id": "R-HSA-6809643",
+            "name": "KRT79",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "KRT79",
+            "referenceIdentifier": "Q5XKE5",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q5XKE5",
+            "disease": false
+          },
+          {
+            "dbId": "3239030",
+            "stId": "R-HSA-3239030",
+            "id": "R-HSA-3239030",
+            "name": "DOT1L",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "DOT1L",
+            "referenceIdentifier": "Q8TEK3",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q8TEK3",
+            "disease": false
+          },
+          {
+            "dbId": "418386",
+            "stId": "R-HSA-418386",
+            "id": "R-HSA-418386",
+            "name": "WRAP53",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "WRAP53",
+            "referenceIdentifier": "Q9BUR4",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q9BUR4",
+            "disease": false
+          },
+          {
+            "dbId": "9634856",
+            "stId": "R-HSA-9634856",
+            "id": "R-HSA-9634856",
+            "name": "NPAS4",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "NPAS4",
+            "referenceIdentifier": "Q8IUM7",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q8IUM7",
+            "disease": false
+          },
+          {
+            "dbId": "9769446",
+            "stId": "R-HSA-9769446",
+            "id": "R-HSA-9769446",
+            "name": "NPAS4",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "NPAS4",
+            "referenceIdentifier": "Q8IUM7",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q8IUM7",
+            "disease": false
+          },
+          {
+            "dbId": "9841264",
+            "stId": "R-HSA-9841264",
+            "id": "R-HSA-9841264",
+            "name": "p-S473-AKT1",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "AKT1",
+            "referenceIdentifier": "P31749",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P31749",
+            "disease": false
+          }
+        ],
+        "typeName": "Protein",
+        "entriesCount": 18,
+        "rowCount": 18
+      },
+      {
+        "entries": [
+          {
+            "dbId": "9906012",
+            "stId": "R-HSA-9906012",
+            "id": "R-HSA-9906012",
+            "name": "holo-UQCRFS1(<span class=\"highlighting\" >79</span>-274)",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "mitochondrial inner membrane"
+            ],
+            "compartmentAccession": [
+              "0005743"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9906018",
+            "stId": "R-HSA-9906018",
+            "id": "R-HSA-9906018",
+            "name": "Late core complex:UQCR10:UQCR11:holo-UQCRFS1(<span class=\"highlighting\" >79</span>-274):Fragments",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "mitochondrial inner membrane"
+            ],
+            "compartmentAccession": [
+              "0005743"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9906014",
+            "stId": "R-HSA-9906014",
+            "id": "R-HSA-9906014",
+            "name": "Dimer of Late core complex:UQCR10:UQCR11:holo-UQCRFS1(<span class=\"highlighting\" >79</span>-274):Fragments",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "mitochondrial inner membrane"
+            ],
+            "compartmentAccession": [
+              "0005743"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9010754",
+            "stId": "R-HSA-9010754",
+            "id": "R-HSA-9010754",
+            "name": "ROBO3.1:AKAP5:p-T497,T638,S657-PRKCA",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9010700",
+            "stId": "R-HSA-9010700",
+            "id": "R-HSA-9010700",
+            "name": "ROBO3.1:AKAP5",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9010778",
+            "stId": "R-HSA-9010778",
+            "id": "R-HSA-9010778",
+            "name": "p-S1330-ROBO3.1:AKAP5:p-T497,T638,S657-PRKCA",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9010776",
+            "stId": "R-HSA-9010776",
+            "id": "R-HSA-9010776",
+            "name": "p-S1330-ROBO3.1:AKAP5",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Complex",
+        "entriesCount": 7,
+        "rowCount": 7
+      },
+      {
+        "entries": [
+          {
+            "dbId": "9010642",
+            "stId": "R-HSA-9010642",
+            "id": "R-HSA-9010642",
+            "name": "ROBO receptors bind AKAP5",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "AKAP5 (also known as AKAP79 in humans and Akap150 in mice) is an A-kinase anchoring protein which is able to bind to ROBO receptors ROBO2 and ROBO3.1, an isoform of ROBO3, by interacting with their cytoplasmic tails. The interaction was originally detected between endogenous proteins from the mouse brain lysates. AKAP5 can recruit protein kinase A (PKA), protein kinase C (PKC) and protein phosphatase PP2B to ROBO2. AKAP5-mediated recruitment of PKC to ROBO3.1 leads to phosphorylation of ROBO3.1 by PKC. Functional implications of AKAP5 interaction with ROBO receptors are not known (Samelson et al. 2015).",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Pathway",
+        "entriesCount": 1,
+        "rowCount": 1
+      },
+      {
+        "entries": [
+          {
+            "dbId": "9010681",
+            "stId": "R-HSA-9010681",
+            "id": "R-HSA-9010681",
+            "name": "PKC phosphorylates ROBO3.1",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "PKC (PRKCA, and possibly other isoforms), recruited to ROBO3 receptor isoform ROBO3.1 by AKAP5 (AKAP79) phosphorylates ROBO3.1 on serine residue S1330 (Samelson et al. 2015).",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9010646",
+            "stId": "R-HSA-9010646",
+            "id": "R-HSA-9010646",
+            "name": "AKAP5 recruits PKC to ROBO3.1",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "AKAP5 (also known as AKAP79) recruits activated protein kinase C - PRKCA and possibly other isoforms - to the ROBO3 receptor isoform ROBO3.1 (Samelson et al. 2015).",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9010647",
+            "stId": "R-HSA-9010647",
+            "id": "R-HSA-9010647",
+            "name": "ROBO3.1 binds AKAP5",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "AKAP5 (also known as AKAP79) forms a complex with the ROBO3 receptor isoform ROBO3.1 (Samelson et al. 2015).",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5649799",
+            "stId": "R-HSA-5649799",
+            "id": "R-HSA-5649799",
+            "name": "DOT1L (KMT4) methylates dimethyl-lysine-80 of histone H3 (H3K79)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "DOT1L is responsible for the mono-, di-, and trimethylation of histone H3 in a nonprocessive manner (Min et al. 2003, Frederiks et al. 2008). It appear to be solely responsible for H3K79 methylation, since knockout of Dot1 in yeast, flies and mice results in complete loss of H3K79 methylation (van Leeuwen et al. 2002, Shanower et al. 2005, Jones et al. 2008).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5649764",
+            "stId": "R-HSA-5649764",
+            "id": "R-HSA-5649764",
+            "name": "DOT1L (KMT4) methylates methyl-lysine-80 of histone H3 (H3K79)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "DOT1L is capable of catalyzing the mono-, di-, and trimethylation of histone H3 in a nonprocessive manner (Min et al. 2003, Frederiks et al. 2008). It appear to be solely responsible for H3K79 methylation, since knockout of Dot1 in yeast, flies and mice results in complete loss of H3K79 methylation (van Leeuwen et al. 2002, Shanower et al. 2005, Jones et al. 2008).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "5649801",
+            "stId": "R-HSA-5649801",
+            "id": "R-HSA-5649801",
+            "name": "DOT1L (KMT4) methylates lysine-80 of histone H3 (H3K79)",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "DOT1L is capable of catalyzing mono-, di-, and trimethylation in a nonprocessive manner (Min et al. 2003, Frederiks et al. 2008). It appear to be solely responsible for H3K79 methylation, since knockout of Dot1 in yeast, flies and mice results in complete loss of H3K79 methylation (van Leeuwen et al. 2002, Shanower et al. 2005, Jones et al. 2008).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "8931974",
+            "stId": "R-HSA-8931974",
+            "id": "R-HSA-8931974",
+            "name": "N6AMT2 transfers 3xCH3 from 3xAdoMet to EEF1A",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Eukaryotic elongation factor 1A (EEF1A) is an essential, highly methylated protein that facilitates translational elongation by delivering aminoacyl-tRNAs to ribosomes. EEF1AKMT1 (N6AMT2) trimethylates EEF1A at Lys-<span class=\"highlighting\" >79</span>, a high-stoichiometry N-terminal site that is conserved from yeast to humans (Hamey et al. 2016).",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "3315455",
+            "stId": "R-HSA-3315455",
+            "id": "R-HSA-3315455",
+            "name": "Defective CBLIF does not bind Cbl",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Gastric parietal cells secrete cobalamin binding intrinsic factor (CBLIF aka gastric intrinsic factor GIF) which binds tightly to free cobalamin (Cbl). Cbl must bind to CBLIF to be absorbed from the small intestine. Defects in CBLIF cause hereditary intrinsic factor deficiency (IFD, aka congenital pernicious anemia; MIM:261000). IFD is an autosomal recessive disorder characterized by megaloblastic anemia. The splice site mutation c.<span class=\"highlighting\" >79</span>+1G>A (p.S27Cfs*23) is apparently a Western Caucasian founder mutation (Tanner et al. 2005, Tanner et al. 2012). ",
+            "compartmentNames": [
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005576"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "8942101",
+            "stId": "R-HSA-8942101",
+            "id": "R-HSA-8942101",
+            "name": "RNF20:RNF40 monoubiquitinates Histone H2B",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The ubiquitin E3 ligase complex RNF20:RNF40 interacts with the PAF complex (Kim et al. 2009) that is associated with RNA polymerase II via WAC (Zhang and Yu 2011) at transcriptionally active genes (Zhe et al. 2005). RNF20:RNF40 monoubiquitinates nucleosomal histone H2B on lysine-120 (lysine-121 of the unprocessed histone H2B) using UBE2A,B:Ubiquitin as the ubiquitin donor (Zhu et al. 2005, Kim et al. 2009, Zhang and Yu 2011, Zhang et al. 2014, Dickson et al. 2016).  Monoubiquitination of histone H2B leads to methylation of lysine-4 and lysine-<span class=\"highlighting\" >79</span> of histone H3, marks of active chromatin (Zhu et al. 2005). Arsenite binds the RING domains of RNF20 and RNF40 and inhibits the ubiquitination of histone H2B (Zhang et al. 2014).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9723906",
+            "stId": "R-HSA-9723906",
+            "id": "R-HSA-9723906",
+            "name": "Defective TP53 does not tetramerize",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "A number of nonsense and frameshift truncations result in mutant TP53 proteins that lack the tetramerization domain (TD). In addition, several missense mutations affect the tetramerization domain, some of which, like L344P, have been shown to impede tetramerization (Chène and Bechter 1999; Lubin et al. 2010).<br>The following TD missense mutations have been shown to impede the ability of TP53 to tetramerize:<br>TP53 L330H (Rollenhagen and Chène 1998: partially active when overexpressed; Atz et al. 2000; Kamada et al. 2011: partial loss of function)<br>TP53 L330P (Kamada et al. 2011)<br>TP53 L330R (Kamada et al. 2011)<br>TP53 G334V (Atz et al. 2000; Kamada et al. 2011: partial loss-of-function)<br>TP53 R337C (Davison et al. 1998, Lomax et al. 1998, Kamada et al. 2011: partial loss of function; Rollenhagen and Chène 1998: partially active when overexpressed; Atz et al. 2000)<br>TP53 R337H (Gordo et al. 2008; DiGiammarino et al. 2002: pH-dependent destabilization of the tetramerization domain; Kamada et al. 2011: able to tetramerize, but tetramers are unstable at physiological temperature)<br>TP53 R337L (Rollenhagen and Chène 1998: partially active when overexpressed; Kamada et al. 2011: able to tetramerize, but tetramers are unstable at physiological temperature)<br>TP53 R337P (Kamada et al. 2011)<br>TP53 F338I (Kamada et al. 2011: partial loss of function)<br>TP53 F341C (Kamada et al. 2011: partial loss of function)<br>TP53 R342P (Rollenhagen and Chène 1998; Chène and Bechter 1999, Kamada et al. 2011)<br>TP53 L344P (Ishioka et al. 1997; Davison et al. 1998; Lomax et al. 1998; Rollenhagen and Chène 1998; Chène and Bechter 1999; Lubin et al. 2010; Kamada et al. 2011)<br>TP53 L344R (Kamada et al. 2011: partial loss of function)<br>TP53 A347T (Kamada et al. 2011: partial loss of function)<br>TP53 L348S (Kamada et al. 2011: partial loss of function)<br>TP53 K351E (Ishioka et al. 1997)<br>The following TP53 TD missense mutants whose tetramerization ability has not been investigated are annotated as candidates because they resemble functionally characterized TP53 TD missense mutants with loss of tetramerization:<br>TP53 L330F (similar to TP53 L330H)<br>TP53 L330I (similar to TP53 L330H)<br>TP53 G334E (similar to TP53 G334V)<br>TP53 R337G (similar to TP53 R337C and TP53 R337L)<br>TP53 R337S (similar to TP53 R337C and TP53 R337L)<br>TP53 F341L (similar to TP53 F341C)<br>TP53 F341S (similar to TP53 F341C)<br>TP53 F341V (similar to TP53 F341C)<br>TP53 A347D (similar to TP53 A347T)<br>TP53 A347P (similar to TP53 A347T)<br>TP53 K351N (similar to TP53 K351E)<br>TP53 K351R (similar to TP53 K351E)<br><br>The TD missense mutant TP53 R342Q, which is similar to TP53 R342P, as well as the missense mutants TP53 E349D and TP53 Q354R, were not annotated because they were shown to be able to oligomerize with a recombinant wild type TP53 protein and activate transcription from the CDKN1A (p21) target promoter (Rollenhagen and Chène 1998) and to form homotetramers in vitro at a level similar to the wild type protein (Kamada et al. 2011). In addition, the following TD missense mutants of TP53 were found to tetramerize in vitro at a level not significantly different the wild type TP53, although the stability of some of the tetramers is reduced compared to the wild type tetramers; these mutants have not been annotated even if they share the sequence similarity with functionally impacted missense mutants:<br>TP53 E326G (Kamada et al. 2011)<br>TP53 Y327D (Kamada et al. 2011)<br>TP53 Y327H (Kamada et al. 2011)<br>TP53 Y327S (Kamada et al. 2011)<br>TP53 F328L (Kamada et al. 2011)<br>TP53 F328S (Kamada et al. 2011)<br>TP53 F328V (Kamada et al. 2011)<br>TP53 T329I (Kamada et al. 2011)<br>TP53 T329S (Kamada et al. 2011)<br>TP53 Q331H (Kamada et al. 2011)<br>TP53 Q331P (Kamada et al. 2011)<br>TP53 Q331R (Kamada et al. 2011)<br>TP53 I332V (Kamada et al. 2011)<br>TP53 G334W (Kamada et al. 2011)<br>TP53 R335G (Kamada et al. 2011)<br>TP53 R335H (Kamada et al. 2011)<br>TP53 R335L (Kamada et al. 2011)<br>TP53 F338L (Kamada et al. 2011)<br>TP53 E339K (Kamada et al. 2011)<br>TP53 E339Q (Kamada et al. 2011)<br>TP53 R342L (Kamada et al. 2011)<br>TP53 R342Q (Kamada et al. 2011)<br>TP53 E343G (Kamada et al. 2011)<br>TP53 E346A (Kamada et al. 2011)<br>TP53 A347G (Kamada et al. 2011)<br>TP53 L348F (Kamada et al. 2011)<br>TP53 D352H (Kamada et al. 2011)<br>TP53 A353T (Kamada et al. 2011)<br>TP53 Q354E (Kamada et al. 2011)<br>TP53 Q354K (Kamada et al. 2011)<br><br>Two nonsense mutants of TP53, TP53 K351* and TP53 Q354*, in which truncation occurs at the very end of the TD, were shown to retain, at least partially, the ability to form dimers and, in the case of TP53 Q354* tetramers, as well as to be able to inhibit colony formation to some extent (Ishioka et al. 1997). These two mutants have been annotated as candidates. Other TP53 truncation mutants annotated as candidates for the loss of tetramerization ability are nonsense and frameshift cancer mutants in which the stop codon occurs upstream of the TD or affects the first three amino acids of the TD. These mutants have not been functionally studied but resemble the synthetic mutant p153 (1-320) which consists of the first 320 amino acids and lacks the TD and the C-terminal domain (CTD). This mutant is unable to tetramerize, but can form stacked oligomers at the recombinant target gene promoter and induce transcription at a low level. Stacked oligomers are formed through interactions that involve amino acid residues outside the TD, which are facilitated by the presence of the target DNA sequence (Stenger et al. 1994). In some of the candidate truncation mutants the stop codon occurs close to the N-terminus, and these mutants are likely to represent null mutants.<br><br>The following nonsense mutants of TP53 reported in cancer have been annotated as candidates:<br>TP53 Q5*<br>TP53 E11*<br>TP53 Q16*<br>TP53 S20*<br>TP53 W23*<br>TP53 S33*<br>TP53 L35*<br>TP53 Q38*<br>TP53 L43*<br>TP53 D48*<br>TP53 I50*<br>TP53 E51*<br>TP53 Q52*<br>TP53 W53*<br>TP53 E56*<br>TP53 D61*<br>TP53 E62*<br>TP53 R65*<br>TP53 E68*<br>TP53 W91*<br>TP53 S94*<br>TP53 Q100*<br>TP53 K101*<br>TP53 Y103*<br>TP53 Q104*<br>TP53 Y107*<br>TP53 L114*<br>TP53 K120*<br>TP53 C124*<br>TP53 Y126*<br>TP53 K132*<br>TP53 C135*<br>TP53 Q136*<br>TP53 K139*<br>TP53 C141*<br>TP53 Q144*<br>TP53 W146*<br>TP53 D148*<br>TP53 Y163*<br>TP53 K164*<br>TP53 Q165*<br>TP53 S166*<br>TP53 Q167*<br>TP53 E171*<br>TP53 V173*<br>TP53 R174*<br>TP53 C176*<br>TP53 H179*<br>TP53 E180*<br>TP53 C182*<br>TP53 S183*<br>TP53 D186*<br>TP53 L188*<br>TP53 Q192*<br>TP53 R196*<br>TP53 E198*<br>TP53 G199*<br>TP53 L201*<br>TP53 E204*<br>TP53 Y205*<br>TP53 L206*<br>TP53 D208*<br>TP53 R209*<br>TP53 R213*<br>TP53 Y220*<br>TP53 E221*<br>TP53 P223*<br>TP53 E224*<br>TP53 S227*<br>TP53 D228*<br>TP53 C229*<br>TP53 Y234*<br>TP53 Y236*<br>TP53 M237*<br>TP53 C238*<br>TP53 N239*<br>TP53 S240*<br>TP53 C242*<br>TP53 M243*<br>TP53 M246*<br>TP53 R248*<br>TP53 E258*<br>TP53 S261*<br>TP53 G266*<br>TP53 N268*<br>TP53 E271*<br>TP53 C275*<br>TP53 C277*<br>TP53 G279*<br>TP53 R280*<br>TP53 E285*<br>TP53 E286*<br>TP53 E287*<br>TP53 K291*<br>TP53 K292*<br>TP53 G293*<br>TP53 E294*<br>TP53 E298*<br>TP53 K305*<br>TP53 R306*<br>TP53 S315*<br>TP53 Q317*<br>TP53 K319*<br>TP53 K320*<br>TP53 K321*<br>TP53 G325*<br>TP53 Y327*<br><br>The following frameshift mutants of TP53 reported in cancer have been annotated as candidates: <br>TP53 L14Sfs*15<br>TP53 F19Ifs*10<br>TP53 N29Kfs*14<br>TP53 N30Kfs*13<br>TP53 S33Ffs*10<br>TP53 L35Ffs*8<br>TP53 L35Pfs*10<br>TP53 P36Afs*7<br>TP53 M40Ifs*3<br>TP53 M40Lfs*7<br>TP53 D41Gfs*2<br>TP53 D42Qfs*5<br>TP53 L43Cfs*9<br>TP53 S46Vfs*6<br>TP53 D48Gfs*4<br>TP53 D49Efs*3<br>TP53 E51Gfs*6<br>TP53 Q52Pfs*5<br>TP53 Q52Lfs*73<br>TP53 W53Cfs*4<br>TP53 W53Mfs*4<br>TP53 E56Vfs*73<br>TP53 D57Kfs*67<br>TP53 D57Tfs*72<br>TP53 P58Rfs*6<br>TP53 P60Vfs*64<br>TP53 E62Kfs*65<br>TP53 A63Tfs*66<br>TP53 R65Tfs*84<br>TP53 R65Kfs*84<br>TP53 R65Qfs*84<br>TP53 M66Tfs*60<br>TP53 M66Nfs*83<br>TP53 E68Rfs*81<br>TP53 A69Gfs*80<br>TP53 P71Sfs*78<br>TP53 V73Afs*76<br>TP53 V73Rfs*51<br>TP53 V73Rfs*76<br>TP53 V73Afs*51<br>TP53 A74Gfs*50<br>TP53 A74Gfs*75<br>TP53 P75Lfs*74<br>TP53 P77Cfs*73<br>TP53 A78Sfs*71<br>TP53 A78Gfs*73<br>TP53 T81Nfs*68<br>TP53 T81Sfs*43<br>TP53 P82Afs*70<br>TP53 P82Hfs*42<br>TP53 A83Gfs*66<br>TP53 A84Vfs*65<br>TP53 A84Gfs*65<br>TP53 A86Gfs*63<br>TP53 A86Cfs*63<br>TP53 A88Sfs*61<br>TP53 S90Lfs*59<br>TP53 S90Pfs*34<br>TP53 P92Hfs*57<br>TP53 P92Afs*57<br>TP53 L93Pfs*59<br>TP53 L93Afs*57<br>TP53 S94Ffs*55<br>TP53 S94Cfs*30<br>TP53 S95Ifs*54<br>TP53 S95Hfs*29<br>TP53 S96Yfs*53<br>TP53 S96Ffs*53<br>TP53 V97Tfs*66<br>TP53 P98Yfs*26<br>TP53 S99Ffs*55<br>TP53 Q100Sfs*54<br>TP53 T102Nfs*47<br>TP53 Y103Lfs*46<br>TP53 Y103Efs*23<br>TP53 Q104Pfs*45<br>TP53 S106Qfs*43<br>TP53 S106Gfs*44<br>TP53 G108Rfs*41<br>TP53 F109Tfs*16<br>TP53 R110Qfs*15<br>TP53 R110Pfs*39<br>TP53 R110Pfs*14<br>TP53 R110Sfs*14<br>TP53 L111Qfs*13<br>TP53 L111Ffs*40<br>TP53 L111Nfs*14<br>TP53 F113Lfs*11<br>TP53 F113Pfs*37<br>TP53 L114Ffs*35<br>TP53 H115Afs*34<br>TP53 S116Afs*34<br>TP53 G117Wfs*32<br>TP53 T118Nfs*31<br>TP53 T118Dfs*31<br>TP53 T118Gfs*6<br>TP53 A119Qfs*5<br>TP53 A119Rfs*6<br>TP53 K120Tfs*2<br>TP53 K120Qfs*29<br>TP53 S121Ifs*28<br>TP53 V122Cfs*27<br>TP53 T123Dfs*26<br>TP53 T123Rfs*48<br>TP53 C124Wfs*25<br>TP53 C124Lfs*25<br>TP53 C124Ffs*47<br>TP53 T125Hfs*24<br>TP53 T125Afs*46<br>TP53 T125Ifs*47<br>TP53 T125Lfs*25<br>TP53 P128Tfs*21<br>TP53 A129Vfs*20<br>TP53 A129Pfs*42<br>TP53 A129Cfs*20<br>TP53 L130Pfs*41<br>TP53 L130Pfs*19<br>TP53 L130Cfs*20<br>TP53 N131Pfs*19<br>TP53 M133Rfs*38<br>TP53 M133Dfs*16<br>TP53 M133Lfs*42<br>TP53 C135Ffs*36<br>TP53 C135Lfs*14<br>TP53 Q136Sfs*13<br>TP53 Q136Pfs*13<br>TP53 A138Gfs*11<br>TP53 T140Dfs*9<br>TP53 C141Wfs*8<br>TP53 P142Afs*7<br>TP53 V143Rfs*6<br>TP53 V143Lfs*28<br>TP53 V143Afs*29<br>TP53 Q144Pfs*5<br>TP53 Q144Afs*5<br>TP53 L145Afs*4<br>TP53 W146Vfs*3<br>TP53 D148Efs*23<br>TP53 D148Gfs*2<br>TP53 S149Ffs*32<br>TP53 P151Tfs*30<br>TP53 P152Hfs*29<br>TP53 P152Lfs*29<br>TP53 P152Tfs*30<br>TP53 P153Lfs*28<br>TP53 P153Sfs*28<br>TP53 P153Afs*28<br>TP53 G154Afs*18<br>TP53 G154Pfs*28<br>TP53 G154Rfs*27<br>TP53 G154Afs*28<br>TP53 T155Hfs*26<br>TP53 T155Afs*28<br>TP53 R156Lfs*25<br>TP53 R156Pfs*25<br>TP53 R156Hfs*26<br>TP53 V157Afs*24<br>TP53 V157Rfs*24<br>TP53 R158Sfs*23<br>TP53 A161Gfs*20<br>TP53 I162Wfs*10<br>TP53 Y163Lfs*18<br>TP53 Q165Hfs*17<br>TP53 S166Ifs*15<br>TP53 Q167Nfs*4<br>TP53 Q167Tfs*14<br>TP53 Q167Hfs*4<br>TP53 M169Ifs*12<br>TP53 E171Gfs*4<br>TP53 R175Afs*6<br>TP53 H178Qfs*3<br>TP53 H178Pfs*3<br>TP53 H178Pfs*70<br>TP53 H179Pfs*2<br>TP53 C182Afs*66<br>TP53 S183Tfs*65<br>TP53 D184Rfs*2<br>TP53 D184Efs*64<br>TP53 L188Tfs*21<br>TP53 A189Cfs*20<br>TP53 A189Gfs*20<br>TP53 P191Sfs*18<br>TP53 Q192Pfs*17<br>TP53 I195Nfs*14<br>TP53 I195Yfs*14<br>TP53 I195Lfs*53<br>TP53 R196Pfs*13<br>TP53 E198Gfs*11<br>TP53 G199Rfs*10<br>TP53 N200Kfs*9<br>TP53 L201Ffs*8<br>TP53 L201Ifs*47<br>TP53 R202Afs*7<br>TP53 R202Kfs*9<br>TP53 E204Wfs*44<br>TP53 E204Gfs*46<br>TP53 Y205Sfs*4<br>TP53 Y205Lfs*4<br>TP53 Y205Ffs*8<br>TP53 L206Ffs*42<br>TP53 L206Yfs*4<br>TP53 L206Ffs*3<br>TP53 D207Lfs*41<br>TP53 D207Gfs*2<br>TP53 D207Ffs*3<br>TP53 D208Ffs*42<br>TP53 N210Kfs*6<br>TP53 N210Tfs*7<br>TP53 R213Sfs*3<br>TP53 R213Ffs*35<br>TP53 H214Qfs*2<br>TP53 H214Tfs*2<br>TP53 S215Kfs*7<br>TP53 S215Ifs*33<br>TP53 S215Ifs*36<br>TP53 V217Gfs*31<br>TP53 V218Gfs*4<br>TP53 V218Gfs*30<br>TP53 V218Wfs*30<br>TP53 P219Afs*3<br>TP53 Y220Lfs*2<br>TP53 Y220Hfs*5<br>TP53 E221Vfs*4<br>TP53 P222Sfs*26<br>TP53 P223Sfs*26<br>TP53 P223Rfs*4<br>TP53 E224Afs*2<br>TP53 S227Vfs*2<br>TP53 S227Wfs*3<br>TP53 T230Sfs*11<br>TP53 T231Nfs*9<br>TP53 T231Ffs*15<br>TP53 H233Vfs*8<br>TP53 Y234Ifs*6<br>TP53 Y234Sfs*15<br>TP53 Y234Pfs*7<br>TP53 N239Kfs*25<br>TP53 S240Kfs*24<br>TP53 S240Qfs*24<br>TP53 C242Lfs*22<br>TP53 G244Afs*4<br>TP53 G244Tfs*19<br>TP53 G245Vfs*19<br>TP53 M246Afs*19<br>TP53 M246Rfs*19<br>TP53 R248Pfs*16<br>TP53 R249Kfs*15<br>TP53 L252Pfs*12<br>TP53 T253Nfs*11<br>TP53 T253Ifs*93<br>TP53 T253Hfs*11<br>TP53 I255Nfs*9<br>TP53 T256Nfs*8<br>TP53 T256Ifs*90<br>TP53 T256Hfs*8<br>TP53 L257Hfs*89<br>TP53 L257Hfs*9<br>TP53 E258Gfs*6<br>TP53 D259Rfs*5<br>TP53 S260Lfs*4<br>TP53 S261Tfs*2<br>TP53 L264Sfs*8<br>TP53 L265Tfs*7<br>TP53 R267Tfs*5<br>TP53 N268Kfs*4<br>TP53 N268Efs*4<br>TP53 S269Kfs*3<br>TP53 F270Lfs*2<br>TP53 R273Lfs*33<br>TP53 R273Cfs*73<br>TP53 V274Cfs*32<br>TP53 V274Afs*33<br>TP53 C275Lfs*31<br>TP53 A276Lfs*31<br>TP53 P278Lfs*28<br>TP53 P278Lfs*68<br>TP53 P278Sfs*28<br>TP53 G279Sfs*68<br>TP53 G279Pfs*69<br>TP53 R280Sfs*66<br>TP53 R280Efs*26<br>TP53 D281Afs*26<br>TP53 D281Efs*26<br>TP53 R282Pfs*64<br>TP53 R282Pfs*24<br>TP53 R283Lfs*23<br>TP53 R283Sfs*23<br>TP53 R283Pfs*24<br>TP53 T284Hfs*22<br>TP53 E285Rfs*21<br>TP53 E286Hfs*22<br>TP53 N288Ifs*18<br>TP53 N288Kfs*18<br>TP53 N288Kfs*59<br>TP53 R290Sfs*56<br>TP53 K291Qfs*15<br>TP53 K292Lfs*54<br>TP53 G293Rfs*13<br>TP53 E294Vfs*12<br>TP53 E294Gfs*12<br>TP53 P295Rfs*12<br>TP53 H297Lfs*9<br>TP53 H297Sfs*10<br>TP53 E298Tfs*48<br>TP53 L299Afs*7<br>TP53 G302Vfs*44<br>TP53 G302Rfs*4<br>TP53 S303Efs*3<br>TP53 T304Lfs*3<br>TP53 T304Yfs*2<br>TP53 T304Qfs*44<br>TP53 R306Lfs*32<br>TP53 R306Afs*31<br>TP53 A307Gfs*30<br>TP53 A307Rfs*39<br>TP53 A307Sfs*30<br>TP53 A307Lfs*32<br>TP53 L308Sfs*30<br>TP53 L308Afs*6<br>TP53 P309Lfs*31<br>TP53 N310Kfs*27<br>TP53 N310Qfs*27<br>TP53 N311Kfs*26<br>TP53 N311Qfs*26<br>TP53 T312Nfs*25<br>TP53 S313Lfs*45<br>TP53 S313Pfs*33<br>TP53 S315Pfs*31<br>TP53 P316Lfs*21<br>TP53 P316Sfs*21<br>TP53 P316Lfs*30<br>TP53 Q317Pfs*20<br>TP53 K319Nfs*18<br>TP53 K319Afs*19<br>TP53 K320Efs*17<br>TP53 K321Efs*16<br>TP53 P322Tfs*15<br>TP53 D324Rfs*13<br>TP53 D324Afs*29<br>TP53 P13Lfs*2<br>TP53 S15Rfs*28<br>TP53 Q16Rfs*28<br>TP53 T18Hfs*26<br>TP53 S20Qfs*24<br>TP53 D21Tfs*23<br>TP53 L22Yfs*22<br>TP53 K24Nfs*20<br>TP53 L26Pfs*11<br>TP53 L26Qfs*13<br>TP53 P27Lfs*17<br>TP53 N29Kfs*13<br>TP53 N29Tfs*15<br>TP53 N30Tfs*14<br>TP53 L32Pfs*11<br>TP53 L32Cfs*12<br>TP53 S33Vfs*6<br>TP53 S33Pfs*11<br>TP53 P34Lfs*8<br>TP53 L35Ffs*7<br>TP53 L35Cfs*9<br>TP53 P36Tfs*75<br>TP53 P36Wfs*4<br>TP53 P36Rfs*8<br>TP53 S37Cfs*<span class=\"highlighting\" >79</span><br>TP53 Q38Wfs*4<br>TP53 Q38Sfs*4<br>TP53 Q38Kfs*6<br>TP53 A39Mfs*3<br>TP53 A39Qfs*5<br>TP53 D41Mfs*3<br>TP53 L43Afs*7<br>TP53 M44Tfs*75<br>TP53 M44Sfs*<span class=\"highlighting\" >79</span><br>TP53 M44Afs*7<br>TP53 M44Cfs*<span class=\"highlighting\" >79</span><br>TP53 L45Pfs*5<br>TP53 L45Vfs*6<br>TP53 S46Pfs*77<br>TP53 P47Hfs*2<br>TP53 P47Gfs*4<br>TP53 P47Rfs*76<br>TP53 D48Efs*75<br>TP53 D48Tfs*75<br>TP53 D49Yfs*2<br>TP53 I50Mfs*4<br>TP53 I50Nfs*72<br>TP53 I50Mfs*73<br>TP53 E51Pfs*59<br>TP53 E51Dfs*72<br>TP53 E51Nfs*72<br>TP53 Q52Kfs*67<br>TP53 Q52Lfs*68<br>TP53 Q52Hfs*71<br>TP53 Q52Nfs*71<br>TP53 W53Yfs*2<br>TP53 W53Gfs*70<br>TP53 F54Lfs*69<br>TP53 F54Sfs*69<br>TP53 T55Pfs*52<br>TP53 T55Mfs*68<br>TP53 E56Kfs*67<br>TP53 E56Rfs*6<br>TP53 D57Sfs*86<br>TP53 D57Vfs*64<br>TP53 P58Qfs*65<br>TP53 G59Qfs*84<br>TP53 G59Efs*58<br>TP53 G59Vfs*64<br>TP53 P60Qfs*63<br>TP53 D61Vfs*62<br>TP53 A63Lfs*60<br>TP53 R65Cfs*<span class=\"highlighting\" >79</span><br>TP53 R65Efs*58<br>TP53 M66Ifs*76<br>TP53 M66Qfs*56<br>TP53 M66Gfs*80<br>TP53 M66Sfs*57<br>TP53 P67Lfs*54<br>TP53 P67Rfs*81<br>TP53 P67Qfs*56<br>TP53 E68Rfs*55<br>TP53 E68Gfs*80<br>TP53 A69Vfs*54<br>TP53 A69Cfs*<span class=\"highlighting\" >79</span><br>TP53 A69Lfs*54<br>TP53 A70Rfs*76<br>TP53 P71Wfs*50<br>TP53 P71Gfs*75<br>TP53 P72Lfs*48<br>TP53 P72Rfs*76<br>TP53 V73Lfs*43<br>TP53 V73Gfs*50<br>TP53 V73Wfs*50<br>TP53 A74Qfs*45<br>TP53 A74Sfs*71<br>TP53 A74Pfs*49<br>TP53 P75Yfs*68<br>TP53 P75Lfs*48<br>TP53 A76Vfs*55<br>TP53 A76Hfs*47<br>TP53 P77Lfs*44<br>TP53 P77Rfs*71<br>TP53 P77Sfs*71<br>TP53 P77Qfs*46<br>TP53 A78Yfs*68<br>TP53 A78Qfs*45<br>TP53 P80Rfs*41<br>TP53 P80Lfs*43<br>TP53 T81Pfs*49<br>TP53 T81Nfs*42<br>TP53 P82Rfs*41<br>TP53 P82Gfs*66<br>TP53 A83Cfs*30<br>TP53 A83Pfs*35<br>TP53 A83Cfs*63<br>TP53 A83Pfs*39<br>TP53 A83Gfs*65<br>TP53 A83Rfs*40<br>TP53 A84Pfs*35<br>TP53 A84Pfs*39<br>TP53 P85Lfs*58<br>TP53 P85Lfs*59<br>TP53 P85Hfs*37<br>TP53 P85Cfs*63<br>TP53 P85Lfs*38<br>TP53 A86Vfs*55<br>TP53 A86Gfs*32<br>TP53 A86Pfs*33<br>TP53 A86Pfs*34<br>TP53 A86Lfs*59<br>TP53 P87Ifs*54<br>TP53 P87Lfs*59<br>TP53 P87Qfs*36<br>TP53 A88Gfs*44<br>TP53 A88Vfs*55<br>TP53 A88Gfs*32<br>TP53 A88Pfs*35<br>TP53 S90Pfs*33<br>TP53 W91Vfs*13<br>TP53 W91Cfs*52<br>TP53 W91Cfs*57<br>TP53 W91Cfs*32<br>TP53 W91Gfs*32<br>TP53 P92Vfs*55<br>TP53 L93Ffs*53<br>TP53 L93Rfs*30<br>TP53 L93Vfs*55<br>TP53 L93Cfs*30<br>TP53 S94Pfs*24<br>TP53 S94Ffs*28<br>TP53 S94Yfs*29<br>TP53 S94Hfs*29<br>TP53 S94Ifs*54<br>TP53 S95Gfs*37<br>TP53 S95Ffs*53<br>TP53 S95Lfs*28<br>TP53 S96Lfs*27<br>TP53 S96Cfs*52<br>TP53 V97Sfs*26<br>TP53 V97Lfs*25<br>TP53 P98Lfs*25<br>TP53 S99Rfs*23<br>TP53 S99Pfs*24<br>TP53 Q100Gfs*37<br>TP53 Q100Lfs*42<br>TP53 Q100Rfs*23<br>TP53 K101Lfs*42<br>TP53 T102Pfs*45<br>TP53 T102Pfs*21<br>TP53 Y103Vfs*15<br>TP53 Y103Lfs*42<br>TP53 Y103Gfs*44<br>TP53 Y103Rfs*19<br>TP53 Y103Tfs*20<br>TP53 Q104Afs*18<br>TP53 Q104Rfs*19<br>TP53 G105Afs*18<br>TP53 S106Vfs*15<br>TP53 S106Rfs*16<br>TP53 S106Tfs*17<br>TP53 Y107Tfs*44<br>TP53 Y107Sfs*38<br>TP53 Y107Vfs*13<br>TP53 Y107Tfs*16<br>TP53 G108Afs*34<br>TP53 G108Afs*39<br>TP53 G108Vfs*13<br>TP53 G108Ffs*40<br>TP53 G108Vfs*15<br>TP53 F109Gfs*37<br>TP53 F109Lfs*36<br>TP53 F109Sfs*38<br>TP53 F109Sfs*14<br>TP53 R110Lfs*13<br>TP53 R110Wfs*12<br>TP53 R110Vfs*13<br>TP53 L111Ifs*8<br>TP53 L111Rfs*37<br>TP53 G112Lfs*7<br>TP53 G112Cfs*9<br>TP53 G112Lfs*36<br>TP53 G112Afs*11<br>TP53 F113Qfs*5<br>TP53 F113Sfs*10<br>TP53 L114Cfs*30<br>TP53 L114Ffs*33<br>TP53 L114Cfs*9<br>TP53 H115Cfs*27<br>TP53 H115Qfs*4<br>TP53 H115Lfs*8<br>TP53 H115Ifs*8<br>TP53 H115Ffs*33<br>TP53 S116Vfs*23<br>TP53 G117Dfs*26<br>TP53 T118Cfs*27<br>TP53 T118Qfs*5<br>TP53 A119Sfs*3<br>TP53 K120Mfs*25<br>TP53 K120Sfs*3<br>TP53 S121Lfs*2<br>TP53 S121Cfs*27<br>TP53 V122Hfs*24<br>TP53 V122Afs*46<br>TP53 V122Dfs*26<br>TP53 T123Hfs*24<br>TP53 T123Ifs*47<br>TP53 C124Yfs*24<br>TP53 C124Afs*46<br>TP53 T125Sfs*45<br>TP53 T125Rfs*45<br>TP53 Y126Qfs*18<br>TP53 Y126Sfs*44<br>TP53 Y126Tfs*44<br>TP53 S127Ffs*36<br>TP53 S127Lfs*42<br>TP53 S127Pfs*43<br>TP53 P128Tfs*12<br>TP53 P128Qfs*17<br>TP53 P128Qfs*18<br>TP53 P128Rfs*20<br>TP53 P128Lfs*42<br>TP53 A129Rfs*38<br>TP53 A129Pfs*41<br>TP53 L130Dfs*16<br>TP53 L130Pfs*39<br>TP53 L130Qfs*17<br>TP53 L130Tfs*39<br>TP53 L130Sfs*40<br>TP53 N131Cfs*27<br>TP53 N131Kfs*39<br>TP53 N131Tfs*39<br>TP53 K132Cfs*37<br>TP53 K132Rfs*38<br>TP53 M133Ifs*12<br>TP53 M133Nfs*34<br>TP53 M133Pfs*13<br>TP53 M133Ifs*36<br>TP53 M133Sfs*37<br>TP53 M133Cfs*37<br>TP53 F134Lfs*14<br>TP53 C135Yfs*9<br>TP53 C135Sfs*35<br>TP53 C135Afs*35<br>TP53 Q136Sfs*26<br>TP53 Q136Pfs*30<br>TP53 Q136Wfs*33<br>TP53 Q136Hfs*34<br>TP53 Q136Nfs*34<br>TP53 L137Rfs*33<br>TP53 L137Wfs*33<br>TP53 A138Cfs*27<br>TP53 A138Pfs*30<br>TP53 A138Rfs*31<br>TP53 A138Pfs*32<br>TP53 K139Afs*4<br>TP53 K139Nfs*9<br>TP53 K139Dfs*9<br>TP53 K139Rfs*31<br>TP53 T140Mfs*28<br>TP53 T140Cfs*6<br>TP53 T140Pfs*30<br>TP53 C141Sfs*26<br>TP53 C141Afs*5<br>TP53 C141Afs*29<br>TP53 P142Gfs*24<br>TP53 P142Lfs*28<br>TP53 P142Afs*5<br>TP53 V143Afs*21<br>TP53 V143Gfs*2<br>TP53 V143Afs*4<br>TP53 V143Cfs*27<br>TP53 V143Afs*5<br>TP53 Q144Hfs*26<br>TP53 Q144Afs*16<br>TP53 Q144Ffs*32<br>TP53 Q144Hfs*4<br>TP53 Q144Cfs*25<br>TP53 Q144Gfs*2<br>TP53 Q144Rfs*26<br>TP53 Q144Sfs*26<br>TP53 Q144Afs*4<br>TP53 W146Pfs*19<br>TP53 W146Lfs*23<br>TP53 W146Ifs*22<br>TP53 V147Rfs*27<br>TP53 V147Lfs*23<br>TP53 D148Pfs*23<br>TP53 D148Ffs*32<br>TP53 D148Pfs*21<br>TP53 D148Ifs*22<br>TP53 S149Afs*72<br>TP53 S149Pfs*17<br>TP53 S149Yfs*31<br>TP53 S149Hfs*31<br>TP53 S149Pfs*21<br>TP53 T150Afs*16<br>TP53 T150Nfs*20<br>TP53 T150Hfs*20<br>TP53 P151Rfs*27<br>TP53 P152Rfs*24<br>TP53 P152Afs*14<br>TP53 P152Rfs*27<br>TP53 P152Afs*28<br>TP53 P152Rfs*18<br>TP53 P153Rfs*22<br>TP53 P153Sfs*13<br>TP53 P153Hfs*26<br>TP53 P153Afs*16<br>TP53 G154Vfs*18<br>TP53 G154Rfs*22<br>TP53 G154Wfs*10<br>TP53 G154Pfs*25<br>TP53 G154Afs*14<br>TP53 G154Afs*16<br>TP53 T155Hfs*21<br>TP53 T155Pfs*23<br>TP53 T155Pfs*15<br>TP53 T155Pfs*25<br>TP53 R156Lfs*18<br>TP53 R156Sfs*8<br>TP53 R156Afs*12<br>TP53 R156Pfs*14<br>TP53 R156Afs*14<br>TP53 V157Pfs*9<br>TP53 V157Hfs*19<br>TP53 V157Wfs*10<br>TP53 V157Rfs*22<br>TP53 V157Hfs*21<br>TP53 V157Sfs*13<br>TP53 V157Pfs*23<br>TP53 R158Sfs*8<br>TP53 R158Pfs*11<br>TP53 R158Hfs*21<br>TP53 R158Pfs*12<br>TP53 R158Afs*12<br>TP53 A159Pfs*11<br>TP53 A159Hfs*21<br>TP53 M160Rfs*10<br>TP53 M160Wfs*10<br>TP53 A161Tfs*7<br>TP53 A161Sfs*8<br>TP53 A161Dfs*19<br>TP53 A161Hfs*19<br>TP53 A161Pfs*9<br>TP53 I162Vfs*15<br>TP53 I162Tfs*8<br>TP53 I162Sfs*8<br>TP53 Y163Hfs*4<br>TP53 Y163Tfs*14<br>TP53 Y163Tfs*7<br>TP53 Y163Qfs*17<br>TP53 K164Sfs*3<br>TP53 K164Nfs*6<br>TP53 K164Sfs*5<br>TP53 K164Sfs*6<br>TP53 Q165Afs*6<br>TP53 Q165Hfs*4<br>TP53 Q165Hfs*5<br>TP53 Q165Sfs*5<br>TP53 Q167Lfs*2<br>TP53 Q167Hfs*3<br>TP53 Q167Hfs*12<br>TP53 Q167Rfs*3<br>TP53 Q167Sfs*3<br>TP53 Q167Afs*13<br>TP53 H168Rfs*23<br>TP53 H168Tfs*69<br>TP53 H168Rfs*3<br>TP53 H168Rfs*4<br>TP53 H168Rfs*5<br>TP53 H168Qfs*2<br>TP53 H168Pfs*2<br>TP53 M169Ifs*5<br>TP53 M169Dfs*11<br>TP53 T170Sfs*8<br>TP53 T170Lfs*2<br>TP53 T170Rfs*4<br>TP53 E171Mfs*61<br>TP53 E171Lfs*2<br>TP53 E171Gfs*9<br>TP53 E171Rfs*3<br>TP53 V172Lfs*2<br>TP53 V173Rfs*23<br>TP53 V173Tfs*69<br>TP53 V173Afs*6<br>TP53 V173Efs*7<br>TP53 R174Kfs*24<br>TP53 R174Mfs*68<br>TP53 R174Pfs*70<br>TP53 R174Sfs*73<br>TP53 R174Gfs*73<br>TP53 R175Pfs*72<br>TP53 R175Afs*72<br>TP53 R175Lfs*5<br>TP53 C176Afs*65<br>TP53 C176Sfs*67<br>TP53 C176Mfs*68<br>TP53 C176Afs*71<br>TP53 P177Lfs*3<br>TP53 P177Tfs*69<br>TP53 H178Afs*65<br>TP53 H178Pfs*69<br>TP53 H178Pfs*2<br>TP53 H178Tfs*69<br>TP53 H179Qfs*64<br>TP53 H179Lfs*68<br>TP53 H179Mfs*68<br>TP53 E180Afs*65<br>TP53 E180Sfs*67<br>TP53 R181Pfs*66<br>TP53 R181Lfs*4<br>TP53 C182Afs*65<br>TP53 S183Rfs*2<br>TP53 D184Efs*24<br>TP53 D184Afs*62<br>TP53 D184Vfs*63<br>TP53 D184Ifs*63<br>TP53 S185Rfs*23<br>TP53 S185Tfs*62<br>TP53 S185Afs*62<br>TP53 D186Wfs*22<br>TP53 D186Mfs*61<br>TP53 G187Afs*21<br>TP53 G187Vfs*60<br>TP53 L188Pfs*58<br>TP53 L188Rfs*59<br>TP53 L188Pfs*19<br>TP53 L188Wfs*59<br>TP53 A189Dfs*14<br>TP53 A189Vfs*53<br>TP53 A189Pfs*19<br>TP53 A189Pfs*58<br>TP53 P190Sfs*12<br>TP53 P190Lfs*53<br>TP53 P190Sfs*17<br>TP53 P190Lfs*57<br>TP53 P191Lfs*53<br>TP53 P191Yfs*14<br>TP53 P191Sfs*15<br>TP53 P191Lfs*56<br>TP53 Q192Afs*16<br>TP53 Q192Sfs*55<br>TP53 H193Qfs*48<br>TP53 L194Sfs*52<br>TP53 L194Hfs*14<br>TP53 I195Cfs*46<br>TP53 I195Kfs*9<br>TP53 I195Wfs*50<br>TP53 I195Mfs*13<br>TP53 I195Sfs*12<br>TP53 I195Tfs*52<br>TP53 I195Sfs*52<br>TP53 I195Pfs*13<br>TP53 R196Ffs*35<br>TP53 R196Ffs*8<br>TP53 R196Cfs*46<br>TP53 R196Sfs*12<br>TP53 R196Efs*51<br>TP53 E198Wfs*44<br>TP53 E198Afs*7<br>TP53 E198Ifs*47<br>TP53 E198Kfs*49<br>TP53 G199Ifs*42<br>TP53 G199Ffs*8<br>TP53 G199Efs*48<br>TP53 N200Vfs*4<br>TP53 N200Ifs*47<br>TP53 L201Afs*7<br>TP53 L201Cfs*46<br>TP53 V203Wfs*44<br>TP53 V203Gfs*5<br>TP53 E204Tfs*39<br>TP53 E204Wfs*41<br>TP53 E204Vfs*4<br>TP53 E204Sfs*43<br>TP53 Y205Tfs*37<br>TP53 Y205Ifs*42<br>TP53 L206Ffs*35<br>TP53 L206Wfs*41<br>TP53 D207Efs*6<br>TP53 D207Kfs*6<br>TP53 D207Afs*39<br>TP53 D207Gfs*8<br>TP53 D207Mfs*40<br>TP53 D208Ffs*35<br>TP53 D208Efs*38<br>TP53 D208Efs*7<br>TP53 D208Afs*39<br>TP53 R209Sfs*5<br>TP53 R209Cfs*6<br>TP53 R209Ffs*35<br>TP53 R209Lfs*36<br>TP53 R209Hfs*5<br>TP53 R209Kfs*38<br>TP53 R209Kfs*6<br>TP53 N210Ffs*35<br>TP53 N210Kfs*37<br>TP53 N210Hfs*5<br>TP53 N210Tfs*37<br>TP53 T211Pfs*28<br>TP53 T211Ifs*33<br>TP53 T211Ifs*4<br>TP53 T211Lfs*36<br>TP53 T211Ffs*4<br>TP53 F212Sfs*3<br>TP53 R213Vfs*32<br>TP53 R213Tfs*2<br>TP53 R213Dfs*34<br>TP53 H214Rfs*25<br>TP53 H214Cfs*29<br>TP53 H214Gfs*5<br>TP53 H214Qfs*7<br>TP53 H214Lfs*33<br>TP53 H214Ifs*33<br>TP53 S215Mfs*27<br>TP53 S215Cfs*29<br>TP53 S215Wfs*31<br>TP53 S215Mfs*32<br>TP53 S215Cfs*6<br>TP53 S215Vfs*32<br>TP53 V216Gfs*4<br>TP53 V216Afs*28<br>TP53 V216Gfs*31<br>TP53 V216Gfs*5<br>TP53 V217Gfs*30<br>TP53 V218Sfs*26<br>TP53 V218Cfs*29<br>TP53 Y220Rfs*25<br>TP53 Y220Mfs*27<br>TP53 E221Gfs*25<br>TP53 E221Afs*2<br>TP53 E221Gfs*26<br>TP53 E221Sfs*26<br>TP53 P222Gfs*4<br>TP53 P222Lfs*24<br>TP53 P222Rfs*25<br>TP53 P223Lfs*24<br>TP53 E224Rfs*23<br>TP53 E224Gfs*4<br>TP53 V225Gfs*20<br>TP53 V225Ffs*23<br>TP53 V225Wfs*3<br>TP53 V225Lfs*22<br>TP53 G226Dfs*3<br>TP53 G226Pfs*17<br>TP53 G226Afs*21<br>TP53 S227Hfs*9<br>TP53 S227Lfs*20<br>TP53 D228Tfs*12<br>TP53 D228Lfs*11<br>TP53 D228Vfs*18<br>TP53 D228Tfs*19<br>TP53 C229Yfs*8<br>TP53 C229Lfs*18<br>TP53 C229Yfs*10<br>TP53 C229Vfs*18<br>TP53 T230Lfs*6<br>TP53 T230Pfs*17<br>TP53 T230Hfs*9<br>TP53 T231Pfs*16<br>TP53 I232Qfs*5<br>TP53 I232Sfs*15<br>TP53 H233Pfs*6<br>TP53 H233Lfs*6<br>TP53 H233Tfs*14<br>TP53 Y234Tfs*11<br>TP53 Y234Lfs*4<br>TP53 Y234Qfs*5<br>TP53 N235Lfs*4<br>TP53 N235Tfs*12<br>TP53 Y236Tfs*11<br>TP53 M237Vfs*9<br>TP53 M237Sfs*10<br>TP53 M237Cfs*10<br>TP53 M237Vfs*2<br>TP53 C238Hfs*21<br>TP53 C238Vfs*9<br>TP53 N239Kfs*15<br>TP53 N239Wfs*4<br>TP53 N239Kfs*22<br>TP53 N239Afs*5<br>TP53 N239Lfs*22<br>TP53 N239Pfs*6<br>TP53 N239Tfs*8<br>TP53 S240Ffs*23<br>TP53 S240Vfs*7<br>TP53 S241Wfs*19<br>TP53 S241Lfs*22<br>TP53 S241Pfs*6<br>TP53 C242Tfs*98<br>TP53 C242Hfs*18<br>TP53 C242Gfs*20<br>TP53 C242Afs*5<br>TP53 C242Hfs*21<br>TP53 M243Hfs*18<br>TP53 M243Wfs*4<br>TP53 G244Efs*17<br>TP53 G244Rfs*19<br>TP53 G244Afs*3<br>TP53 G245Afs*14<br>TP53 G245Pfs*16<br>TP53 G245Efs*17<br>TP53 G245Afs*2<br>TP53 M246Ifs*92<br>TP53 M246Ifs*99<br>TP53 N247Rfs*97<br>TP53 N247Tfs*98<br>TP53 R248Pfs*92<br>TP53 R248Pfs*95<br>TP53 R248Qfs*15<br>TP53 R248Gfs*97<br>TP53 R249Tfs*14<br>TP53 R249Sfs*96<br>TP53 R249Gfs*96<br>TP53 R249Afs*14<br>TP53 I251Tfs*94<br>TP53 I251Pfs*12<br>TP53 I251Hfs*11<br>TP53 I251Sfs*94<br>TP53 L252Pfs*92<br>TP53 L252Sfs*93<br>TP53 T253Qfs*3<br>TP53 T253Sfs*91<br>TP53 T253Pfs*92<br>TP53 I254Tfs*7<br>TP53 I254Hfs*8<br>TP53 I254Sfs*91<br>TP53 I255Hfs*8<br>TP53 I255Sfs*90<br>TP53 T256Kfs*87<br>TP53 T256Nfs*89<br>TP53 T256Hfs*89<br>TP53 L257Vfs*84<br>TP53 L257Pfs*85<br>TP53 L257Rfs*6<br>TP53 L257Gfs*6<br>TP53 L257Wfs*88<br>TP53 E258Pfs*85<br>TP53 E258Kfs*87<br>TP53 D259Qfs*3<br>TP53 D259Afs*86<br>TP53 D259Tfs*86<br>TP53 S260Pfs*85<br>TP53 S260Qfs*3<br>TP53 S261Vfs*84<br>TP53 G262Lfs*2<br>TP53 G262Wfs*80<br>TP53 G262Vfs*83<br>TP53 N263Tfs*5<br>TP53 N263Tfs*7<br>TP53 N263Tfs*8<br>TP53 N263Ifs*82<br>TP53 L264Hfs*81<br>TP53 L264Yfs*81<br>TP53 L264Tfs*7<br>TP53 L265Pfs*5<br>TP53 L265Wfs*80<br>TP53 G266Efs*4<br>TP53 G266Dfs*<span class=\"highlighting\" >79</span><br>TP53 R267Efs*65<br>TP53 R267Gfs*78<br>TP53 N268Pfs*45<br>TP53 N268Tfs*77<br>TP53 N268Qfs*3<br>TP53 S269Rfs*21<br>TP53 S269Cfs*32<br>TP53 S269Gfs*34<br>TP53 S269Rfs*74<br>TP53 S269Lfs*75<br>TP53 S269Tfs*76<br>TP53 F270Lfs*72<br>TP53 F270Vfs*72<br>TP53 E271Gfs*73<br>TP53 E271Gfs*74<br>TP53 E271Gfs*34<br>TP53 V272Gfs*73<br>TP53 V272Afs*33<br>TP53 V272Cfs*73<br>TP53 R273Lfs*72<br>TP53 R273Vfs*72<br>TP53 R273Cfs*32<br>TP53 R273Ffs*71<br>TP53 V274Ffs*71<br>TP53 C275Gfs*20<br>TP53 C275Lfs*67<br>TP53 C275Lfs*70<br>TP53 C275Vfs*70<br>TP53 A276Tfs*64<br>TP53 A276Vfs*68<br>TP53 A276Lfs*29<br>TP53 C277Lfs*67<br>TP53 C277Ffs*68<br>TP53 C277Vfs*68<br>TP53 P278Wfs*27<br>TP53 P278Lfs*67<br>TP53 G279Kfs*59<br>TP53 G279Pfs*24<br>TP53 G279Efs*65<br>TP53 G279Efs*26<br>TP53 R280Afs*62<br>TP53 R280Tfs*64<br>TP53 R280Efs*65<br>TP53 D281Efs*18<br>TP53 D281Tfs*64<br>TP53 D281Pfs*24<br>TP53 R282Afs*23<br>TP53 R282Gfs*63<br>TP53 R283Pfs*16<br>TP53 R283Sfs*56<br>TP53 R283Kfs*59<br>TP53 R283Afs*62<br>TP53 R283Hfs*22<br>TP53 T284Ifs*57<br>TP53 T284Rfs*19<br>TP53 T284Qfs*61<br>TP53 T284Rfs*21<br>TP53 E285Rfs*13<br>TP53 E285Rfs*54<br>TP53 E285Rfs*60<br>TP53 E285Gfs*20<br>TP53 E286Sfs*17<br>TP53 E286Kfs*59<br>TP53 E287Kfs*53<br>TP53 E287Sfs*17<br>TP53 N288Kfs*15<br>TP53 N288Efs*14<br>TP53 N288Rfs*13<br>TP53 N288Tfs*55<br>TP53 N288Afs*55<br>TP53 N288Qfs*15<br>TP53 N288Sfs*17<br>TP53 N288Ifs*57<br>TP53 L289Pfs*56<br>TP53 L289Sfs*56<br>TP53 R290Lfs*50<br>TP53 R290Gfs*12<br>TP53 R290Kfs*53<br>TP53 R290Qfs*15<br>TP53 R290Afs*55<br>TP53 K291Nfs*49<br>TP53 K291Tfs*48<br>TP53 K291Sfs*51<br>TP53 K291Gfs*12<br>TP53 K291Rfs*54<br>TP53 K292Nfs*7<br>TP53 K292Rfs*13<br>TP53 K292Gfs*52<br>TP53 G293Efs*3<br>TP53 E294Afs*11<br>TP53 E294Sfs*51<br>TP53 P295Lfs*50<br>TP53 H296Rfs*8<br>TP53 H296Tfs*49<br>TP53 H297Pfs*48<br>TP53 H297Tfs*48<br>TP53 E298Gfs*43<br>TP53 E298Dfs*7<br>TP53 E298Dfs*47<br>TP53 E298Cfs*46<br>TP53 E298Sfs*47<br>TP53 L299Hfs*2<br>TP53 L299Rfs*46<br>TP53 L299Afs*6<br>TP53 L299Cfs*46<br>TP53 P300Qfs*44<br>TP53 P301Lfs*41<br>TP53 P301Rfs*4<br>TP53 P301Qfs*44<br>TP53 G302Hfs*2<br>TP53 G302Afs*42<br>TP53 S303Afs*42<br>TP53 T304Ifs*41<br>TP53 T304Lfs*41<br>TP53 R306Efs*39<br>TP53 A307Tfs*29<br>TP53 L308Pfs*15<br>TP53 L308Afs*28<br>TP53 P309Qfs*26<br>TP53 N310Kfs*26<br>TP53 N310Tfs*35<br>TP53 N311Kfs*34<br>TP53 N311Tfs*34<br>TP53 T312Pfs*20<br>TP53 T312Pfs*33<br>TP53 S313Afs*32<br>TP53 S314Rfs*25<br>TP53 S314Lfs*22<br>TP53 S315Wfs*22<br>TP53 S315Nfs*24<br>TP53 S315Lfs*30<br>TP53 P316Afs*19<br>TP53 Q317Hfs*28<br>TP53 Q317Rfs*28<br>TP53 Q317Afs*19<br>TP53 Q317Sfs*28<br>TP53 P318Efs*16<br>TP53 K319Rfs*26<br>TP53 K320Mfs*21<br>TP53 K320Rfs*25<br>TP53 K321Nfs*24<br>TP53 P322Hfs*23<br>TP53 L323Wfs*22<br>TP53 D324Vfs*21",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          },
+          {
+            "dbId": "9945017",
+            "stId": "R-HSA-9945017",
+            "id": "R-HSA-9945017",
+            "name": "KMT2D LOF Variants Do Not Bind WRAD Complex Components",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "<p><b><u>SUMMARY FOR MISSENSE VARIANTS</u></b></p><p>Missense mutations in the ZF, PHD7, FYRN, FYRC, WIN and SET domains at the C-terminal of KMT2D impair its ability to bind to the WRAD complex.</p><p>Functionally tested KMT2D mutants that are unable to bind to the WRAD complex include:</p><p><table><table border = “1”><tr><b>Table of KMT2D missense variants in Kabuki syndrome functionally tested for loss of WRAD binding</b></tr><tr><th>Missense variant name</th><th>Literature reference with functional evidence</th><th>ACMG/AMP pathogenicity criterion (Richards et al. 2015)</th></tr><tr><td>KMT2D H5059P</td><td>Cocciadiferro et al. 2018</td><td>PS3</td></tr><tr><td>KMT2D T5098P</td><td>Cocciadiferro et al. 2018</td><td>PS3</td></tr><tr><td>KMT2D G5189R</td><td>Cocciadiferro et al. 2018</td><td>PS3</td></tr><tr><td>KMT2D W5217R</td><td>Cocciadiferro et al. 2018</td><td>PS3</td></tr><tr><td>KMT2D R5340Q</td><td>Cocciadiferro et al. 2018</td><td>PS3</td></tr><tr><td>KMT2D E5425K</td><td>Cocciadiferro et al. 2018</td><td>PS3</td></tr><tr><td>KMT2D R5471M</td><td>Cocciadiferro et al. 2018</td><td>PS3</td></tr><tr><td>KMT2D Y5510D</td><td>Cocciadiferro et al. 2018</td><td>PS3</td></tr></table></p><p>The following variants that have not been experimentally characterized are included as candidate members of this set of KMT2D mutants based on sequence similarity:<p></p><table><table border = “1”><tr><b>Table of KMT2D missense variants in Kabuki syndrome that are candidates for loss of WRAD binding</b></tr><tr><th>Missense variant name</th><th>Functionally characterized missense variant affecting identical amino acid residue</th><th>ACMG/AMP pathogenicity criterion (Richards et al. 2015)</th></tr><tr><td>KMT2D H5059R</td><td>KMT2D H5059P</td><td>PM5</td></tr><tr><td>KMT2D H5059Y</td><td>KMT2D H5059P</td><td>PM5</td></tr><tr><td>KMT2D R5340L</td><td>KMT2D R5340Q</td><td>PM5</td></tr><tr><td>KMT2D R5471K</td><td>KMT2D R5471M</td><td>PM5</td></tr><tr><td>KMT2D R5471W</td><td>KMT2D R5471M</td><td>PM5</td></tr><tr><td>KMT2D R5471S</td><td>KMT2D R5471M</td><td>PM5</td></tr><tr><td>KMT2D Y5510C</td><td>KMT2D Y5510D</td><td>PM5</td></tr></table></p><p><b><u>SUMMARY FOR TRUNCATING VARIANTS</u></b></p><p>The entire C-terminal region of KMT2D (residues 4507-5537), which includes the ZF, PHD7, FYRN, FYRC, WIN and SET domains, is involved in binding to the WRAD complex (Dhar et al. 2012). While the impact of truncating mutations on WRAD complex binding has not been tested, the following truncating mutations in KMT2D, located throughout the length of the protein, have been shown to result in mRNA degradation through nonsense-mediated mRNA decay and contribute to haploinsufficiency (Micale et al. 2014).</p><p><table><table border = “1”><tr><b>Table of KMT2D truncating variants in Kabuki syndrome functionally tested for nonsense-mediated decay</b></tr><tr><th>Truncating variant name</th><th>Literature reference with functional evidence</th><th>ACMG/AMP pathogenicity criterion (Richards et al. 2015)</th></tr><tr><td>KMT2D M999Yfs*69</td><td>Micale et al. 2014</td><td>PS3, PM4</td></tr><tr><td>KMT2D K1885Qfs*18</td><td>Micale et al. 2014</td><td>PS3, PM4</td></tr><tr><td>KMT2D R2635*</td><td>Micale et al. 2014</td><td>PS3, PM4</td></tr><tr><td>KMT2D R3321*</td><td>Micale et al. 2014</td><td>PS3, PM4</td></tr><tr><td>KMT2D R3707*</td><td>Micale et al. 2014</td><td>PS3, PM4</td></tr><tr><td>KMT2D Q5008*</td><td>Micale et al. 2014</td><td>PS3, PM4</td></tr><tr><td>KMT2D R5027*</td><td>Micale et al. 2014</td><td>PS3, PM4</td></tr></table></p><p>Many truncating mutations identified in Kabuki syndrome cases are predicted to result in absent or disrupted protein products.  Truncating mutations located closer to the 3’ end of the protein may escape nonsense-mediated mRNA decay; however, the impact of the resulting protein products has not been functionally tested.</p><p>The following functionally uncharacterized nonsense variants of KMT2D and a truncating KMT2D indel, derived from ClinVar (Landrum et al. 2018), are truncated upstream of amino acid position 5027, and have been annotated as candidates:</p><p><table><table border = “1”><tr><b>Table of KMT2D nonsense and truncating indel variants in Kabuki syndrome that are candidates for nonsense-mediated decay</b></tr><tr><th>Nonsense/indel variant name</th><th>ACMG/AMP pathogenicity criterion (Richards et al. 2015)</th></tr><tr><td>KMT2D Q56*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C69*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E86*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W91*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q117*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W141*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S146*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E156*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K287*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L289*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W315*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L434*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E455*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P498*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S510*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E605*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E730*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E830*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E839*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S849*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S940*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1041*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1072*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1074*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1171*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S1180*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1185*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1252*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S1263*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1324*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1402*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C1403*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y1559*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1588*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1615*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S1632*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1663*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1702*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1703*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1717*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1755*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1757*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K1760*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G1823*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1893*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1903*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1922*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y1944*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1957*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G1995*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2004*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D N2025*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W2038*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C2042*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y2060*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y2060*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K2096*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2099*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2166*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2208*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2251*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L2321*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2341*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2410*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2471*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2473*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E2476*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2590*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2645*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2682*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2685*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2687*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2693*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2734*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K2755*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2771*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2796*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2801*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W2818*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2830*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2839*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2876*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2915*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2927*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K2985*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E3008*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E3046*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E3244*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3274*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3277*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3279*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3312*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3322*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3340*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3341*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3364*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3400*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3453*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3460*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3499*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W3513*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3518*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3524*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3604*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3605*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3609*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S3614*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3667*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3683*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S3713*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3717*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3735*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3755*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3756*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3759*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3764*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3774*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3799*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3821*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3839*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3842*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3860*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3878*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3892*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3898*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3901*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3904*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3910*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3911*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3915*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3916*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3919*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3924*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3934*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3936*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3938*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3943*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3949*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3950*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3951*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3956*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3961*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3964*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3968*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R3982*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3988*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3990*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3991*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3993*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4007*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4010*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4090*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4101*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4102*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4157*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4198*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4200*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4221*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4223*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4230*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4233*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4239*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4249*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4270*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4282*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4315*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4316*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4319*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4321*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4322*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4329*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4401*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4405*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4409*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4414*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D I4440*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4456*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4481*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4484*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4503*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K4527*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4536*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4554*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y4606*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4669*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4687*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W4730*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K4768*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W4856*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4859*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D N4861*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4887*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y4896*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4904*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4905*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4935*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4943*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4948*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4958*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4960*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W4982*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W4987*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4997*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R5021*</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4103_Q4104delinsH*</td><td>PVS1, PM4</td></tr></table></p><p>The following functionally uncharacterized frameshift mutants of KMT2D, derived from ClinVar (Landrum et al. 2018) and truncated before amino acid position 5027, have been annotated as candidates:</p><p><table><table border = “1”><tr><b>Table of KMT2D frameshift variants in Kabuki syndrome that are candidates for nonsense-mediated decay.</b></tr><tr><th>Frameshift variant name</th><th>ACMG/AMP pathogenicity criterion (Richards et al. 2015)</th></tr><tr><td>KMT2D A28Cfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D57Tfs*73</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C69Lfs*61</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P99Lfs*31</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S102Afs*28</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S102Afs*28</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S102Efs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C158Wfs*60</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C175Wfs*41</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A180Dfs*40</td><td>PVS1, PM4</td></tr><tr><td>KMT2D I182Hfs*38</td><td>PVS1, PM4</td></tr><tr><td>KMT2D I182Lfs*25</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C197Afs*11</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T199Vfs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G202Afs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P235Qfs*26</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P235Afs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E237Sfs*24</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L238Cfs*23</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y251Lfs*22</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A254Pfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L256Rfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C279Wfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L345Vfs*56</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C346Sfs*17</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S370Tfs*43</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T382Lfs*20</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D383Tfs*19</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G398Vfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P411Tfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K417Nfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A422Qfs*13</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L434Pfs*12</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L434Qfs*496</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P444Rfs*485</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E446Sfs*484</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L449Vfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E455Nfs*475</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R466Tfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E490Nfs*439</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E524Kfs*406</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P544Hfs*383</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L545Rfs*385</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P548Hfs*382</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P583Lfs*347</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S588Tfs*16</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S609Pfs*321</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P647Hfs*283</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L656Rfs*274</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P670Sfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T698Hfs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D704Sfs*26</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E722Sfs*208</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L725Vfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R755Pfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P763Rfs*167</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q773Pfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q809Pfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q836Pfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R845Gfs*85</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L860Vfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L860Rfs*70</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P886Lfs*44</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G921Afs*40</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E958Rfs*11</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P986Tfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S1007Pfs*60</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S1037Pfs*30</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V1064Sfs*55</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V1078Sfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M1098Wfs*21</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S1107Afs*12</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A1109Gfs*2</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D1121Tfs*43</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1181Hfs*31</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1196Tfs*11</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1197Tfs*10</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T1198Lfs*14</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S1217Kfs*33</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1232Rfs*98</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G1235Vfs*95</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L1264Afs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1287Gfs*38</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K1301Nfs*29</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q1302Tfs*23</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1322Lfs*8</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L1366Sfs*9</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M1379Vfs*52</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V1381Gfs*50</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A1390Qfs*27</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A1390Gfs*42</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C1408Vfs*9</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1460Hfs*46</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L1461Tfs*30</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K1466Qfs*25</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G1467Afs*39</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1485Lfs*21</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C1489Vfs*17</td><td>PVS1, PM4</td></tr><tr><td>KMT2D I1509Vfs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V1564Wfs*12</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1571Sfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1580Qfs*13</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W1591Afs*11</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M1605Hfs*26</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1607Tfs*24</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A1624Qfs*98</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1661Sfs*61</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E1661Gfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K1665Nfs*57</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1687Tfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R1709Hfs*25</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K1712Rfs*22</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S1722Rfs*9</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1736Lfs*13</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K1760Afs*26</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G1811Rfs*15</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D1842Efs*10</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1844Rfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1844Rfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V1851Rfs*9</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1866Qfs*10</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D1876Gfs*38</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P1951Rfs*96</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P2029Lfs*18</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2050Ifs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2058Sfs*10</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2058Pfs*36</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y2060Tfs*34</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E2081Dfs*22</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E2081Gfs*16</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K2089Rfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2101Tfs*55</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L2104Pfs*40</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2109Afs*46</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G2114Afs*30</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2119Lfs*25</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2119Rfs*36</td><td>PVS1, PM4</td></tr><tr><td>KMT2D F2142Gfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2170Kfs*94</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T2191Hfs*11</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y2199Ifs*65</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y2199Ifs*65</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y2199Lfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y2199Ffs*65</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2205Nfs*38</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2205Gfs*38</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M2211Nfs*32</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G2224Ifs*17</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E2225Gfs*18</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2237Tfs*28</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G2262Wfs*37</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2269Pfs*15</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2282Gfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2294Gfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L2319Pfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T2323Dfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L2331Pfs*46</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L2331Rfs*8</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L2331Pfs*46</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2335Gfs*42</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E2339Gfs*36</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P2400Lfs*26</td><td>PVS1, PM4</td></tr><tr><td>KMT2D C2395Tfs*29</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2409Lfs*25</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2428Gfs*57</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2431Lfs*53</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2460Vfs*25</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P2470Sfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E2476Kfs*9</td><td>PVS1, PM4</td></tr><tr><td>KMT2D F2494Vfs*12</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2496Sfs*10</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P2502Qfs*41</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T2524Rfs*19</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G2525Dfs*131</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2540Sfs*115</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K2548Nfs*35</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V2551Sfs*32</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P2575Lfs*8</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D2647Tfs*44</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P2662Qfs*29</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M2669Pfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G2668Vfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E2676Afs*47</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P2724Qfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P2738Dfs*32</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2765Pfs*22</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R2771Dfs*16</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M2784Gfs*60</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2811Tfs*34</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2815Pfs*30</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2816Tfs*29</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2826Tfs*29</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T2827Sfs*19</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T2827Ifs*14</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E2844Afs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A2855Gfs*55</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q2876Sfs*34</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T2949Nfs*24</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K2953Nfs*51</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S2969Vfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K2985Sfs*19</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E3004Rfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D3005Gfs*2</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V3073Efs*46</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S3075Ffs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V3089Gfs*9</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A3103Lfs*16</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R3110Sfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K3140Rfs*2</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E3181Rfs*16</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S3199Afs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S3202Efs*13</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K3235Dfs*15</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S3239Yfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P3246Tfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K3258Rfs*72</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3265Sfs*67</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3276Afs*25</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M3295Lfs*39</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G3316Vfs*14</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G3366Wfs*25</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3370Rfs*22</td><td>PVS1, PM4</td></tr><tr><td>KMT2D I3420Nfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L3432Ffs*36</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G3465Dfs*37</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P3466Tfs*2</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3499Rfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L3542Vfs*13</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3546Hfs*112</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A3552Sfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A3552Cfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L3564Afs*27</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L3564Efs*28</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K3565Sfs*93</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3570Sfs*89</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A3593Qfs*65</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L3641Afs*34</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L3657Qfs*89</td><td>PVS1, PM4</td></tr><tr><td>KMT2D F3699Lfs*14</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3726Nfs*23</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V3787Gfs*225</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3796Rfs*34</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A3808Lfs*22</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V3809Cfs*21</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G3819Afs*11</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G3819Lfs*7</td><td>PVS1, PM4</td></tr><tr><td>KMT2D H3824Qfs*187</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3826Cfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3839Pfs*173</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G3844Vfs*37</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3867Afs*145</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3865Pfs*144</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L3880Dfs*131</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M3894Wfs*85</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3913Hfs*66</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3923Hfs*56</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3924Pfs*88</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q3943Hfs*36</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A4014Sfs*23</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G4023Sfs*18</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4056Sfs*10</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4061Dfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4098Qfs*22</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G4112Vfs*8</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4124Hfs*14</td><td>PVS1, PM4</td></tr><tr><td>KMT2D H4132Pfs*10</td><td>PVS1, PM4</td></tr><tr><td>KMT2D H4132Pfs*36</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V4139Cfs*29</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V4139Ffs*28</td><td>PVS1, PM4</td></tr><tr><td>KMT2D M4148Sfs*15</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4156Nfs*5</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4183Afs*151</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4202Rfs*15</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4235Gfs*98</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4246Lfs*32</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4245Dfs*84</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4253Pfs*81</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T4271Afs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4288Lfs*94</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4293Qfs*86</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G4299Dfs*85</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4302Pfs*32</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4319Tfs*14</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4335Pfs*48</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T4339Pfs*45</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T4343Rfs*42</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4364Rfs*20</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4393Kfs*17</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4393Pfs*16</td><td>PVS1, PM4</td></tr><tr><td>KMT2D N4403Wfs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Q4429Sfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K4432Rfs*9</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4433Kfs*54</td><td>PVS1, PM4</td></tr><tr><td>KMT2D I4440Mfs*<span class=\"highlighting\" >79</span></td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4449Pfs*70</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4454Lfs*65</td><td>PVS1, PM4</td></tr><tr><td>KMT2D H4460Ifs*59</td><td>PVS1, PM4</td></tr><tr><td>KMT2D H4460Pfs*60</td><td>PVS1, PM4</td></tr><tr><td>KMT2D G4459Tfs*20</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4507Afs*12</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4515Kfs*60</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4539Rfs*14</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4551Cfs*2</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A4594Pfs*23</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A4599Hfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D K4613Ifs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T4629Pfs*11</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T4629Hfs*18</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4630Hfs*10</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4633Ifs*14</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4666Gfs*23</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4674Rfs*120</td><td>PVS1, PM4</td></tr><tr><td>KMT2D H4685Qfs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D V4691Gfs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D I4705Ffs*4</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4717Gfs*64</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4739Rfs*42</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4750Qfs*47</td><td>PVS1, PM4</td></tr><tr><td>KMT2D Y4758Lfs*24</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T4787Sfs*29</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A4824Pfs*34</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A4835Sfs*2</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T4890Sfs*104</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4901Wfs*94</td><td>PVS1, PM4</td></tr><tr><td>KMT2D A4908Pfs*87</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4909Hfs*86</td><td>PVS1, PM4</td></tr><tr><td>KMT2D S4907Lfs*84</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4918Lfs*77</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4941Ffs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4945Nfs*13</td><td>PVS1, PM4</td></tr><tr><td>KMT2D E4957Nfs*38</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4975Vfs*20</td><td>PVS1, PM4</td></tr><tr><td>KMT2D P4976Sfs*31</td><td>PVS1, PM4</td></tr><tr><td>KMT2D W4982Gfs*13</td><td>PVS1, PM4</td></tr><tr><td>KMT2D R4991Lfs*16</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4992Rfs*3</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L4993Cfs*2</td><td>PVS1, PM4</td></tr><tr><td>KMT2D D5005Mfs*46</td><td>PVS1, PM4</td></tr><tr><td>KMT2D T5018Hfs*6</td><td>PVS1, PM4</td></tr><tr><td>KMT2D L5020Tfs*2</td><td>PVS1, PM4</td></tr></table>",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": true,
+            "hasReferenceEntity": false,
+            "disease": true
+          }
+        ],
+        "typeName": "Reaction",
+        "entriesCount": 11,
+        "rowCount": 11
+      }
+    ],
+    "rowCount": 37,
+    "numberOfGroups": 4,
+    "numberOfMatches": 37
+  }
+}

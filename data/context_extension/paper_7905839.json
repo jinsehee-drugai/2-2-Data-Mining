@@ -1,0 +1,332 @@
+{
+  "retrieved_utc": "2026-11-15T10:02:23.373593+00:00",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A7905839+AND+SRC%3AMED&format=json&resultType=core",
+  "status": 200,
+  "body": {
+    "version": "6.9",
+    "hitCount": 1,
+    "request": {
+      "queryString": "EXT_ID:7905839 AND SRC:MED",
+      "internalQuery": "EXT_ID:7905839 AND SRC:MED",
+      "resultType": "CORE",
+      "cursorMark": "*",
+      "pageSize": 25,
+      "sort": "",
+      "synonym": false
+    },
+    "resultList": {
+      "result": [
+        {
+          "id": "7905839",
+          "source": "MED",
+          "pmid": "7905839",
+          "doi": "10.1016/0014-5793(94)80368-4",
+          "title": "Human mu opiate receptor. cDNA and genomic clones, pharmacologic characterization and chromosomal assignment.",
+          "authorString": "Wang JB, Johnson PS, Persico AM, Hawkins AL, Griffin CA, Uhl GR.",
+          "authorList": {
+            "author": [
+              {
+                "fullName": "Wang JB",
+                "lastName": "Wang",
+                "firstName": "J B",
+                "initials": "JB",
+                "authorAffiliationDetailsList": {
+                  "authorAffiliation": [
+                    {
+                      "affiliation": "Molecular Neurobiology Branch, NIDA, Baltimore, MD 21224."
+                    }
+                  ]
+                }
+              },
+              {
+                "fullName": "Johnson PS",
+                "lastName": "Johnson",
+                "firstName": "P S",
+                "initials": "PS"
+              },
+              {
+                "fullName": "Persico AM",
+                "lastName": "Persico",
+                "firstName": "A M",
+                "initials": "AM",
+                "authorId": {
+                  "type": "ORCID",
+                  "value": "0000-0001-8910-4479"
+                }
+              },
+              {
+                "fullName": "Hawkins AL",
+                "lastName": "Hawkins",
+                "firstName": "A L",
+                "initials": "AL"
+              },
+              {
+                "fullName": "Griffin CA",
+                "lastName": "Griffin",
+                "firstName": "C A",
+                "initials": "CA"
+              },
+              {
+                "fullName": "Uhl GR",
+                "lastName": "Uhl",
+                "firstName": "G R",
+                "initials": "GR"
+              }
+            ]
+          },
+          "authorIdList": {
+            "authorId": [
+              {
+                "type": "ORCID",
+                "value": "0000-0001-8910-4479"
+              }
+            ]
+          },
+          "dataLinksTagsList": {
+            "dataLinkstag": [
+              "altmetrics",
+              "related_data"
+            ]
+          },
+          "journalInfo": {
+            "issue": "2",
+            "volume": "338",
+            "journalIssueId": 761806,
+            "dateOfPublication": "1994 Jan",
+            "monthOfPublication": 1,
+            "yearOfPublication": 1994,
+            "journal": {
+              "medlineAbbreviation": "FEBS Lett",
+              "title": "FEBS letters",
+              "essn": "1873-3468",
+              "issn": "0014-5793",
+              "nlmid": "0155157",
+              "isoabbreviation": "FEBS Lett"
+            },
+            "printPublicationDate": "1994-01-01"
+          },
+          "pubYear": "1994",
+          "pageInfo": "217-222",
+          "abstractText": "A human mu opiate receptor cDNA has been identified from a cerebral cortical cDNA library using sequences from the rat mu opiate receptor cDNA. The human mu opiate receptor (h mu OR1) shares 95% amino acid identity with the rat sequence. The expressed mu OR1 recognized tested opiate drugs and opioid peptides in a sodium- and GTP-sensitive fashion with affinities virtually identical to those displayed by the rat mu opiate receptor. Effects on cyclic AMP are similar to those noted for the rat mu opiate receptor. An 18 kb genomic clone hybridizing with the h mu OR1 cDNA contains 63 and 489 bp exonic sequences flanked by splice donor/acceptor sequences. Analysis of hybridization to DNA prepared from human rodent hybrid cell lines and chromosomal in situ hybridization studies indicate localization to 6q24-25. An MspI polymorphism, producing a 3.7 kb band, may prove useful in assessing this gene's involvement in neuropsychiatric disorders involving opiatergic systems.",
+          "affiliation": "Molecular Neurobiology Branch, NIDA, Baltimore, MD 21224.",
+          "publicationStatus": "ppublish",
+          "language": "eng",
+          "pubModel": "Print",
+          "pubTypeList": {
+            "pubType": [
+              "Comparative Study",
+              "Research Support, U.S. Gov't, P.H.S.",
+              "Journal Article"
+            ]
+          },
+          "meshHeadingList": {
+            "meshHeading": [
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Cerebral Cortex",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "CH",
+                      "qualifierName": "chemistry"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Chromosomes, Human, Pair 6"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Animals"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Humans"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Rats"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "DNA Restriction Enzymes",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Enkephalins",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "ME",
+                      "qualifierName": "metabolism"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Receptors, Opioid, mu",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "GE",
+                      "qualifierName": "genetics"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "PH",
+                      "qualifierName": "physiology"
+                    },
+                    {
+                      "majorTopic_YN": "N",
+                      "abbreviation": "CH",
+                      "qualifierName": "chemistry"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "DNA, Complementary",
+                "meshQualifierList": {
+                  "meshQualifier": [
+                    {
+                      "majorTopic_YN": "Y",
+                      "abbreviation": "CH",
+                      "qualifierName": "chemistry"
+                    }
+                  ]
+                }
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Chromosome Mapping"
+              },
+              {
+                "majorTopic_YN": "Y",
+                "descriptorName": "Cloning, Molecular"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Nucleic Acid Hybridization"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Amino Acid Sequence"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Sequence Homology"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Polymorphism, Restriction Fragment Length"
+              },
+              {
+                "majorTopic_YN": "N",
+                "descriptorName": "Molecular Sequence Data"
+              }
+            ]
+          },
+          "chemicalList": {
+            "chemical": [
+              {
+                "name": "Enkephalins",
+                "registryNumber": "0"
+              },
+              {
+                "name": "DNA, Complementary",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Receptors, Opioid, mu",
+                "registryNumber": "0"
+              },
+              {
+                "name": "Enkephalin, Ala(2)-MePhe(4)-Gly(5)-",
+                "registryNumber": "100929-53-1"
+              },
+              {
+                "name": "DNA Restriction Enzymes",
+                "registryNumber": "EC 3.1.21.-"
+              }
+            ]
+          },
+          "subsetList": {
+            "subset": [
+              {
+                "code": "IM",
+                "name": "Index Medicus"
+              }
+            ]
+          },
+          "fullTextUrlList": {
+            "fullTextUrl": [
+              {
+                "availability": "Free",
+                "availabilityCode": "F",
+                "documentStyle": "pdf",
+                "site": "Unpaywall",
+                "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1016/0014-5793%2894%2980368-4"
+              },
+              {
+                "availability": "Subscription required",
+                "availabilityCode": "S",
+                "documentStyle": "doi",
+                "site": "DOI",
+                "url": "https://doi.org/10.1016/0014-5793(94)80368-4"
+              }
+            ]
+          },
+          "isOpenAccess": "N",
+          "inEPMC": "N",
+          "inPMC": "N",
+          "citedByCount": 194,
+          "hasReferences": "Y",
+          "hasTextMinedTerms": "Y",
+          "hasDbCrossReferences": "Y",
+          "dbCrossReferenceList": {
+            "dbName": [
+              "EMBL",
+              "OMIM",
+              "UNIPROT"
+            ]
+          },
+          "hasPDF": "N",
+          "hasBook": "N",
+          "hasSuppl": "N",
+          "hasLabsLinks": "Y",
+          "hasData": "Y",
+          "authMan": "N",
+          "epmcAuthMan": "N",
+          "nihAuthMan": "N",
+          "hasTMAccessionNumbers": "N",
+          "dateOfCompletion": "1994-03-15",
+          "dateOfCreation": "1994-01-31",
+          "dateOfRevision": "2022-02-28",
+          "firstPublicationDate": "1994-01-01",
+          "firstIndexDate": "2008-01-29",
+          "hasEvaluations": "N"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "retrieved_utc": "2026-11-15T10:03:08.224191+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-6814413",
+  "status": 200,
+  "body": {
+    "dbId": 6814413,
+    "displayName": "G-protein beta subunit [cytosol]",
+    "stId": "R-HSA-6814413",
+    "stIdVersion": "R-HSA-6814413.1",
+    "maxDepth": 2,
+    "name": [
+      "G-protein beta subunit",
+      "GNB"
+    ],
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 70101,
+        "displayName": "cytosol",
+        "accession": "0005829",
+        "databaseName": "GO",
+        "definition": "\"The part of the cytoplasm that does not contain organelles but which does contain other particulate matter, such as protein complexes.\" [GOC:hjd, GOC:jl]",
+        "name": "cytosol",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005829",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "inferredTo": [
+      {
+        "dbId": 10010977,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-MMU-6814413",
+        "stIdVersion": "R-MMU-6814413.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10133239,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-RNO-6814413",
+        "stIdVersion": "R-RNO-6814413.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10271077,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-CFA-6814413",
+        "stIdVersion": "R-CFA-6814413.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10378441,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-BTA-6814413",
+        "stIdVersion": "R-BTA-6814413.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10493040,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-SSC-6814413",
+        "stIdVersion": "R-SSC-6814413.1",
+        "maxDepth": 3,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10605725,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-DRE-6814413",
+        "stIdVersion": "R-DRE-6814413.1",
+        "maxDepth": 3,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10697147,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-XTR-6814413",
+        "stIdVersion": "R-XTR-6814413.1",
+        "maxDepth": 3,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10778626,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-GGA-6814413",
+        "stIdVersion": "R-GGA-6814413.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10889225,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-DME-6814413",
+        "stIdVersion": "R-DME-6814413.1",
+        "maxDepth": 3,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 10962591,
+        "displayName": "G-protein beta subunit [cytosol]",
+        "stId": "R-CEL-6814413",
+        "stIdVersion": "R-CEL-6814413.1",
+        "maxDepth": 2,
+        "name": [
+          "G-protein beta subunit",
+          "GNB"
+        ],
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          6814413
+        ],
+        "className": "Set",
+        "inDisease": false,
+        "schemaClass": "CandidateSet"
+      },
+      {
+        "dbId": 11050335,
+        "displayName": "gpbA [cytosol]",
+        "stId": "R-DDI-6814412",
+        "stIdVersion": "R-DDI-6814412.1",
+        "maxDepth": 1,
+        "name": [
+          "gpbA",
+          "GNB1",
+          "P36408"
+        ],
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          6814413
+        ],
+        "endCoordinate": 340,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      }
+    ],
+    "hasMember": [
+      {
+        "dbId": 6814412,
+        "displayName": "GNB1 [cytosol]",
+        "stId": "R-HSA-6814412",
+        "stIdVersion": "R-HSA-6814412.1",
+        "maxDepth": 1,
+        "name": [
+          "GNB1",
+          "G-protein beta-1 subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "memberOf": [
+          6814413
+        ],
+        "endCoordinate": 340,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "hasCandidate": [
+      {
+        "dbId": 6814421,
+        "displayName": "GNB2 [cytosol]",
+        "stId": "R-HSA-6814421",
+        "stIdVersion": "R-HSA-6814421.1",
+        "maxDepth": 1,
+        "name": [
+          "GNB2",
+          "G-protein beta-2 subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          6814413
+        ],
+        "endCoordinate": 340,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 6814414,
+        "displayName": "GNB3 [cytosol]",
+        "stId": "R-HSA-6814414",
+        "stIdVersion": "R-HSA-6814414.1",
+        "maxDepth": 1,
+        "name": [
+          "GNB3",
+          "G-protein beta-3 subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          6814413
+        ],
+        "endCoordinate": 340,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 6814417,
+        "displayName": "GNB4 [cytosol]",
+        "stId": "R-HSA-6814417",
+        "stIdVersion": "R-HSA-6814417.1",
+        "maxDepth": 1,
+        "name": [
+          "GNB4",
+          "G-protein beta-4 subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          6814413
+        ],
+        "endCoordinate": 340,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 2,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      },
+      {
+        "dbId": 6814416,
+        "displayName": "GNB5 [cytosol]",
+        "stId": "R-HSA-6814416",
+        "stIdVersion": "R-HSA-6814416.1",
+        "maxDepth": 1,
+        "name": [
+          "GNB5",
+          "G-protein beta-5 subunit"
+        ],
+        "speciesName": "Homo sapiens",
+        "candidateOf": [
+          6814413
+        ],
+        "endCoordinate": 395,
+        "referenceType": "ReferenceGeneProduct",
+        "startCoordinate": 1,
+        "className": "Protein",
+        "inDisease": false,
+        "schemaClass": "EntityWithAccessionedSequence"
+      }
+    ],
+    "className": "Set",
+    "inDisease": false,
+    "schemaClass": "CandidateSet"
+  }
+}

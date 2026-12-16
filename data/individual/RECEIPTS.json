@@ -1,0 +1,820 @@
+[
+ {
+  "name": "gnomad_OPRM1_constraint",
+  "url": "https://gnomad.broadinstitute.org/api",
+  "post": {
+   "query": "{gene(gene_symbol:\"OPRM1\",reference_genome:GRCh38){gene_id symbol gnomad_constraint{exp_lof obs_lof oe_lof oe_lof_upper pLI}}}"
+  },
+  "http": 200,
+  "bytes": 217,
+  "file": "raw/gnomad_OPRM1_constraint.json",
+  "seconds": 8.8,
+  "retrieved": "2026-12-12T03:50:57"
+ },
+ {
+  "name": "opentargets_OPRM1_diseases",
+  "url": "https://api.platform.opentargets.org/api/v4/graphql",
+  "post": {
+   "query": "{target(ensemblId:\"ENSG00000112038\"){approvedSymbol associatedDiseases(page:{index:0,size:200}){count rows{score datatypeScores{id score} disease{id name}}}}}"
+  },
+  "http": 200,
+  "bytes": 36960,
+  "file": "raw/opentargets_OPRM1_diseases.json",
+  "seconds": 0.7,
+  "retrieved": "2026-12-12T03:50:57"
+ },
+ {
+  "name": "vep_rs1045642",
+  "url": "https://rest.ensembl.org/vep/human/id/rs1045642?content-type=application/json&sift=1&polyphen=1",
+  "post": null,
+  "http": 200,
+  "bytes": 27896,
+  "file": "raw/vep_rs1045642.json",
+  "seconds": 3.0,
+  "retrieved": "2026-12-12T03:51:00"
+ },
+ {
+  "name": "vep_rs2032582",
+  "url": "https://rest.ensembl.org/vep/human/id/rs2032582?content-type=application/json&sift=1&polyphen=1",
+  "post": null,
+  "http": 200,
+  "bytes": 21676,
+  "file": "raw/vep_rs2032582.json",
+  "seconds": 9.0,
+  "retrieved": "2026-12-12T03:51:09"
+ },
+ {
+  "name": "vep_rs1128503",
+  "url": "https://rest.ensembl.org/vep/human/id/rs1128503?content-type=application/json&sift=1&polyphen=1",
+  "post": null,
+  "http": 200,
+  "bytes": 9785,
+  "file": "raw/vep_rs1128503.json",
+  "seconds": 1.8,
+  "retrieved": "2026-12-12T03:51:11"
+ },
+ {
+  "name": "vep_rs1799971",
+  "url": "https://rest.ensembl.org/vep/human/id/rs1799971?content-type=application/json&sift=1&polyphen=1",
+  "post": null,
+  "http": 200,
+  "bytes": 11249,
+  "file": "raw/vep_rs1799971.json",
+  "seconds": 1.5,
+  "retrieved": "2026-12-12T03:51:12"
+ },
+ {
+  "name": "vep_rs4680",
+  "url": "https://rest.ensembl.org/vep/human/id/rs4680?content-type=application/json&sift=1&polyphen=1",
+  "post": null,
+  "http": 200,
+  "bytes": 22138,
+  "file": "raw/vep_rs4680.json",
+  "seconds": 1.9,
+  "retrieved": "2026-12-12T03:51:14"
+ },
+ {
+  "name": "vep_rs2242480",
+  "url": "https://rest.ensembl.org/vep/human/id/rs2242480?content-type=application/json&sift=1&polyphen=1",
+  "post": null,
+  "http": 200,
+  "bytes": 11715,
+  "file": "raw/vep_rs2242480.json",
+  "seconds": 17.7,
+  "retrieved": "2026-12-12T03:51:32"
+ },
+ {
+  "name": "ctgov_NCT03747341",
+  "url": "https://clinicaltrials.gov/api/v2/studies/NCT03747341?format=json",
+  "post": null,
+  "http": 200,
+  "bytes": 23028,
+  "file": "raw/ctgov_NCT03747341.json",
+  "seconds": 0.3,
+  "retrieved": "2026-12-12T03:51:32"
+ },
+ {
+  "name": "dbsnp_rs1045642",
+  "url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1045642",
+  "post": null,
+  "http": 200,
+  "bytes": 123849,
+  "file": "raw/dbsnp_rs1045642.json",
+  "seconds": 1.3,
+  "retrieved": "2026-12-12T03:51:34"
+ },
+ {
+  "name": "dbsnp_rs2032582",
+  "url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2032582",
+  "post": null,
+  "http": 200,
+  "bytes": 113878,
+  "file": "raw/dbsnp_rs2032582.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:51:35"
+ },
+ {
+  "name": "dbsnp_rs1128503",
+  "url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1128503",
+  "post": null,
+  "http": 200,
+  "bytes": 112026,
+  "file": "raw/dbsnp_rs1128503.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:51:36"
+ },
+ {
+  "name": "gtex_geneid_OPRM1",
+  "url": "https://gtexportal.org/api/v2/reference/gene?geneId=OPRM1&gencodeVersion=v26&genomeBuild=GRCh38%2Fhg38&page=0&itemsPerPage=10",
+  "http": 200,
+  "bytes": 471,
+  "file": "raw/gtex_geneid_OPRM1.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:09"
+ },
+ {
+  "name": "gtex_geneid_ARRB2",
+  "url": "https://gtexportal.org/api/v2/reference/gene?geneId=ARRB2&gencodeVersion=v26&genomeBuild=GRCh38%2Fhg38&page=0&itemsPerPage=10",
+  "http": 200,
+  "bytes": 459,
+  "file": "raw/gtex_geneid_ARRB2.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:52:11"
+ },
+ {
+  "name": "gtex_geneid_COMT",
+  "url": "https://gtexportal.org/api/v2/reference/gene?geneId=COMT&gencodeVersion=v26&genomeBuild=GRCh38%2Fhg38&page=0&itemsPerPage=10",
+  "http": 200,
+  "bytes": 475,
+  "file": "raw/gtex_geneid_COMT.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:12"
+ },
+ {
+  "name": "gtex_geneid_ABCB1",
+  "url": "https://gtexportal.org/api/v2/reference/gene?geneId=ABCB1&gencodeVersion=v26&genomeBuild=GRCh38%2Fhg38&page=0&itemsPerPage=10",
+  "http": 200,
+  "bytes": 487,
+  "file": "raw/gtex_geneid_ABCB1.json",
+  "seconds": 0.9,
+  "retrieved": "2026-12-12T03:52:12"
+ },
+ {
+  "name": "gtex_geneid_CYP3A4",
+  "url": "https://gtexportal.org/api/v2/reference/gene?geneId=CYP3A4&gencodeVersion=v26&genomeBuild=GRCh38%2Fhg38&page=0&itemsPerPage=10",
+  "http": 200,
+  "bytes": 495,
+  "file": "raw/gtex_geneid_CYP3A4.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:13"
+ },
+ {
+  "name": "gtex_geneid_OPRD1",
+  "url": "https://gtexportal.org/api/v2/reference/gene?geneId=OPRD1&gencodeVersion=v26&genomeBuild=GRCh38%2Fhg38&page=0&itemsPerPage=10",
+  "http": 200,
+  "bytes": 471,
+  "file": "raw/gtex_geneid_OPRD1.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:15"
+ },
+ {
+  "name": "gtex_eqtl_OPRM1_Brain_Nucleus_accumbens_basal_ganglia",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000112038.17&tissueSiteDetailId=Brain_Nucleus_accumbens_basal_ganglia&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_OPRM1_Brain_Nucleus_accumbens_basal_ganglia.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:16"
+ },
+ {
+  "name": "gtex_eqtl_OPRM1_Brain_Frontal_Cortex_BA9",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000112038.17&tissueSiteDetailId=Brain_Frontal_Cortex_BA9&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_OPRM1_Brain_Frontal_Cortex_BA9.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:52:17"
+ },
+ {
+  "name": "gtex_eqtl_OPRM1_Brain_Cortex",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000112038.17&tissueSiteDetailId=Brain_Cortex&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_OPRM1_Brain_Cortex.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:52:18"
+ },
+ {
+  "name": "gtex_eqtl_OPRM1_Whole_Blood",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000112038.17&tissueSiteDetailId=Whole_Blood&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_OPRM1_Whole_Blood.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:52:19"
+ },
+ {
+  "name": "gtex_eqtl_OPRM1_Liver",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000112038.17&tissueSiteDetailId=Liver&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_OPRM1_Liver.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:20"
+ },
+ {
+  "name": "gtex_eqtl_ARRB2_Brain_Nucleus_accumbens_basal_ganglia",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000141480.17&tissueSiteDetailId=Brain_Nucleus_accumbens_basal_ganglia&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_ARRB2_Brain_Nucleus_accumbens_basal_ganglia.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:21"
+ },
+ {
+  "name": "gtex_eqtl_ARRB2_Brain_Frontal_Cortex_BA9",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000141480.17&tissueSiteDetailId=Brain_Frontal_Cortex_BA9&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_ARRB2_Brain_Frontal_Cortex_BA9.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:22"
+ },
+ {
+  "name": "gtex_eqtl_ARRB2_Brain_Cortex",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000141480.17&tissueSiteDetailId=Brain_Cortex&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 1071,
+  "file": "raw/gtex_eqtl_ARRB2_Brain_Cortex.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:52:23"
+ },
+ {
+  "name": "gtex_eqtl_ARRB2_Whole_Blood",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000141480.17&tissueSiteDetailId=Whole_Blood&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 81084,
+  "file": "raw/gtex_eqtl_ARRB2_Whole_Blood.json",
+  "seconds": 1.4,
+  "retrieved": "2026-12-12T03:52:24"
+ },
+ {
+  "name": "gtex_eqtl_ARRB2_Liver",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000141480.17&tissueSiteDetailId=Liver&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_ARRB2_Liver.json",
+  "seconds": 0.4,
+  "retrieved": "2026-12-12T03:52:25"
+ },
+ {
+  "name": "gtex_eqtl_COMT_Brain_Nucleus_accumbens_basal_ganglia",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000093010.13&tissueSiteDetailId=Brain_Nucleus_accumbens_basal_ganglia&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_COMT_Brain_Nucleus_accumbens_basal_ganglia.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:26"
+ },
+ {
+  "name": "gtex_eqtl_COMT_Brain_Frontal_Cortex_BA9",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000093010.13&tissueSiteDetailId=Brain_Frontal_Cortex_BA9&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_COMT_Brain_Frontal_Cortex_BA9.json",
+  "seconds": 0.4,
+  "retrieved": "2026-12-12T03:52:26"
+ },
+ {
+  "name": "gtex_eqtl_COMT_Brain_Cortex",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000093010.13&tissueSiteDetailId=Brain_Cortex&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 2056,
+  "file": "raw/gtex_eqtl_COMT_Brain_Cortex.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:27"
+ },
+ {
+  "name": "gtex_eqtl_COMT_Whole_Blood",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000093010.13&tissueSiteDetailId=Whole_Blood&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 13344,
+  "file": "raw/gtex_eqtl_COMT_Whole_Blood.json",
+  "seconds": 1.2,
+  "retrieved": "2026-12-12T03:52:28"
+ },
+ {
+  "name": "gtex_eqtl_COMT_Liver",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000093010.13&tissueSiteDetailId=Liver&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 1155,
+  "file": "raw/gtex_eqtl_COMT_Liver.json",
+  "seconds": 0.5,
+  "retrieved": "2026-12-12T03:52:29"
+ },
+ {
+  "name": "gtex_eqtl_ABCB1_Brain_Nucleus_accumbens_basal_ganglia",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000085563.14&tissueSiteDetailId=Brain_Nucleus_accumbens_basal_ganglia&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_ABCB1_Brain_Nucleus_accumbens_basal_ganglia.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:52:30"
+ },
+ {
+  "name": "gtex_eqtl_ABCB1_Brain_Frontal_Cortex_BA9",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000085563.14&tissueSiteDetailId=Brain_Frontal_Cortex_BA9&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_ABCB1_Brain_Frontal_Cortex_BA9.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:52:31"
+ },
+ {
+  "name": "gtex_eqtl_ABCB1_Brain_Cortex",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000085563.14&tissueSiteDetailId=Brain_Cortex&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_ABCB1_Brain_Cortex.json",
+  "seconds": 0.4,
+  "retrieved": "2026-12-12T03:52:31"
+ },
+ {
+  "name": "gtex_eqtl_ABCB1_Whole_Blood",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000085563.14&tissueSiteDetailId=Whole_Blood&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 750,
+  "file": "raw/gtex_eqtl_ABCB1_Whole_Blood.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:32"
+ },
+ {
+  "name": "gtex_eqtl_ABCB1_Liver",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000085563.14&tissueSiteDetailId=Liver&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_ABCB1_Liver.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:33"
+ },
+ {
+  "name": "gtex_eqtl_CYP3A4_Brain_Nucleus_accumbens_basal_ganglia",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000160868.14&tissueSiteDetailId=Brain_Nucleus_accumbens_basal_ganglia&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_CYP3A4_Brain_Nucleus_accumbens_basal_ganglia.json",
+  "seconds": 0.9,
+  "retrieved": "2026-12-12T03:52:34"
+ },
+ {
+  "name": "gtex_eqtl_CYP3A4_Brain_Frontal_Cortex_BA9",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000160868.14&tissueSiteDetailId=Brain_Frontal_Cortex_BA9&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_CYP3A4_Brain_Frontal_Cortex_BA9.json",
+  "seconds": 0.4,
+  "retrieved": "2026-12-12T03:52:35"
+ },
+ {
+  "name": "gtex_eqtl_CYP3A4_Brain_Cortex",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000160868.14&tissueSiteDetailId=Brain_Cortex&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_CYP3A4_Brain_Cortex.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:36"
+ },
+ {
+  "name": "gtex_eqtl_CYP3A4_Whole_Blood",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000160868.14&tissueSiteDetailId=Whole_Blood&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_CYP3A4_Whole_Blood.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T03:52:37"
+ },
+ {
+  "name": "gtex_eqtl_CYP3A4_Liver",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000160868.14&tissueSiteDetailId=Liver&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_CYP3A4_Liver.json",
+  "seconds": 0.5,
+  "retrieved": "2026-12-12T03:52:37"
+ },
+ {
+  "name": "gtex_eqtl_OPRD1_Brain_Nucleus_accumbens_basal_ganglia",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000116329.10&tissueSiteDetailId=Brain_Nucleus_accumbens_basal_ganglia&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_OPRD1_Brain_Nucleus_accumbens_basal_ganglia.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T03:52:38"
+ },
+ {
+  "name": "gtex_eqtl_OPRD1_Brain_Frontal_Cortex_BA9",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000116329.10&tissueSiteDetailId=Brain_Frontal_Cortex_BA9&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_OPRD1_Brain_Frontal_Cortex_BA9.json",
+  "seconds": 0.9,
+  "retrieved": "2026-12-12T03:52:39"
+ },
+ {
+  "name": "gtex_eqtl_OPRD1_Brain_Cortex",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000116329.10&tissueSiteDetailId=Brain_Cortex&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 4928,
+  "file": "raw/gtex_eqtl_OPRD1_Brain_Cortex.json",
+  "seconds": 0.9,
+  "retrieved": "2026-12-12T03:52:40"
+ },
+ {
+  "name": "gtex_eqtl_OPRD1_Whole_Blood",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000116329.10&tissueSiteDetailId=Whole_Blood&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 17120,
+  "file": "raw/gtex_eqtl_OPRD1_Whole_Blood.json",
+  "seconds": 1.3,
+  "retrieved": "2026-12-12T03:52:42"
+ },
+ {
+  "name": "gtex_eqtl_OPRD1_Liver",
+  "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000116329.10&tissueSiteDetailId=Liver&datasetId=gtex_v8&page=0&itemsPerPage=250",
+  "http": 200,
+  "bytes": 99,
+  "file": "raw/gtex_eqtl_OPRD1_Liver.json",
+  "seconds": 0.4,
+  "retrieved": "2026-12-12T03:52:42"
+ },
+ {
+  "name": "aopwiki_aop233",
+  "url": "https://aopwiki.org/aops/233.json",
+  "post": null,
+  "http": 200,
+  "bytes": 1584,
+  "file": "raw/aopwiki_aop233.json",
+  "seconds": 1.0,
+  "retrieved": "2026-12-12T04:07:01"
+ },
+ {
+  "name": "aopwiki_aop234",
+  "url": "https://aopwiki.org/aops/234.json",
+  "post": null,
+  "http": 200,
+  "bytes": 1599,
+  "file": "raw/aopwiki_aop234.json",
+  "seconds": 0.6,
+  "retrieved": "2026-12-12T04:07:02"
+ },
+ {
+  "name": "pubchem_buprenorphine_toxicity",
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/644073/JSON?heading=Toxicity",
+  "post": null,
+  "http": 200,
+  "bytes": 142786,
+  "file": "raw/pubchem_buprenorphine_toxicity.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T04:07:03"
+ },
+ {
+  "name": "pubchem_fentanyl_toxicity",
+  "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/3345/JSON?heading=Toxicity",
+  "post": null,
+  "http": 200,
+  "bytes": 346763,
+  "file": "raw/pubchem_fentanyl_toxicity.json",
+  "seconds": 1.6,
+  "retrieved": "2026-12-12T04:07:04"
+ },
+ {
+  "name": "chembl_mor_targets",
+  "url": "https://www.ebi.ac.uk/chembl/api/data/target/search.json?q=mu%20opioid%20receptor&limit=50",
+  "post": null,
+  "http": 200,
+  "bytes": 391830,
+  "file": "raw/chembl_mor_targets.json",
+  "seconds": 4.6,
+  "retrieved": "2026-12-12T04:07:09"
+ },
+ {
+  "name": "chembl_mutant_assays",
+  "url": "https://www.ebi.ac.uk/chembl/api/data/assay.json?description__icontains=OPRM1%20mutant&limit=50",
+  "post": null,
+  "http": 200,
+  "bytes": 105,
+  "file": "raw/chembl_mutant_assays.json",
+  "seconds": 6.0,
+  "retrieved": "2026-12-12T04:07:15"
+ },
+ {
+  "name": "rcsb_P35372_entities",
+  "url": "https://search.rcsb.org/rcsbsearch/v2/query?json=%7B%22query%22%3A%20%7B%22type%22%3A%20%22group%22%2C%20%22logical_operator%22%3A%20%22and%22%2C%20%22nodes%22%3A%20%5B%7B%22type%22%3A%20%22terminal%22%2C%20%22service%22%3A%20%22text%22%2C%20%22parameters%22%3A%20%7B%22attribute%22%3A%20%22rcsb_polymer_entity_container_identifiers.reference_sequence_identifiers.database_accession%22%2C%20%22operator%22%3A%20%22exact_match%22%2C%20%22value%22%3A%20%22P35372%22%7D%7D%5D%7D%2C%20%22return_type%22%3A%20%22polymer_entity%22%2C%20%22request_options%22%3A%20%7B%22paginate%22%3A%20%7B%22start%22%3A%200%2C%20%22rows%22%3A%20100%7D%7D%7D",
+  "post": null,
+  "http": 200,
+  "bytes": 2188,
+  "file": "raw/rcsb_P35372_entities.json",
+  "seconds": 0.9,
+  "retrieved": "2026-12-12T04:07:16"
+ },
+ {
+  "name": "kegg_drug_buprenorphine",
+  "url": "https://rest.kegg.jp/get/dr:D00836",
+  "post": null,
+  "http": 200,
+  "bytes": 9169,
+  "file": "raw/kegg_drug_buprenorphine.json",
+  "seconds": 2.8,
+  "retrieved": "2026-12-12T04:07:19"
+ },
+ {
+  "name": "kegg_drug_fentanyl",
+  "url": "https://rest.kegg.jp/get/dr:D00320",
+  "post": null,
+  "http": 200,
+  "bytes": 6400,
+  "file": "raw/kegg_drug_fentanyl.json",
+  "seconds": 0.5,
+  "retrieved": "2026-12-12T04:07:19"
+ },
+ {
+  "name": "aopwiki_aop233_page",
+  "url": "https://aopwiki.org/aops/233",
+  "http": 200,
+  "bytes": 53363,
+  "file": "raw/aopwiki_aop233_page.html",
+  "seconds": 1.9,
+  "retrieved": "2026-12-12T04:08:09"
+ },
+ {
+  "name": "aopwiki_aop234_page",
+  "url": "https://aopwiki.org/aops/234",
+  "http": 200,
+  "bytes": 52779,
+  "file": "raw/aopwiki_aop234_page.html",
+  "seconds": 0.9,
+  "retrieved": "2026-12-12T04:08:10"
+ },
+ {
+  "name": "reactome_OPRM1_search",
+  "url": "https://reactome.org/ContentService/search/query?query=OPRM1&species=Homo%20sapiens",
+  "http": 200,
+  "bytes": 16064,
+  "file": "raw/reactome_OPRM1_search.json",
+  "seconds": 1.3,
+  "retrieved": "2026-12-12T04:09:24"
+ },
+ {
+  "name": "ncbigene_OPRM1",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=gene&id=4988&retmode=json",
+  "http": 200,
+  "bytes": 3950,
+  "file": "raw/ncbigene_OPRM1.json",
+  "seconds": 0.3,
+  "retrieved": "2026-12-12T04:09:24"
+ },
+ {
+  "name": "ols_HP_0002791",
+  "url": "https://www.ebi.ac.uk/ols4/api/ontologies/hp/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FHP_0002791",
+  "http": 200,
+  "bytes": 4588,
+  "file": "raw/ols_HP_0002791.json",
+  "seconds": 1.5,
+  "retrieved": "2026-12-12T04:09:26"
+ },
+ {
+  "name": "ctd_buprenorphine_genes",
+  "url": "https://ctdbase.org/tools/batchQuery.go?inputType=chem&inputTerms=MESH:D002047&report=genes_curated&format=json&actionTypes=ANY",
+  "http": 200,
+  "bytes": 6101,
+  "file": "raw/ctd_buprenorphine_genes.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T04:09:27"
+ },
+ {
+  "name": "ctd_fentanyl_genes",
+  "url": "https://ctdbase.org/tools/batchQuery.go?inputType=chem&inputTerms=MESH:D005283&report=genes_curated&format=json&actionTypes=ANY",
+  "http": 200,
+  "bytes": 29243,
+  "file": "raw/ctd_fentanyl_genes.json",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T04:09:28"
+ },
+ {
+  "name": "dailymed_buprenorphine_spl",
+  "url": "https://dailymed.nlm.nih.gov/dailymed/services/v2/spls.json?drug_name=buprenorphine&pagesize=5",
+  "http": 200,
+  "bytes": 1338,
+  "file": "raw/dailymed_buprenorphine_spl.json",
+  "seconds": 1.2,
+  "retrieved": "2026-12-12T04:15:07"
+ },
+ {
+  "name": "bindingdb_P35372",
+  "url": "https://bindingdb.org/axis2/services/BDBService/getLigandsByUniprot?uniprot=P35372",
+  "http": 404,
+  "bytes": 196,
+  "file": "raw/bindingdb_P35372.xml",
+  "seconds": 0.7,
+  "retrieved": "2026-12-12T04:15:07"
+ },
+ {
+  "name": "string_OPRM1_partners",
+  "url": "https://string-db.org/api/json/network?identifiers=OPRM1&species=9606",
+  "http": 200,
+  "bytes": 10077,
+  "file": "raw/string_OPRM1_partners.json",
+  "seconds": 1.4,
+  "retrieved": "2026-12-12T04:15:09"
+ },
+ {
+  "name": "fda_unii_buprenorphine",
+  "url": "https://precision.fda.gov/uniisearch/api/srs/substances?name=buprenorphine",
+  "http": 404,
+  "bytes": 7256,
+  "file": "raw/fda_unii_buprenorphine.json",
+  "seconds": 0.9,
+  "retrieved": "2026-12-12T04:15:10"
+ },
+ {
+  "name": "pubmed_pair_indiv",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=20&term=%28buprenorphine%20AND%20fentanyl%29%20AND%20%28respiratory%20depression%29%20AND%20%28%22individual%20differences%22%20OR%20interindividual%20OR%20%22inter-individual%22%20OR%20variability%29",
+  "http": 200,
+  "bytes": 2149,
+  "file": "raw/pubmed_pair_indiv.json",
+  "seconds": 0.3,
+  "retrieved": "2026-12-12T04:15:10"
+ },
+ {
+  "name": "pubmed_pgx_resp",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&retmax=20&term=%28buprenorphine%20OR%20fentanyl%29%20AND%20%22respiratory%20depression%22%20AND%20pharmacogenomic%2A",
+  "http": 200,
+  "bytes": 1006,
+  "file": "raw/pubmed_pgx_resp.json",
+  "seconds": 0.3,
+  "retrieved": "2026-12-12T04:15:10"
+ },
+ {
+  "name": "iuphar_ligand1670",
+  "url": "https://www.guidetopharmacology.org/services/ligands/1670",
+  "http": 401,
+  "bytes": 161,
+  "file": "raw/iuphar_ligand1670.json",
+  "seconds": 1.9,
+  "retrieved": "2026-12-12T04:15:12"
+ },
+ {
+  "name": "incb_site",
+  "url": "https://www.incb.org/incb/en/narcotic-drugs/estimates/estimates.html",
+  "http": 404,
+  "bytes": 21452,
+  "file": "raw/incb_site.html",
+  "seconds": 2.2,
+  "retrieved": "2026-12-12T04:15:14"
+ },
+ {
+  "name": "pubmed_pair_indiv_summary",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=42481912,39726397,33974096,26589431,10668859,2893560",
+  "http": 200,
+  "bytes": 10714,
+  "file": "raw/pubmed_pair_indiv_summary.json",
+  "seconds": 0.4,
+  "retrieved": "2026-12-12T04:15:33"
+ },
+ {
+  "name": "pubmed_pgx_resp_summary",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=40908813,37537419,31250732,22713632,20874462",
+  "http": 200,
+  "bytes": 9949,
+  "file": "raw/pubmed_pgx_resp_summary.json",
+  "seconds": 0.3,
+  "retrieved": "2026-12-12T04:15:33"
+ },
+ {
+  "name": "pubmed_abs_40908813",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=40908813",
+  "http": 200,
+  "bytes": 38657,
+  "file": "raw/pubmed_abs_40908813.xml",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T04:15:55"
+ },
+ {
+  "name": "pubmed_abs_22713632",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=22713632",
+  "http": 200,
+  "bytes": 26897,
+  "file": "raw/pubmed_abs_22713632.xml",
+  "seconds": 0.5,
+  "retrieved": "2026-12-12T04:15:56"
+ },
+ {
+  "name": "pubmed_abs_20874462",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=20874462",
+  "http": 200,
+  "bytes": 8801,
+  "file": "raw/pubmed_abs_20874462.xml",
+  "seconds": 0.5,
+  "retrieved": "2026-12-12T04:15:56"
+ },
+ {
+  "name": "pmc12427432_fulltext",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12427432/fullTextXML",
+  "http": 200,
+  "bytes": 116566,
+  "file": "raw/pmc12427432_fulltext.xml",
+  "seconds": 12.1,
+  "retrieved": "2026-12-12T04:18:21"
+ },
+ {
+  "name": "pmc3428265_fulltext",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3428265/fullTextXML",
+  "http": 500,
+  "bytes": 150,
+  "file": "raw/pmc3428265_fulltext.xml",
+  "seconds": 10.9,
+  "retrieved": "2026-12-12T04:23:53"
+ },
+ {
+  "name": "pmc3428265_suppl_list",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3428265/supplementaryFiles",
+  "http": 200,
+  "bytes": 296,
+  "file": "raw/pmc3428265_suppl_list.zip",
+  "seconds": 17.1,
+  "retrieved": "2026-12-12T04:24:10"
+ },
+ {
+  "name": "pmc3428265_efetch",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3428265&retmode=xml",
+  "http": 200,
+  "bytes": 159503,
+  "file": "raw/pmc3428265_efetch.xml",
+  "seconds": 0.9,
+  "retrieved": "2026-12-12T04:24:25"
+ },
+ {
+  "name": "a118g_16906017",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=16906017",
+  "http": 200,
+  "bytes": 9081,
+  "file": "raw/a118g_16906017.xml",
+  "seconds": 1.1,
+  "retrieved": "2026-12-12T04:37:33"
+ },
+ {
+  "name": "a118g_19791836",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=19791836",
+  "http": 200,
+  "bytes": 12711,
+  "file": "raw/a118g_19791836.xml",
+  "seconds": 0.5,
+  "retrieved": "2026-12-12T04:37:34"
+ },
+ {
+  "name": "a118g_15731588",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=15731588",
+  "http": 200,
+  "bytes": 7822,
+  "file": "raw/a118g_15731588.xml",
+  "seconds": 0.3,
+  "retrieved": "2026-12-12T04:37:34"
+ },
+ {
+  "name": "dbsnp_rs1799971",
+  "url": "https://api.ncbi.nlm.nih.gov/variation/v0/beta/refsnp/1799971",
+  "http": 404,
+  "bytes": 134,
+  "file": "raw/dbsnp_rs1799971.json",
+  "seconds": 0.5,
+  "retrieved": "2026-12-12T04:39:08"
+ },
+ {
+  "name": "dbsnp_rs1799971_efetch",
+  "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=snp&retmode=xml&id=1799971",
+  "http": 200,
+  "bytes": 7655,
+  "file": "raw/dbsnp_rs1799971_efetch.xml",
+  "seconds": 0.5,
+  "retrieved": "2026-12-12T04:39:32"
+ },
+ {
+  "name": "moss_pmc8794186_suppl",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8794186/supplementaryFiles",
+  "http": 200,
+  "bytes": 5669865,
+  "file": "raw/moss_pmc8794186_suppl.zip",
+  "seconds": 37.4,
+  "retrieved": "2026-12-12T04:46:27",
+  "note": "보조자료 전체. 앞서 받았으나 영수증에 안 남겼던 것을 다시 받아 기록"
+ },
+ {
+  "name": "moss_fulltext_epmc",
+  "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8794186/fullTextXML",
+  "http": 200,
+  "bytes": 116551,
+  "file": "raw/moss_fulltext_epmc.xml",
+  "seconds": 26.3,
+  "retrieved": "2026-12-12T04:51:26"
+ }
+]

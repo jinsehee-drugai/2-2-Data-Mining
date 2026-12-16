@@ -1,0 +1,2573 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:21.418565+00:00",
+  "url": "https://rest.uniprot.org/uniprotkb/search?query=gene_exact%3AVGF+AND+organism_id%3A9606+AND+reviewed%3Atrue&format=json&size=25",
+  "status": 200,
+  "body": {
+    "results": [
+      {
+        "entryType": "UniProtKB reviewed (Swiss-Prot)",
+        "primaryAccession": "O15240",
+        "secondaryAccessions": [
+          "Q9UDW8"
+        ],
+        "uniProtkbId": "VGF_HUMAN",
+        "entryAudit": {
+          "firstPublicDate": "2002-03-27",
+          "lastAnnotationUpdateDate": "2026-11-04",
+          "lastSequenceUpdateDate": "2008-09-23",
+          "entryVersion": 161,
+          "sequenceVersion": 2
+        },
+        "annotationScore": 5.0,
+        "organism": {
+          "scientificName": "Homo sapiens",
+          "commonName": "Human",
+          "taxonId": 9606,
+          "lineage": [
+            "Eukaryota",
+            "Metazoa",
+            "Chordata",
+            "Craniata",
+            "Vertebrata",
+            "Euteleostomi",
+            "Mammalia",
+            "Eutheria",
+            "Euarchontoglires",
+            "Primates",
+            "Haplorrhini",
+            "Catarrhini",
+            "Hominidae",
+            "Homo"
+          ]
+        },
+        "proteinExistence": "1: Evidence at protein level",
+        "proteinDescription": {
+          "recommendedName": {
+            "fullName": {
+              "value": "Neurosecretory protein VGF"
+            }
+          },
+          "contains": [
+            {
+              "recommendedName": {
+                "fullName": {
+                  "value": "Neuroendocrine regulatory peptide-1"
+                },
+                "shortNames": [
+                  {
+                    "value": "NERP-1"
+                  }
+                ]
+              }
+            },
+            {
+              "recommendedName": {
+                "fullName": {
+                  "value": "Neuroendocrine regulatory peptide-2"
+                },
+                "shortNames": [
+                  {
+                    "value": "NERP-2"
+                  }
+                ]
+              }
+            },
+            {
+              "recommendedName": {
+                "fullName": {
+                  "value": "VGF-derived peptide TLQP-21"
+                }
+              }
+            },
+            {
+              "recommendedName": {
+                "fullName": {
+                  "value": "VGF-derived peptide TLQP-62"
+                }
+              }
+            },
+            {
+              "recommendedName": {
+                "fullName": {
+                  "value": "Antimicrobial peptide VGF[554-577]"
+                }
+              }
+            }
+          ],
+          "flag": "Precursor"
+        },
+        "genes": [
+          {
+            "geneName": {
+              "value": "VGF"
+            }
+          }
+        ],
+        "comments": [
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P20156"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q0VGU4"
+                  }
+                ],
+                "value": "Secreted polyprotein that is packaged and proteolytically processed by prohormone convertases PCSK1 and PCSK2 in a cell-type-specific manner (By similarity). VGF and peptides derived from its processing play many roles in neurogenesis and neuroplasticity associated with learning, memory, depression and chronic pain (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION",
+            "molecule": "Neurosecretory protein VGF"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P20156"
+                  }
+                ],
+                "value": "Plays a role in the control of body fluid homeostasis by regulating vasopressin release. Suppresses presynaptic glutamatergic neurons connected to vasopressin neurons"
+              }
+            ],
+            "commentType": "FUNCTION",
+            "molecule": "Neuroendocrine regulatory peptide-1"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P20156"
+                  }
+                ],
+                "value": "Plays a role in the control of body fluid homeostasis by regulating vasopressin release. Activates GABAergic interneurons which are inhibitory neurons of the nervous system and thereby suppresses presynaptic glutamatergic neurons (By similarity). Also stimulates feeding behavior in an orexin-dependent manner in the hypothalamus (By similarity). Functions as a positive regulator for the activation of orexin neurons resulting in elevated gastric acid secretion and gastric emptying (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION",
+            "molecule": "Neuroendocrine regulatory peptide-2"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P20156"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q0VGU4"
+                  }
+                ],
+                "value": "Secreted multifunctional neuropeptide that binds to different cell receptors and thereby plays multiple physiological roles including modulation of energy expenditure, pain, response to stress, gastric regulation, glucose homeostasis as well as lipolysis (By similarity). Activates the G-protein-coupled receptor C3AR1 via a folding-upon-binding mechanism leading to enhanced lipolysis in adipocytes (By similarity). Interacts with C1QBP receptor in macrophages and microglia causing increased levels of intracellular calcium and hypersensitivity (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION",
+            "molecule": "VGF-derived peptide TLQP-21"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q0VGU4"
+                  }
+                ],
+                "value": "Plays a role in the regulation of memory formation and depression-related behaviors potentially by influencing synaptic plasticity and neurogenesis. Induces acute and transient activation of the NTRK2/TRKB receptor and subsequent CREB phosphorylation (By similarity). Also induces insulin secretion in insulinoma cells by increasing intracellular calcium mobilization (By similarity)"
+              }
+            ],
+            "commentType": "FUNCTION",
+            "molecule": "VGF-derived peptide TLQP-62"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "23250050"
+                  }
+                ],
+                "value": "Has bactericidal activity against M.luteus, and antifungal activity against P. Pastoris"
+              }
+            ],
+            "commentType": "FUNCTION",
+            "molecule": "Antimicrobial peptide VGF[554-577]"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "P20156"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000250",
+                    "source": "UniProtKB",
+                    "id": "Q0VGU4"
+                  },
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "28934328"
+                  }
+                ],
+                "value": "Interacts with HSPA8 on cell membrane (PubMed:28934328). Interacts with C3AR1 (By similarity). Interacts with C1QBP (By similarity)"
+              }
+            ],
+            "commentType": "SUBUNIT",
+            "molecule": "VGF-derived peptide TLQP-21"
+          },
+          {
+            "commentType": "SUBCELLULAR LOCATION",
+            "molecule": "Neurosecretory protein VGF",
+            "note": {
+              "texts": [
+                {
+                  "value": "Stored in secretory vesicles and then secreted, NERP peptides colocalize with vasopressin in the storage granules of hypothalamus"
+                }
+              ]
+            },
+            "subcellularLocations": [
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000269",
+                      "source": "PubMed",
+                      "id": "19194657"
+                    }
+                  ],
+                  "value": "Secreted",
+                  "id": "SL-0243"
+                }
+              },
+              {
+                "location": {
+                  "evidences": [
+                    {
+                      "evidenceCode": "ECO:0000269",
+                      "source": "PubMed",
+                      "id": "19194657"
+                    }
+                  ],
+                  "value": "Cytoplasmic vesicle, secretory vesicle",
+                  "id": "SL-0244"
+                }
+              }
+            ]
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000269",
+                    "source": "PubMed",
+                    "id": "19194657"
+                  }
+                ],
+                "value": "Central and peripheral nervous systems, synthesized exclusively in neuronal and neuroendocrine cells"
+              }
+            ],
+            "commentType": "TISSUE SPECIFICITY"
+          },
+          {
+            "texts": [
+              {
+                "evidences": [
+                  {
+                    "evidenceCode": "ECO:0000250"
+                  }
+                ],
+                "value": "Multiple peptides are derived from VGF, with activities in synaptic plasticity, antidepression, penile erection, autonomic activation, and increases in energy expenditure"
+              }
+            ],
+            "commentType": "PTM"
+          }
+        ],
+        "features": [
+          {
+            "type": "Signal",
+            "location": {
+              "start": {
+                "value": 1,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 22,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000255"
+              }
+            ]
+          },
+          {
+            "type": "Chain",
+            "location": {
+              "start": {
+                "value": 23,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 615,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Neurosecretory protein VGF",
+            "featureId": "PRO_0000022655"
+          },
+          {
+            "type": "Peptide",
+            "location": {
+              "start": {
+                "value": 281,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 306,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Neuroendocrine regulatory peptide-1",
+            "featureId": "PRO_0000403364"
+          },
+          {
+            "type": "Peptide",
+            "location": {
+              "start": {
+                "value": 310,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 347,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Neuroendocrine regulatory peptide-2",
+            "featureId": "PRO_0000403365"
+          },
+          {
+            "type": "Peptide",
+            "location": {
+              "start": {
+                "value": 554,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 615,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "VGF-derived peptide TLQP-62",
+            "featureId": "PRO_0000446626"
+          },
+          {
+            "type": "Peptide",
+            "location": {
+              "start": {
+                "value": 554,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 577,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Antimicrobial peptide VGF[554-577]",
+            "featureId": "PRO_0000422072"
+          },
+          {
+            "type": "Peptide",
+            "location": {
+              "start": {
+                "value": 554,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 574,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "VGF-derived peptide TLQP-21",
+            "featureId": "PRO_0000446627"
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 22,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 201,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 218,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 257,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Region",
+            "location": {
+              "start": {
+                "value": 342,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 600,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Disordered",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 25,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 35,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Pro residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 129,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 141,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Pro residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 179,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 194,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Low complexity",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 378,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 394,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 415,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 433,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 434,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 448,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 487,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 497,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Pro residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Compositional bias",
+            "location": {
+              "start": {
+                "value": 577,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 599,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Basic and acidic residues",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000256",
+                "source": "SAM",
+                "id": "MobiDB-lite"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 310,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 310,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Pyrrolidone carboxylic acid",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "19194657"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 420,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 420,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphoserine; by FAM20C",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "26091039"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 424,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 424,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Phosphothreonine; by FAM20C",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "26091039"
+              }
+            ]
+          },
+          {
+            "type": "Modified residue",
+            "location": {
+              "start": {
+                "value": 577,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 577,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "Proline amide",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000269",
+                "source": "PubMed",
+                "id": "23250050"
+              }
+            ]
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 129,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 131,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA73210",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "PES",
+              "alternativeSequences": [
+                "AGE"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 282,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 282,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA73210",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "P",
+              "alternativeSequences": [
+                "A"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 387,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 387,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA73210",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "E",
+              "alternativeSequences": [
+                "EA"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 393,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 393,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA73210",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "E",
+              "alternativeSequences": [
+                "D"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 481,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 481,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA73210",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "K",
+              "alternativeSequences": [
+                "N"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 485,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 485,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA73210",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "N",
+              "alternativeSequences": [
+                "K"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 512,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 515,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA73210",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "APAP",
+              "alternativeSequences": [
+                "PPS"
+              ]
+            }
+          },
+          {
+            "type": "Sequence conflict",
+            "location": {
+              "start": {
+                "value": 585,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 586,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "in Ref. 1; CAA73210",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000305"
+              }
+            ],
+            "alternativeSequence": {
+              "originalSequence": "RA",
+              "alternativeSequences": [
+                "HAQ"
+              ]
+            }
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 311,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 345,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "7D13"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 563,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 568,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "9KV8"
+              }
+            ]
+          },
+          {
+            "type": "Helix",
+            "location": {
+              "start": {
+                "value": 587,
+                "modifier": "EXACT"
+              },
+              "end": {
+                "value": 613,
+                "modifier": "EXACT"
+              }
+            },
+            "description": "",
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0007829",
+                "source": "PDB",
+                "id": "8H0G"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": "KW-0002",
+            "category": "Technical term",
+            "name": "3D-structure"
+          },
+          {
+            "id": "KW-0027",
+            "category": "PTM",
+            "name": "Amidation"
+          },
+          {
+            "id": "KW-0044",
+            "category": "Molecular function",
+            "name": "Antibiotic"
+          },
+          {
+            "id": "KW-0929",
+            "category": "Molecular function",
+            "name": "Antimicrobial"
+          },
+          {
+            "id": "KW-0165",
+            "category": "PTM",
+            "name": "Cleavage on pair of basic residues"
+          },
+          {
+            "id": "KW-0968",
+            "category": "Cellular component",
+            "name": "Cytoplasmic vesicle"
+          },
+          {
+            "id": "KW-0903",
+            "category": "Technical term",
+            "name": "Direct protein sequencing"
+          },
+          {
+            "id": "KW-0339",
+            "category": "Molecular function",
+            "name": "Growth factor"
+          },
+          {
+            "id": "KW-0597",
+            "category": "PTM",
+            "name": "Phosphoprotein"
+          },
+          {
+            "id": "KW-1267",
+            "category": "Technical term",
+            "name": "Proteomics identification"
+          },
+          {
+            "id": "KW-0873",
+            "category": "PTM",
+            "name": "Pyrrolidone carboxylic acid"
+          },
+          {
+            "id": "KW-1185",
+            "category": "Technical term",
+            "name": "Reference proteome"
+          },
+          {
+            "id": "KW-0964",
+            "category": "Cellular component",
+            "name": "Secreted"
+          },
+          {
+            "id": "KW-0732",
+            "category": "Domain",
+            "name": "Signal"
+          }
+        ],
+        "references": [
+          {
+            "referenceNumber": 1,
+            "citation": {
+              "id": "9344675",
+              "citationType": "journal article",
+              "authors": [
+                "Canu N.",
+                "Possenti R.",
+                "Ricco A.S.",
+                "Rocchi M.",
+                "Levi A."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "9344675"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1006/geno.1997.4945"
+                }
+              ],
+              "title": "Cloning, structural organization analysis and chromosomal assignment of the human gene for neurosecretory protein VGF.",
+              "publicationDate": "1997",
+              "journal": "Genomics",
+              "firstPage": "443",
+              "lastPage": "446",
+              "volume": "45"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [GENOMIC DNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "Placenta",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 2,
+            "citation": {
+              "id": "12853948",
+              "citationType": "journal article",
+              "authors": [
+                "Hillier L.W.",
+                "Fulton R.S.",
+                "Fulton L.A.",
+                "Graves T.A.",
+                "Pepin K.H.",
+                "Wagner-McPherson C.",
+                "Layman D.",
+                "Maas J.",
+                "Jaeger S.",
+                "Walker R.",
+                "Wylie K.",
+                "Sekhon M.",
+                "Becker M.C.",
+                "O'Laughlin M.D.",
+                "Schaller M.E.",
+                "Fewell G.A.",
+                "Delehaunty K.D.",
+                "Miner T.L.",
+                "Nash W.E.",
+                "Cordes M.",
+                "Du H.",
+                "Sun H.",
+                "Edwards J.",
+                "Bradshaw-Cordum H.",
+                "Ali J.",
+                "Andrews S.",
+                "Isak A.",
+                "Vanbrunt A.",
+                "Nguyen C.",
+                "Du F.",
+                "Lamar B.",
+                "Courtney L.",
+                "Kalicki J.",
+                "Ozersky P.",
+                "Bielicki L.",
+                "Scott K.",
+                "Holmes A.",
+                "Harkins R.",
+                "Harris A.",
+                "Strong C.M.",
+                "Hou S.",
+                "Tomlinson C.",
+                "Dauphin-Kohlberg S.",
+                "Kozlowicz-Reilly A.",
+                "Leonard S.",
+                "Rohlfing T.",
+                "Rock S.M.",
+                "Tin-Wollam A.-M.",
+                "Abbott A.",
+                "Minx P.",
+                "Maupin R.",
+                "Strowmatt C.",
+                "Latreille P.",
+                "Miller N.",
+                "Johnson D.",
+                "Murray J.",
+                "Woessner J.P.",
+                "Wendl M.C.",
+                "Yang S.-P.",
+                "Schultz B.R.",
+                "Wallis J.W.",
+                "Spieth J.",
+                "Bieri T.A.",
+                "Nelson J.O.",
+                "Berkowicz N.",
+                "Wohldmann P.E.",
+                "Cook L.L.",
+                "Hickenbotham M.T.",
+                "Eldred J.",
+                "Williams D.",
+                "Bedell J.A.",
+                "Mardis E.R.",
+                "Clifton S.W.",
+                "Chissoe S.L.",
+                "Marra M.A.",
+                "Raymond C.",
+                "Haugen E.",
+                "Gillett W.",
+                "Zhou Y.",
+                "James R.",
+                "Phelps K.",
+                "Iadanoto S.",
+                "Bubb K.",
+                "Simms E.",
+                "Levy R.",
+                "Clendenning J.",
+                "Kaul R.",
+                "Kent W.J.",
+                "Furey T.S.",
+                "Baertsch R.A.",
+                "Brent M.R.",
+                "Keibler E.",
+                "Flicek P.",
+                "Bork P.",
+                "Suyama M.",
+                "Bailey J.A.",
+                "Portnoy M.E.",
+                "Torrents D.",
+                "Chinwalla A.T.",
+                "Gish W.R.",
+                "Eddy S.R.",
+                "McPherson J.D.",
+                "Olson M.V.",
+                "Eichler E.E.",
+                "Green E.D.",
+                "Waterston R.H.",
+                "Wilson R.K."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "12853948"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1038/nature01782"
+                }
+              ],
+              "title": "The DNA sequence of human chromosome 7.",
+              "publicationDate": "2003",
+              "journal": "Nature",
+              "firstPage": "157",
+              "lastPage": "164",
+              "volume": "424"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+            ]
+          },
+          {
+            "referenceNumber": 3,
+            "citation": {
+              "id": "CI-5GBDQ6B103N1E",
+              "citationType": "submission",
+              "authors": [
+                "Mural R.J.",
+                "Istrail S.",
+                "Sutton G.G.",
+                "Florea L.",
+                "Halpern A.L.",
+                "Mobarry C.M.",
+                "Lippert R.",
+                "Walenz B.",
+                "Shatkay H.",
+                "Dew I.",
+                "Miller J.R.",
+                "Flanigan M.J.",
+                "Edwards N.J.",
+                "Bolanos R.",
+                "Fasulo D.",
+                "Halldorsson B.V.",
+                "Hannenhalli S.",
+                "Turner R.",
+                "Yooseph S.",
+                "Lu F.",
+                "Nusskern D.R.",
+                "Shue B.C.",
+                "Zheng X.H.",
+                "Zhong F.",
+                "Delcher A.L.",
+                "Huson D.H.",
+                "Kravitz S.A.",
+                "Mouchard L.",
+                "Reinert K.",
+                "Remington K.A.",
+                "Clark A.G.",
+                "Waterman M.S.",
+                "Eichler E.E.",
+                "Adams M.D.",
+                "Hunkapiller M.W.",
+                "Myers E.W.",
+                "Venter J.C."
+              ],
+              "publicationDate": "JUL-2005",
+              "submissionDatabase": "EMBL/GenBank/DDBJ databases"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE GENOMIC DNA]"
+            ]
+          },
+          {
+            "referenceNumber": 4,
+            "citation": {
+              "id": "15489334",
+              "citationType": "journal article",
+              "authoringGroup": [
+                "The MGC Project Team"
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "15489334"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1101/gr.2596504"
+                }
+              ],
+              "title": "The status, quality, and expansion of the NIH full-length cDNA project: the Mammalian Gene Collection (MGC).",
+              "publicationDate": "2004",
+              "journal": "Genome Res.",
+              "firstPage": "2121",
+              "lastPage": "2127",
+              "volume": "14"
+            },
+            "referencePositions": [
+              "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+            ],
+            "referenceComments": [
+              {
+                "value": "PNS",
+                "type": "TISSUE"
+              }
+            ]
+          },
+          {
+            "referenceNumber": 5,
+            "citation": {
+              "id": "23250050",
+              "citationType": "journal article",
+              "authors": [
+                "Sasaki K.",
+                "Osaki T.",
+                "Minamino N."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "23250050"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1074/mcp.m112.017400"
+                }
+              ],
+              "title": "Large-scale identification of endogenous secretory peptides using electron transfer dissociation mass spectrometry.",
+              "publicationDate": "2013",
+              "journal": "Mol. Cell. Proteomics",
+              "firstPage": "700",
+              "lastPage": "709",
+              "volume": "12"
+            },
+            "referencePositions": [
+              "PROTEIN SEQUENCE OF 554-577",
+              "FUNCTION",
+              "AMIDATION AT PRO-577"
+            ]
+          },
+          {
+            "referenceNumber": 6,
+            "citation": {
+              "id": "19194657",
+              "citationType": "journal article",
+              "authors": [
+                "Toshinai K.",
+                "Nakazato M."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "19194657"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1007/s00018-009-8796-0"
+                }
+              ],
+              "title": "Neuroendocrine regulatory peptide-1 and -2: novel bioactive peptides processed from VGF.",
+              "publicationDate": "2009",
+              "journal": "Cell. Mol. Life Sci.",
+              "firstPage": "1939",
+              "lastPage": "1945",
+              "volume": "66"
+            },
+            "referencePositions": [
+              "REVIEW ON FUNCTION",
+              "PYROGLUTAMATE FORMATION AT GLN-310",
+              "SUBCELLULAR LOCATION",
+              "TISSUE SPECIFICITY"
+            ]
+          },
+          {
+            "referenceNumber": 7,
+            "citation": {
+              "id": "26091039",
+              "citationType": "journal article",
+              "authors": [
+                "Tagliabracci V.S.",
+                "Wiley S.E.",
+                "Guo X.",
+                "Kinch L.N.",
+                "Durrant E.",
+                "Wen J.",
+                "Xiao J.",
+                "Cui J.",
+                "Nguyen K.B.",
+                "Engel J.L.",
+                "Coon J.J.",
+                "Grishin N.",
+                "Pinna L.A.",
+                "Pagliarini D.J.",
+                "Dixon J.E."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "26091039"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1016/j.cell.2015.05.028"
+                }
+              ],
+              "title": "A single kinase generates the majority of the secreted phosphoproteome.",
+              "publicationDate": "2015",
+              "journal": "Cell",
+              "firstPage": "1619",
+              "lastPage": "1632",
+              "volume": "161"
+            },
+            "referencePositions": [
+              "PHOSPHORYLATION AT SER-420 AND THR-424"
+            ]
+          },
+          {
+            "referenceNumber": 8,
+            "citation": {
+              "id": "28934328",
+              "citationType": "journal article",
+              "authors": [
+                "Akhter S.",
+                "Chakraborty S.",
+                "Moutinho D.",
+                "Alvarez-Coiradas E.",
+                "Rosa I.",
+                "Vinuela J.",
+                "Dominguez E.",
+                "Garcia A.",
+                "Requena J.R."
+              ],
+              "citationCrossReferences": [
+                {
+                  "database": "PubMed",
+                  "id": "28934328"
+                },
+                {
+                  "database": "DOI",
+                  "id": "10.1371/journal.pone.0185176"
+                }
+              ],
+              "title": "The human VGF-derived bioactive peptide TLQP-21 binds heat shock 71 kDa protein 8 (HSPA8)on the surface of SH-SY5Y cells.",
+              "publicationDate": "2017",
+              "journal": "PLoS ONE",
+              "firstPage": "E0185176",
+              "lastPage": "E0185176",
+              "volume": "12"
+            },
+            "referencePositions": [
+              "INTERACTION WITH HSPA8 (VGF-DERIVED PEPTIDE TLQP-21)"
+            ]
+          }
+        ],
+        "uniProtKBCrossReferences": [
+          {
+            "database": "EMBL",
+            "id": "Y12661",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "CAA73210.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "AC004876",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAD45830.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "CH471197",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "EAW50201.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "Genomic_DNA"
+              }
+            ]
+          },
+          {
+            "database": "EMBL",
+            "id": "BC063835",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "AAH63835.1"
+              },
+              {
+                "key": "Status",
+                "value": "-"
+              },
+              {
+                "key": "MoleculeType",
+                "value": "mRNA"
+              }
+            ]
+          },
+          {
+            "database": "CCDS",
+            "id": "CCDS5712.1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "NP_003369.2",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "NM_003378.4"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_005250618.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_005250561.6"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_011514851.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_011516549.4"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_054214910.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_054358935.1"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_054214911.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_054358936.1"
+              }
+            ]
+          },
+          {
+            "database": "RefSeq",
+            "id": "XP_054214912.1",
+            "properties": [
+              {
+                "key": "NucleotideSequenceId",
+                "value": "XM_054358937.1"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "7D13",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "NMR"
+              },
+              {
+                "key": "Resolution",
+                "value": "-"
+              },
+              {
+                "key": "Chains",
+                "value": "A=310-347"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "7D16",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "NMR"
+              },
+              {
+                "key": "Resolution",
+                "value": "-"
+              },
+              {
+                "key": "Chains",
+                "value": "A=310-347"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8H0G",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "NMR"
+              },
+              {
+                "key": "Resolution",
+                "value": "-"
+              },
+              {
+                "key": "Chains",
+                "value": "A=586-615"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "8H0U",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "NMR"
+              },
+              {
+                "key": "Resolution",
+                "value": "-"
+              },
+              {
+                "key": "Chains",
+                "value": "A=586-615"
+              }
+            ]
+          },
+          {
+            "database": "PDB",
+            "id": "9KV8",
+            "properties": [
+              {
+                "key": "Method",
+                "value": "EM"
+              },
+              {
+                "key": "Resolution",
+                "value": "3.17 A"
+              },
+              {
+                "key": "Chains",
+                "value": "D=554-574"
+              }
+            ]
+          },
+          {
+            "database": "AlphaFoldDB",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "EMDB",
+            "id": "EMD-62588",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "SMR",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BioGRID",
+            "id": "113268",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "36"
+              }
+            ]
+          },
+          {
+            "database": "FunCoup",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Number of interactors",
+                "value": "492"
+              }
+            ]
+          },
+          {
+            "database": "IntAct",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Interactions",
+                "value": "40"
+              }
+            ]
+          },
+          {
+            "database": "STRING",
+            "id": "9606.ENSP00000249330",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BindingDB",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ChEMBL",
+            "id": "CHEMBL6067047",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GlyCosmos",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "14 sites, 2 glycans"
+              }
+            ]
+          },
+          {
+            "database": "GlyGen",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "glycosylation",
+                "value": "11 sites, 2 O-linked glycans (11 sites)"
+              }
+            ]
+          },
+          {
+            "database": "iPTMnet",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PhosphoSitePlus",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "BioMuta",
+            "id": "VGF",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "jPOST",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "MassIVE",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PaxDb",
+            "id": "9606-ENSP00000249330",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PeptideAtlas",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ProteomicsDB",
+            "id": "48531",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Antibodypedia",
+            "id": "30974",
+            "properties": [
+              {
+                "key": "antibodies",
+                "value": "395 antibodies from 38 providers"
+              }
+            ]
+          },
+          {
+            "database": "DNASU",
+            "id": "7425",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENST00000249330.3",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSP00000249330.2"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSG00000128564.9"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENST00000445482.2",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSP00000400884.2"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSG00000128564.9"
+              }
+            ]
+          },
+          {
+            "database": "Ensembl",
+            "id": "ENST00000970416.1",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSP00000640475.1"
+              },
+              {
+                "key": "GeneId",
+                "value": "ENSG00000128564.9"
+              }
+            ]
+          },
+          {
+            "database": "GeneID",
+            "id": "7425",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "KEGG",
+            "id": "hsa:7425",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "MANE-Select",
+            "id": "ENST00000249330.3",
+            "properties": [
+              {
+                "key": "ProteinId",
+                "value": "ENSP00000249330.2"
+              },
+              {
+                "key": "RefSeqNucleotideId",
+                "value": "NM_003378.4"
+              },
+              {
+                "key": "RefSeqProteinId",
+                "value": "NP_003369.2"
+              }
+            ]
+          },
+          {
+            "database": "UCSC",
+            "id": "uc003uxx.5",
+            "properties": [
+              {
+                "key": "OrganismName",
+                "value": "human"
+              }
+            ]
+          },
+          {
+            "database": "AGR",
+            "id": "HGNC:12684",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "ClinPGx",
+            "id": "PA37305",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "CTD",
+            "id": "7425",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "DisGeNET",
+            "id": "7425",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "GeneCards",
+            "id": "VGF",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "HGNC",
+            "id": "HGNC:12684",
+            "properties": [
+              {
+                "key": "GeneName",
+                "value": "VGF"
+              }
+            ]
+          },
+          {
+            "database": "HPA",
+            "id": "ENSG00000128564",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "Group enriched (brain, pituitary gland)"
+              }
+            ]
+          },
+          {
+            "database": "MIM",
+            "id": "602186",
+            "properties": [
+              {
+                "key": "Type",
+                "value": "gene"
+              }
+            ]
+          },
+          {
+            "database": "OpenTargets",
+            "id": "ENSG00000128564",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "VEuPathDB",
+            "id": "HostDB:ENSG00000128564",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "eggNOG",
+            "id": "ENOG502S5N4",
+            "properties": [
+              {
+                "key": "ToxonomicScope",
+                "value": "Eukaryota"
+              }
+            ]
+          },
+          {
+            "database": "GeneTree",
+            "id": "ENSGT00390000017745",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "HOGENOM",
+            "id": "CLU_030654_0_0_1",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "InParanoid",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OMA",
+            "id": "AAKKEWT",
+            "properties": [
+              {
+                "key": "Fingerprint",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "OrthoDB",
+            "id": "8926660at2759",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PAN-GO",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Number of GO annotations",
+                "value": "4 GO annotations based on evolutionary models"
+              }
+            ]
+          },
+          {
+            "database": "PhylomeDB",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "PathwayCommons",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-HSA-381426",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs)"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-HSA-8957275",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "Post-translational protein phosphorylation"
+              }
+            ]
+          },
+          {
+            "database": "Reactome",
+            "id": "R-HSA-9031628",
+            "properties": [
+              {
+                "key": "PathwayName",
+                "value": "NGF-stimulated transcription"
+              }
+            ]
+          },
+          {
+            "database": "SignaLink",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Agora",
+            "id": "ENSG00000128564",
+            "properties": [
+              {
+                "key": "NominatedTarget",
+                "value": "Agora Nominated Target for Alzheimer's Disease"
+              }
+            ]
+          },
+          {
+            "database": "BioGRID-ORCS",
+            "id": "7425",
+            "properties": [
+              {
+                "key": "hits",
+                "value": "12 hits in 1146 CRISPR screens"
+              }
+            ]
+          },
+          {
+            "database": "CD-CODE",
+            "id": "FB4E32DD",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "Presynaptic clusters and postsynaptic densities"
+              }
+            ]
+          },
+          {
+            "database": "GenomeRNAi",
+            "id": "7425",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Pharos",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "DevelopmentLevel",
+                "value": "Tbio"
+              }
+            ]
+          },
+          {
+            "database": "PRO",
+            "id": "PR:O15240",
+            "properties": [
+              {
+                "key": "Description",
+                "value": "-"
+              }
+            ]
+          },
+          {
+            "database": "Proteomes",
+            "id": "UP000005640",
+            "properties": [
+              {
+                "key": "Component",
+                "value": "Chromosome 7"
+              }
+            ]
+          },
+          {
+            "database": "RNAct",
+            "id": "O15240",
+            "properties": [
+              {
+                "key": "moleculeType",
+                "value": "protein"
+              }
+            ]
+          },
+          {
+            "database": "Bgee",
+            "id": "ENSG00000128564",
+            "properties": [
+              {
+                "key": "ExpressionPatterns",
+                "value": "Expressed in superior frontal gyrus and 78 other cell types or tissues"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0031410",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:cytoplasmic vesicle"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "17440014"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005788",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:endoplasmic reticulum lumen"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "TAS:Reactome"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005576",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:extracellular region"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000314",
+                "source": "PubMed",
+                "id": "15706611"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005794",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:Golgi apparatus"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IDA:HPA"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0045202",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:synapse"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:GOC"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0030133",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "C:transport vesicle"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEA:UniProtKB-SubCell"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0005184",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "F:neuropeptide hormone activity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0048168",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:regulation of neuronal synaptic plasticity"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0051591",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:response to cAMP"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IEP:UniProtKB"
+              }
+            ],
+            "evidences": [
+              {
+                "evidenceCode": "ECO:0000270",
+                "source": "PubMed",
+                "id": "10381005"
+              }
+            ]
+          },
+          {
+            "database": "GO",
+            "id": "GO:0099538",
+            "properties": [
+              {
+                "key": "GoTerm",
+                "value": "P:synaptic signaling via neuropeptide"
+              },
+              {
+                "key": "GoEvidenceType",
+                "value": "IBA:GO_Central"
+              }
+            ]
+          },
+          {
+            "database": "InterPro",
+            "id": "IPR026128",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "VGF"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR15159",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "NEUROSECRETORY PROTEIN VGF"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "PANTHER",
+            "id": "PTHR15159:SF2",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "NEUROSECRETORY PROTEIN VGF"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "database": "Pfam",
+            "id": "PF30994",
+            "properties": [
+              {
+                "key": "EntryName",
+                "value": "VGF"
+              },
+              {
+                "key": "MatchStatus",
+                "value": "1"
+              }
+            ]
+          }
+        ],
+        "sequence": {
+          "value": "MKALRLSASALFCLLLINGLGAAPPGRPEAQPPPLSSEHKEPVAGDAVPGPKDGSAPEVRGARNSEPQDEGELFQGVDPRALAAVLLQALDRPASPPAPSGSQQGPEEEAAEALLTETVRSQTHSLPAPESPEPAAPPRPQTPENGPEASDPSEELEALASLLQELRDFSPSSAKRQQETAAAETETRTHTLTRVNLESPGPERVWRASWGEFQARVPERAPLPPPAPSQFQARMPDSGPLPETHKFGEGVSSPKTHLGEALAPLSKAYQGVAAPFPKARRPESALLGGSEAGERLLQQGLAQVEAGRRQAEATRQAAAQEERLADLASDLLLQYLLQGGARQRGLGGRGLQEAAEERESAREEEEAEQERRGGEERVGEEDEEAAEAEAEAEEAERARQNALLFAEEEDGEAGAEDKRSQEETPGHRRKEAEGTEEGGEEEDDEEMDPQTIDSLIELSTKLHLPADDVVSIIEEVEEKRKRKKNAPPEPVPPPRAAPAPTHVRSPQPPPPAPAPARDELPDWNEVLPPWDREEDEVYPPGPYHPFPNYIRPRTLQPPSALRRRHYHHALPPSRHYPGREAQARRAQEEAEAEERRLQEQEELENYIEHVLLRRP",
+          "length": 615,
+          "molWeight": 67258,
+          "crc64": "198097C5622AC087",
+          "md5": "878E565DDE7E610D2FC14E7CD491B734"
+        },
+        "extraAttributes": {
+          "countByCommentType": {
+            "FUNCTION": 6,
+            "SUBUNIT": 1,
+            "SUBCELLULAR LOCATION": 1,
+            "TISSUE SPECIFICITY": 1,
+            "PTM": 1
+          },
+          "countByFeatureType": {
+            "Signal": 1,
+            "Chain": 1,
+            "Peptide": 5,
+            "Region": 3,
+            "Compositional bias": 8,
+            "Modified residue": 4,
+            "Sequence conflict": 8,
+            "Helix": 3
+          },
+          "uniParcId": "UPI000006FC7B"
+        }
+      }
+    ]
+  }
+}

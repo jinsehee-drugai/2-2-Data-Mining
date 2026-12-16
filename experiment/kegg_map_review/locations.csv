@@ -1,0 +1,27 @@
+pathway,gene,kegg_gene,present,entry,members,x,y,role
+hsa05032,OPRM1,hsa:4988,1,53,hsa:4988,364,114,Mu-opioid receptor; map label MOR/OPR
+hsa05032,OPRM1,hsa:4988,1,78,hsa:4988,365,474,Mu-opioid receptor; map label MOR/OPR
+hsa05032,OPRM1,hsa:4988,1,95,hsa:4988,358,830,Mu-opioid receptor; map label MOR/OPR
+hsa05032,OPRM1,hsa:4988,1,182,hsa:4988,1145,830,Mu-opioid receptor; map label MOR/OPR
+hsa05032,OPRM1,hsa:4988,1,271,hsa:4988,1149,472,Mu-opioid receptor; map label MOR/OPR
+hsa05032,OGFR,hsa:11054,0,,,,,"Opioid growth factor receptor; shares OPR category box, not interchangeable with MOR"
+hsa05032,VGF,hsa:7425,0,,,,,Neuropeptide precursor; VGF/TLQP-21 ligand-side branch
+hsa05032,CHRNB2,hsa:1141,0,,,,,Neuronal nicotinic acetylcholine receptor beta subunit; grouped CHRN box
+hsa05032,ADRA2C,hsa:152,0,,,,,Alpha-2C adrenergic GPCR; grouped ADR box
+hsa05032,GNB2,hsa:2783,1,167,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,350,525,G-protein beta subunit; included in grouped Gi/o map entries
+hsa05032,GNB2,hsa:2783,1,280,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,366,881,G-protein beta subunit; included in grouped Gi/o map entries
+hsa05032,GNB2,hsa:2783,1,333,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,663,295,G-protein beta subunit; included in grouped Gi/o map entries
+hsa05032,GNB2,hsa:2783,1,336,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,658,670,G-protein beta subunit; included in grouped Gi/o map entries
+hsa05032,GNB2,hsa:2783,1,339,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,1452,686,G-protein beta subunit; included in grouped Gi/o map entries
+hsa05032,GNB2,hsa:2783,1,342,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,1440,1075,G-protein beta subunit; included in grouped Gi/o map entries
+hsa05032,GNB2,hsa:2783,1,345,hsa:10681 hsa:2770 hsa:2771 hsa:2773 hsa:2775 hsa:2782 hsa:2783 hsa:2784 hsa:2785 hsa:2786 hsa:2787 hsa:2788 hsa:2790 hsa:2791 hsa:2792 hsa:2793 hsa:51764 hsa:54331 hsa:55970 hsa:59345 hsa:94235,664,1059,G-protein beta subunit; included in grouped Gi/o map entries
+hsa05032,GRK2,hsa:156,1,379,hsa:156 hsa:157 hsa:2868 hsa:2869 hsa:2870,291,897,GPCR kinase; included in grouped GRK box
+hsa05032,GRK6,hsa:2870,1,379,hsa:156 hsa:157 hsa:2868 hsa:2869 hsa:2870,291,897,GPCR kinase; included in grouped GRK box
+hsa04080,OPRM1,hsa:4988,1,125,hsa:11054 hsa:4985 hsa:4986 hsa:4987 hsa:4988 hsa:79627,405,665,Mu-opioid receptor; map label MOR/OPR
+hsa04080,OGFR,hsa:11054,1,125,hsa:11054 hsa:4985 hsa:4986 hsa:4987 hsa:4988 hsa:79627,405,665,"Opioid growth factor receptor; shares OPR category box, not interchangeable with MOR"
+hsa04080,VGF,hsa:7425,1,312,hsa:7425,119,803,Neuropeptide precursor; VGF/TLQP-21 ligand-side branch
+hsa04080,CHRNB2,hsa:1141,1,242,hsa:1134 hsa:1135 hsa:1136 hsa:1137 hsa:1138 hsa:1139 hsa:1140 hsa:1141 hsa:1142 hsa:1143 hsa:1144 hsa:1145 hsa:1146 hsa:55584 hsa:57053 hsa:8973 hsa:89832,1232,251,Neuronal nicotinic acetylcholine receptor beta subunit; grouped CHRN box
+hsa04080,ADRA2C,hsa:152,1,143,hsa:146 hsa:147 hsa:148 hsa:150 hsa:151 hsa:152 hsa:153 hsa:154 hsa:155,203,223,Alpha-2C adrenergic GPCR; grouped ADR box
+hsa04080,GNB2,hsa:2783,0,,,,,G-protein beta subunit; included in grouped Gi/o map entries
+hsa04080,GRK2,hsa:156,0,,,,,GPCR kinase; included in grouped GRK box
+hsa04080,GRK6,hsa:2870,0,,,,,GPCR kinase; included in grouped GRK box

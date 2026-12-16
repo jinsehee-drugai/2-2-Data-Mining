@@ -1,0 +1,4 @@
+endpoint,human_symbol,protein_accession,relation,system,path_or_circuit,source
+central hypoventilation,PHOX2B,Q99453,heterozygous de novo variants in 18 of 29 CCHS patients,human,autonomic respiratory development,https://pubmed.ncbi.nlm.nih.gov/12640453/
+central hypoventilation,PHOX2B,Q99453,mutant mice lose parafacial neurons and CO2 response,mouse Phox2b human ortholog,parafacial respiratory chemosensory circuit,https://pubmed.ncbi.nlm.nih.gov/18198276/
+opioid-induced respiratory depression,OPRM1,P35372,conditional deletion in respiratory sites attenuates morphine respiratory depression,mouse Oprm1 human ortholog,preBotzinger and parabrachial/Kolliker-Fuse circuits,https://doi.org/10.7554/eLife.52694

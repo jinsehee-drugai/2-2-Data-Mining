@@ -1,0 +1,30 @@
+{
+  "outputs": [
+    "experiment/enhancement/oprm1_detail.csv",
+    "experiment/enhancement/oprm1_detail.png",
+    "experiment/enhancement/oprm1_detail.md"
+  ],
+  "code": "experiment/refine_db_figure.py",
+  "inputs": [
+    "experiment/context_extension/string_all_pairs.csv",
+    "data/context_extension/EVIDENCE.md"
+  ],
+  "original_provenance": "STRING 12.5 stored functional and physical responses; experiment/check_context.py reconstructs the full pair table. No new live lookup.",
+  "columns": [
+    "gene_a",
+    "gene_b",
+    "network",
+    "returned",
+    "score",
+    "nscore",
+    "fscore",
+    "pscore",
+    "ascore",
+    "escore",
+    "dscore",
+    "tscore"
+  ],
+  "selection": "All OPRM1 pairs with the seven other fixed-input genes; no score cutoff or added nodes. Missing remains missing, not zero.",
+  "unit": "dimensionless STRING scores, not effects or FDR",
+  "visual_review": "Final two-panel figure opened; labels and NR/0 distinction readable. Final report-scale layout still requires rendering."
+}

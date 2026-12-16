@@ -1,0 +1,4 @@
+python-docx>=1.1,<2
+lxml
+Pillow>=10,<13
+pypdf>=5,<7

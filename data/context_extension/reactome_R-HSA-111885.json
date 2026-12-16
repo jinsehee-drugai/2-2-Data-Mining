@@ -1,0 +1,506 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:36.560712+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-111885",
+  "status": 200,
+  "body": {
+    "dbId": 111885,
+    "displayName": "Opioid Signalling",
+    "stId": "R-HSA-111885",
+    "stIdVersion": "R-HSA-111885.4",
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 9,
+    "name": [
+      "Opioid Signalling"
+    ],
+    "releaseDate": "2008-12-17",
+    "speciesName": "Homo sapiens",
+    "literatureReference": [
+      {
+        "dbId": 374090,
+        "displayName": "Signal transduction induced by opioids in immune cells: a review",
+        "title": "Signal transduction induced by opioids in immune cells: a review",
+        "journal": "Neuroimmunomodulation",
+        "pages": "1-7",
+        "pubMedIdentifier": 16612131,
+        "volume": 13,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16612131",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 374091,
+        "displayName": "G proteins and opioid receptor-mediated signalling",
+        "title": "G proteins and opioid receptor-mediated signalling",
+        "journal": "Cell Signal",
+        "pages": "237-48",
+        "pubMedIdentifier": 9218123,
+        "volume": 9,
+        "year": 1997,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9218123",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 374095,
+        "displayName": "The many faces of G protein signaling",
+        "title": "The many faces of G protein signaling",
+        "journal": "J Biol Chem",
+        "pages": "669-72",
+        "pubMedIdentifier": 9422713,
+        "volume": 273,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9422713",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 11170870,
+        "displayName": "Opioid Signalling",
+        "stId": "R-PFA-111885",
+        "stIdVersion": "R-PFA-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Plasmodium falciparum",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11149298,
+        "displayName": "Opioid Signalling",
+        "stId": "R-SCE-111885",
+        "stIdVersion": "R-SCE-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Saccharomyces cerevisiae",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11120723,
+        "displayName": "Opioid Signalling",
+        "stId": "R-SPO-111885",
+        "stIdVersion": "R-SPO-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Schizosaccharomyces pombe",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11091135,
+        "displayName": "Opioid Signalling",
+        "stId": "R-DDI-111885",
+        "stIdVersion": "R-DDI-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Dictyostelium discoideum",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 11035308,
+        "displayName": "Opioid Signalling",
+        "stId": "R-CEL-111885",
+        "stIdVersion": "R-CEL-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Caenorhabditis elegans",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10952081,
+        "displayName": "Opioid Signalling",
+        "stId": "R-DME-111885",
+        "stIdVersion": "R-DME-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Drosophila melanogaster",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10866127,
+        "displayName": "Opioid Signalling",
+        "stId": "R-GGA-111885",
+        "stIdVersion": "R-GGA-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10768519,
+        "displayName": "Opioid Signalling",
+        "stId": "R-XTR-111885",
+        "stIdVersion": "R-XTR-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Xenopus tropicalis",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10687210,
+        "displayName": "Opioid Signalling",
+        "stId": "R-DRE-111885",
+        "stIdVersion": "R-DRE-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Danio rerio",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10594650,
+        "displayName": "Opioid Signalling",
+        "stId": "R-SSC-111885",
+        "stIdVersion": "R-SSC-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Sus scrofa",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10481289,
+        "displayName": "Opioid Signalling",
+        "stId": "R-BTA-111885",
+        "stIdVersion": "R-BTA-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10366467,
+        "displayName": "Opioid Signalling",
+        "stId": "R-CFA-111885",
+        "stIdVersion": "R-CFA-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10259162,
+        "displayName": "Opioid Signalling",
+        "stId": "R-RNO-111885",
+        "stIdVersion": "R-RNO-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Rattus norvegicus",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 10117834,
+        "displayName": "Opioid Signalling",
+        "stId": "R-MMU-111885",
+        "stIdVersion": "R-MMU-111885.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 9,
+        "name": [
+          "Opioid Signalling"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          111885
+        ],
+        "hasDiagram": true,
+        "hasEHLD": false,
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "summation": [
+      {
+        "dbId": 112006,
+        "displayName": "Opioids are chemical substances similar to opiates, the acti...",
+        "text": "Opioids are chemical substances similar to opiates, the active substances found in opium  (morphine, codeine etc.). Opioid action is mediated by the receptors for endogenous opioids; peptides such as the enkephalins, the endorphins or the dynorphins.  Opioids possess powerful analgesic and sedative effects, and are widely used as pain-killers. Their main side-effect is the rapid establishment of a strong addiction.  Opioids receptors are G-protein coupled receptors (GPCR). There are four classes of receptors:  mu (MOR), kappa (KOR) and delta (DOR), and the nociceptin receptor (NOP). ",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "doi": "10.3180/REACT_15295.1",
+    "hasDiagram": true,
+    "hasEHLD": false,
+    "lastUpdatedDate": "2023-03-29",
+    "hasEvent": [
+      {
+        "dbId": 112042,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-HSA-112042",
+        "stIdVersion": "R-HSA-112042.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111885
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 202040,
+        "displayName": "G-protein activation",
+        "stId": "R-HSA-202040",
+        "stIdVersion": "R-HSA-202040.3",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "G-protein activation"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111885
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2010-06-30",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 167427,
+        "displayName": "Opioid dissociates from MOR",
+        "stId": "R-HSA-167427",
+        "stIdVersion": "R-HSA-167427.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Opioid dissociates from MOR"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111885
+        ],
+        "category": "dissociation",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 112040,
+        "displayName": "G-protein mediated events",
+        "stId": "R-HSA-112040",
+        "stIdVersion": "R-HSA-112040.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 8,
+        "name": [
+          "G-protein mediated events"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111885
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2019-03-25",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      },
+      {
+        "dbId": 180024,
+        "displayName": "DARPP-32 events",
+        "stId": "R-HSA-180024",
+        "stIdVersion": "R-HSA-180024.6",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 2,
+        "name": [
+          "DARPP-32 events"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "eventOf": [
+          111885
+        ],
+        "hasDiagram": false,
+        "hasEHLD": false,
+        "lastUpdatedDate": "2023-03-29",
+        "schemaClass": "Pathway",
+        "className": "Pathway"
+      }
+    ],
+    "schemaClass": "Pathway",
+    "className": "Pathway"
+  }
+}

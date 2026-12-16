@@ -1,0 +1,662 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-10-28",
+    "results": {
+      "skip": 0,
+      "limit": 1,
+      "total": 3
+    }
+  },
+  "results": [
+    {
+      "safetyreportversion": "2",
+      "safetyreportid": "18458311",
+      "primarysourcecountry": "CA",
+      "occurcountry": "US",
+      "transmissiondateformat": "102",
+      "transmissiondate": "20210419",
+      "reporttype": "1",
+      "serious": "1",
+      "seriousnessother": "1",
+      "receivedateformat": "102",
+      "receivedate": "20201103",
+      "receiptdateformat": "102",
+      "receiptdate": "20210331",
+      "fulfillexpeditecriteria": "1",
+      "companynumb": "CA-PURDUE-USA-2020-0170724",
+      "duplicate": "1",
+      "reportduplicate": {
+        "duplicatesource": "PURDUE",
+        "duplicatenumb": "CA-PURDUE-USA-2020-0170724"
+      },
+      "primarysource": {
+        "reportercountry": "US",
+        "qualification": "4"
+      },
+      "sender": {
+        "sendertype": "2",
+        "senderorganization": "FDA-Public Use"
+      },
+      "receiver": {
+        "receivertype": "6",
+        "receiverorganization": "FDA"
+      },
+      "patient": {
+        "patientsex": "1",
+        "reaction": [
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Overdose",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Homicidal ideation",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Suicidal ideation",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Disturbance in attention",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Aphasia",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Drug abuse",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Drug dependence",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Affective disorder",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Depression",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Illness",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Foaming at mouth",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Apnoea",
+            "reactionoutcome": "6"
+          },
+          {
+            "reactionmeddraversionpt": "23.1",
+            "reactionmeddrapt": "Unevaluable event",
+            "reactionoutcome": "6"
+          }
+        ],
+        "drug": [
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "OXYCODONE HCL CR TABLETS (SIMILAR TO NDA 22?272)",
+            "drugbatchnumb": "UNKNOWN",
+            "drugauthorizationnumb": "022272",
+            "drugdosagetext": "UNK",
+            "drugdosageform": "PROLONGED-RELEASE TABLET",
+            "drugadministrationroute": "048",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "drugadditional": "3",
+            "activesubstance": {
+              "activesubstancename": "OXYCODONE HYDROCHLORIDE"
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "DILAUDID",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "UNK",
+            "drugdosageform": "TABLET",
+            "drugadministrationroute": "048",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "drugadditional": "3",
+            "activesubstance": {
+              "activesubstancename": "HYDROMORPHONE HYDROCHLORIDE"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA019034",
+                "NDA019892",
+                "NDA019891"
+              ],
+              "brand_name": [
+                "DILAUDID"
+              ],
+              "generic_name": [
+                "HYDROMORPHONE HYDROCHLORIDE"
+              ],
+              "manufacturer_name": [
+                "Fresenius Kabi USA, LLC",
+                "Rhodes Pharmaceuticals LLC"
+              ],
+              "product_ndc": [
+                "76045-010",
+                "76045-009",
+                "76045-121",
+                "42858-122",
+                "42858-234",
+                "42858-338",
+                "42858-416"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "INTRAMUSCULAR",
+                "INTRAVENOUS",
+                "SUBCUTANEOUS",
+                "ORAL"
+              ],
+              "substance_name": [
+                "HYDROMORPHONE HYDROCHLORIDE"
+              ],
+              "rxcui": [
+                "897756",
+                "897757",
+                "1433251",
+                "1872265",
+                "1872269",
+                "1872752",
+                "2277368",
+                "2277370",
+                "897657",
+                "897658",
+                "897696",
+                "897698",
+                "897702",
+                "897704",
+                "897710",
+                "897712"
+              ],
+              "spl_id": [
+                "002d5650-24df-4b60-a5ce-e7adc091026f",
+                "3348b431-907c-4f1d-8a18-e4be2a04df23"
+              ],
+              "spl_set_id": [
+                "9eebd88a-5632-460f-b7b6-26c8a180540d",
+                "d6b40e39-a57e-402c-b4f6-7041e832f837"
+              ],
+              "package_ndc": [
+                "76045-009-96",
+                "76045-009-06",
+                "76045-009-01",
+                "76045-009-11",
+                "76045-010-01",
+                "76045-010-11",
+                "76045-121-01",
+                "76045-121-11",
+                "42858-122-01",
+                "42858-234-01",
+                "42858-234-50",
+                "42858-338-01",
+                "42858-416-16"
+              ],
+              "unii": [
+                "L960UP2KRW"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "MS CONTIN",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "UNK",
+            "drugdosageform": "PROLONGED-RELEASE TABLET",
+            "drugadministrationroute": "048",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "drugadditional": "3",
+            "activesubstance": {
+              "activesubstancename": "MORPHINE SULFATE"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA019516"
+              ],
+              "brand_name": [
+                "MS CONTIN"
+              ],
+              "generic_name": [
+                "MORPHINE SULFATE"
+              ],
+              "manufacturer_name": [
+                "Rhodes Pharmaceuticals LLC"
+              ],
+              "product_ndc": [
+                "42858-515",
+                "42858-631",
+                "42858-760"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "MORPHINE SULFATE"
+              ],
+              "rxcui": [
+                "891881",
+                "891888",
+                "891893",
+                "892574",
+                "892660",
+                "894813"
+              ],
+              "spl_id": [
+                "8a5edf84-32d5-44f2-afad-7589689f3175"
+              ],
+              "spl_set_id": [
+                "c354b3bf-86c0-4bb8-8b1f-be2164942698"
+              ],
+              "package_ndc": [
+                "42858-515-01",
+                "42858-631-01",
+                "42858-760-01"
+              ],
+              "unii": [
+                "X3P646A2J0"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "SUBOXONE",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "UNK",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "drugadditional": "3",
+            "activesubstance": {
+              "activesubstancename": "BUPRENORPHINE HYDROCHLORIDE\\NALOXONE HYDROCHLORIDE"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA022410"
+              ],
+              "brand_name": [
+                "SUBOXONE"
+              ],
+              "generic_name": [
+                "BUPRENORPHINE HYDROCHLORIDE, NALOXONE HYDROCHLORIDE"
+              ],
+              "manufacturer_name": [
+                "INDIVIOR INC."
+              ],
+              "product_ndc": [
+                "12496-1202",
+                "12496-1204",
+                "12496-1208",
+                "12496-1212"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "BUCCAL",
+                "SUBLINGUAL"
+              ],
+              "substance_name": [
+                "BUPRENORPHINE HYDROCHLORIDE",
+                "NALOXONE HYDROCHLORIDE"
+              ],
+              "rxcui": [
+                "1010600",
+                "1010603",
+                "1010604",
+                "1010606",
+                "1307056",
+                "1307058",
+                "1307061",
+                "1307063"
+              ],
+              "spl_id": [
+                "ad5a289a-6285-4b2d-b7ad-e4812169dd58"
+              ],
+              "spl_set_id": [
+                "8a5edcf9-828c-4f97-b671-268ab13a8ecd"
+              ],
+              "package_ndc": [
+                "12496-1202-1",
+                "12496-1202-3",
+                "12496-1204-1",
+                "12496-1204-3",
+                "12496-1208-1",
+                "12496-1208-3",
+                "12496-1212-1",
+                "12496-1212-3"
+              ],
+              "unii": [
+                "56W8MW3EN1",
+                "F850569PQR"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "OXYCONTIN",
+            "drugbatchnumb": "UNKNOWN",
+            "drugauthorizationnumb": "022272",
+            "drugdosagetext": "UNK",
+            "drugdosageform": "PROLONGED-RELEASE TABLET",
+            "drugadministrationroute": "048",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "drugadditional": "3",
+            "activesubstance": {
+              "activesubstancename": "OXYCODONE HYDROCHLORIDE"
+            },
+            "openfda": {
+              "application_number": [
+                "NDA022272"
+              ],
+              "brand_name": [
+                "OXYCONTIN"
+              ],
+              "generic_name": [
+                "OXYCODONE HYDROCHLORIDE"
+              ],
+              "manufacturer_name": [
+                "Knoa Pharma LLC"
+              ],
+              "product_ndc": [
+                "59011-410",
+                "59011-415",
+                "59011-420",
+                "59011-430",
+                "59011-440",
+                "59011-460",
+                "59011-480"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "ORAL"
+              ],
+              "substance_name": [
+                "OXYCODONE HYDROCHLORIDE"
+              ],
+              "rxcui": [
+                "1049504",
+                "1049545",
+                "1049565",
+                "1049576",
+                "1049586",
+                "1049595",
+                "1049601",
+                "1860127",
+                "1860129",
+                "1860137",
+                "1860148",
+                "1860151",
+                "1860154",
+                "1860157"
+              ],
+              "spl_id": [
+                "47b30347-ae1d-4b54-8ccd-594eb7bdbd75"
+              ],
+              "spl_set_id": [
+                "bfdfe235-d717-4855-a3c8-a13d26dadede"
+              ],
+              "package_ndc": [
+                "59011-410-10",
+                "59011-410-20",
+                "59011-415-10",
+                "59011-415-20",
+                "59011-420-10",
+                "59011-420-20",
+                "59011-430-10",
+                "59011-430-20",
+                "59011-440-10",
+                "59011-440-20",
+                "59011-460-10",
+                "59011-460-20",
+                "59011-480-20",
+                "59011-480-10"
+              ],
+              "unii": [
+                "C1ENJ2TE6C"
+              ]
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "HYDROMORPHONE TABLETS",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "UNK",
+            "drugdosageform": "TABLET",
+            "drugadministrationroute": "048",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "drugadditional": "3",
+            "activesubstance": {
+              "activesubstancename": "HYDROMORPHONE"
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "OXYIR CAPSULES 5 MG",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "UNK",
+            "drugdosageform": "CAPSULE, HARD",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "drugadditional": "3",
+            "activesubstance": {
+              "activesubstancename": "OXYCODONE HYDROCHLORIDE"
+            }
+          },
+          {
+            "drugcharacterization": "1",
+            "medicinalproduct": "FENTANYL.",
+            "drugbatchnumb": "UNKNOWN",
+            "drugdosagetext": "UNK",
+            "drugadministrationroute": "065",
+            "drugindication": "PRODUCT USED FOR UNKNOWN INDICATION",
+            "actiondrug": "5",
+            "drugrecurreadministration": "3",
+            "drugadditional": "3",
+            "activesubstance": {
+              "activesubstancename": "FENTANYL"
+            },
+            "openfda": {
+              "application_number": [
+                "ANDA077449",
+                "ANDA202097",
+                "ANDA076258"
+              ],
+              "brand_name": [
+                "FENTANYL",
+                "FENTANYL SYSTEM"
+              ],
+              "generic_name": [
+                "FENTANYL"
+              ],
+              "manufacturer_name": [
+                "Aveva Drug Delivery Systems Inc.",
+                "INGENUS PHARMACEUTICALS, LLC",
+                "ALVOGEN",
+                "Mylan Pharmaceuticals Inc."
+              ],
+              "product_ndc": [
+                "3215-7701",
+                "3215-7702",
+                "3215-7703",
+                "3215-7704",
+                "3215-7705",
+                "3215-7706",
+                "3215-7707",
+                "3215-7708",
+                "50742-549",
+                "50742-550",
+                "50742-551",
+                "50742-552",
+                "50742-553",
+                "50742-554",
+                "50742-555",
+                "50742-556",
+                "47781-423",
+                "47781-424",
+                "47781-426",
+                "47781-427",
+                "47781-428",
+                "0378-9119",
+                "0378-9121",
+                "0378-9125",
+                "0378-9122",
+                "0378-9126",
+                "0378-9123",
+                "0378-9127",
+                "0378-9124"
+              ],
+              "product_type": [
+                "HUMAN PRESCRIPTION DRUG"
+              ],
+              "route": [
+                "TRANSDERMAL"
+              ],
+              "substance_name": [
+                "FENTANYL"
+              ],
+              "rxcui": [
+                "197696",
+                "245134",
+                "245135",
+                "245136",
+                "577057",
+                "1603495",
+                "1603498",
+                "1603501"
+              ],
+              "spl_id": [
+                "4edfc77d-dee4-611b-e063-6294a90a47f8",
+                "4edfd739-fc61-0f08-e063-6394a90ae646",
+                "4b8493ea-0ce4-6949-e063-6294a90a8861",
+                "a6e21c86-57e5-4be5-b1bb-c894893991b2"
+              ],
+              "spl_set_id": [
+                "73897c38-e4ec-40bc-9f41-3359ee23a5a8",
+                "bf02ffd0-cc5d-446b-b648-378f6885052f",
+                "242759ef-cb6d-4e3e-9f8d-5e31efa1f289",
+                "2a2238e9-4b5d-c56d-8663-dd354ff9ae0c"
+              ],
+              "package_ndc": [
+                "3215-7701-01",
+                "3215-7701-05",
+                "3215-7702-01",
+                "3215-7702-05",
+                "3215-7703-01",
+                "3215-7703-05",
+                "3215-7704-01",
+                "3215-7704-05",
+                "3215-7705-01",
+                "3215-7705-05",
+                "3215-7706-01",
+                "3215-7706-05",
+                "3215-7707-01",
+                "3215-7707-05",
+                "3215-7708-01",
+                "3215-7708-05",
+                "50742-549-01",
+                "50742-549-05",
+                "50742-550-01",
+                "50742-550-05",
+                "50742-551-01",
+                "50742-551-05",
+                "50742-552-01",
+                "50742-552-05",
+                "50742-553-01",
+                "50742-553-05",
+                "50742-554-01",
+                "50742-554-05",
+                "50742-555-01",
+                "50742-555-05",
+                "50742-556-01",
+                "50742-556-05",
+                "47781-423-11",
+                "47781-423-47",
+                "47781-424-11",
+                "47781-424-47",
+                "47781-426-11",
+                "47781-426-47",
+                "47781-427-11",
+                "47781-427-47",
+                "47781-428-11",
+                "47781-428-47",
+                "0378-9119-16",
+                "0378-9119-98",
+                "0378-9121-16",
+                "0378-9121-98",
+                "0378-9125-16",
+                "0378-9125-98",
+                "0378-9122-16",
+                "0378-9122-98",
+                "0378-9126-16",
+                "0378-9126-98",
+                "0378-9123-16",
+                "0378-9123-98",
+                "0378-9127-16",
+                "0378-9127-98",
+                "0378-9124-16",
+                "0378-9124-98"
+              ],
+              "nui": [
+                "N0000175684",
+                "N0000175690"
+              ],
+              "pharm_class_moa": [
+                "Full Opioid Agonists [MoA]"
+              ],
+              "pharm_class_epc": [
+                "Opioid Agonist [EPC]"
+              ],
+              "unii": [
+                "UF599785JZ"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

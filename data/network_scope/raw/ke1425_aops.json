@@ -1,0 +1,5 @@
+
+{ "head": { "link": [], "vars": ["a", "t"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "a": { "type": "uri", "value": "https://identifiers.org/aop/233" }	, "t": { "type": "literal", "value": "Mu Opioid Receptor Agonism leading to Analgesia via K Channel Opening" }},
+    { "a": { "type": "uri", "value": "https://identifiers.org/aop/234" }	, "t": { "type": "literal", "value": "Mu Opioid Receptor Agonism leading to Analgesia via Ca Channel Inhibition" }} ] } }

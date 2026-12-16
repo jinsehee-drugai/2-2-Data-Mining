@@ -1,0 +1,901 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:01.113021+00:00",
+  "url": "https://reactome.org/ContentService/search/query?query=opioid&species=Homo+sapiens&cluster=true&rows=100",
+  "status": 200,
+  "body": {
+    "results": [
+      {
+        "entries": [
+          {
+            "dbId": "111885",
+            "stId": "R-HSA-111885",
+            "id": "R-HSA-111885",
+            "name": "<span class=\"highlighting\" >Opioid</span> Signalling",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Opioids are chemical substances similar to opiates, the active substances found in opium  (morphine, codeine etc.). <span class=\"highlighting\" >Opioid</span> action is mediated by the receptors for endogenous opioids; peptides such as the enkephalins, the endorphins or the dynorphins.  Opioids possess powerful analgesic and sedative effects, and are widely used as pain-killers. Their main side-effect is the rapid establishment of a strong addiction.  Opioids receptors are G-protein coupled receptors (GPCR). There are four classes of receptors:  mu (MOR), kappa (KOR) and delta (DOR), and the nociceptin receptor (NOP). ",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "202040",
+            "stId": "R-HSA-202040",
+            "id": "R-HSA-202040",
+            "name": "G-protein activation",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Receptor activated heterotrimeric G proteins consist of the Galpha and the tightly associated Gbeta-gamma subunits.  When a ligand binds to a G protein-coupled receptor, it stabilises a conformation with an high affinity for the G-protein bound to GDP. GDP is then exchanged for GTP on the Galpha subunit. This exchange triggers the dissociation of the Galpha subunit from the Gbeta-gamma dimer and the receptor. Galpha-GTP and Gbeta-gamma, can then modulate different signalling cascades and effector proteins, while the receptor is able to activate another G protein, resulting in an amplification cascade. The Galpha subunit will eventually hydrolyze the attached GTP to GDP by its inherent enzymatic activity, allowing it to reassociate with Gbeta-gamma and start a new cycle.",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "112040",
+            "stId": "R-HSA-112040",
+            "id": "R-HSA-112040",
+            "name": "G-protein mediated events",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "When dissociated Galpha-GTP and Gbeta-gamma can activate or inhibit different signalling cascades and effector proteins. The precise pathways depends on the identity of the alpha and beta/gamma subtypes.",
+            "compartmentNames": [
+              "plasma membrane",
+              "endoplasmic reticulum membrane",
+              "endoplasmic reticulum lumen",
+              "nucleoplasm",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005886",
+              "0005789",
+              "0005788",
+              "0005654",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "112043",
+            "stId": "R-HSA-112043",
+            "id": "R-HSA-112043",
+            "name": "PLC beta mediated events",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The phospholipase C (PLC) family of enzymes is both diverse and complex. The isoforms beta, gamma and delta (each have subtypes) make up the members of this family. PLC hydrolyzes phosphatidylinositol bisphosphate (PIP2) into two second messengers, inositol 1,4,5-trisphosphate (IP3) and diacylglycerol (DAG). IP3 mobilizes intracellular calcium stores while DAG activates protein kinase C isoforms which are involved in regulatory functions.",
+            "compartmentNames": [
+              "plasma membrane",
+              "endoplasmic reticulum membrane",
+              "endoplasmic reticulum lumen",
+              "nucleoplasm",
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005886",
+              "0005789",
+              "0005788",
+              "0005654",
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "9022699",
+            "stId": "R-HSA-9022699",
+            "id": "R-HSA-9022699",
+            "name": "MECP2 regulates neuronal receptors and channels",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Receptors directly transcriptionally regulated by MECP2 include glutamate receptor GRIA2 (Qiu et al. 2012), NMDA receptor subunits GRIN2A (Durand et al. 2012) and GRIN2B (Lee et al. 2008), <span class=\"highlighting\" >opioid</span> receptors OPRK1 (Chahrour et al. 2008) and OPRM1 (Hwang et al. 2009, Hwang et al. 2010, Samaco et al. 2012), GPRIN1 (Chahrour et al. 2008), MET (Plummer et al. 2013), and NOTCH1 (Li et al. 2014). Channels/transporters regulated by MECP2 include TRPC3 (Li et al. 2012) and SLC2A3 (Chen et al. 2013). MECP2 also regulates transcription of FKBP5, involved in trafficking of glucocorticoid receptors (Nuber et al. 2005, Urdinguio et al. 2008) and is implicated in regulation of expression of SEMA3F (semaphorin 3F) in mouse olfactory neurons (Degano et al. 2009). In zebrafish, Mecp2 is implicated in sensory axon guidance by direct stimulation of transcription of Sema5b and Robo2 (Leong et al. 2015). MECP2 may indirectly regulate signaling by neuronal receptor tyrosine kinases by regulating transcription of protein tyrosine phosphatases, PTPN1 (Krishnan et al. 2015) and PTPN4 (Williamson et al. 2015).",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "8986944",
+            "stId": "R-HSA-8986944",
+            "id": "R-HSA-8986944",
+            "name": "Transcriptional Regulation by MECP2",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "MECP2 is an X chromosome gene whose loss-of-function mutations are an underlying cause of the majority of Rett syndrome cases. The MECP2 gene locus consists of four exons. Both exon 1 and exon 2 contain translation start sites. Alternative splicing of the second exon results in expression of two MECP2 transcript isoforms, MECP2_e1 (MECP2B or MECP2alpha) and MECP2_e2 (MECP2A or MECP2beta). The N-terminus of the MECP2_e1 isoform, in which exon 2 is spliced out, is encoded by exon 1. The N-terminus of the MECP2_e2 isoforms, which includes both exon 1 and exon 2, is encoded by exon 2, as the exon 2 translation start site is used. Exons 3 and 4 are present in both isoforms. The MECP2_e2 isoform was cloned first and is therefore more extensively studied. The MECP2_e1 isoform is more abundant in the brain (Mnatzakanian et al. 2004, Kriaucionis and Bird 2004, Kaddoum et al. 2013). Mecp2 isoforms show different expression patterns during mouse brain development and in adult brain regions (Dragich et al. 2007, Olson et al. 2014). While Rett syndrome mutations mainly occur in exons 3 and 4 of MECP2, thereby affecting both MECP2 isoforms (Mnatzakanian et al. 2004), some mutations occur in exon 1, affecting MECP2_e1 only. No mutations have been described in exon 2 (Gianakopoulos et al. 2012). Knockout of Mecp2_e1 isoform in mice, through a naturally occurring Rett syndrome point mutation which affects the first translation codon of MECP2_e1, recapitulates Rett-like phenotype. Knockout of Mecp2_e2 isoform in mice does not result in impairment of neurologic functions (Yasui et al. 2014). In Mecp2 null mice, transgenic expression of either Mecp2_e1 or Mecp2_e2 prevents development of Rett-like phenotype, with Mecp2_e1 rescuing more Rett-like symptoms than Mecp2_e2. This indicates that both splice variants can fulfill basic Mecp2 functions in the mouse brain (Kerr et al. 2012). Changes in gene expression upon over-expression of either MECP2_e1 or MECP2_e2 imply overlapping as well as distinct target genes (Orlic-Milacic et al. 2014).<p>Methyl-CpG-binding protein 2 encoded by the MECP2 gene binds to methylated CpG sequences in the DNA. The binding is not generic, however, but is affected by the underlying DNA sequence (Yoon et al. 2003). MECP2 binds to DNA containing 5 methylcytosine (5mC DNA), a DNA modification associated with transcriptional repression (Mellen et al. 2012), both in the context of CpG islands and outside of CpG islands (Chen et al. 2015). In addition, MECP2 binds to DNA containing 5 hydroxymethylcytosine (5hmC DNA), a DNA modification associated with transcriptional activation (Mellen et al. 2012). MECP2 binds to DNA as a monomer, occupying about 11 bp of the DNA. Binding of one MECP2 molecule facilitates binding of the second MECP2 molecule, and therefore clustering can occur at target sites. MECP2 binding to chromatin may be facilitated by nucleosome methylation (Ghosh et al. 2010).<p>MECP2 was initially proposed to act as a generic repressor of gene transcription. However, high throughput studies of MECP2-induced changes in gene expression in mouse hippocampus (Chahrour et al. 2008), and mouse and human cell lines (Orlic-Milacic et al. 2014) indicate that more genes are up-regulated than down-regulated when MECP2 is overexpressed. At least for some genes directly upregulated by MECP2, it was shown that a complex of MECP2 and CREB1 was involved in transcriptional stimulation (Chahrour et al. 2008, Chen et al. 2013).<p>MECP2 expression is the highest in postmitotic neurons compared to other cell types, with MECP2 being almost as abundant as core histones. Phosphorylation of MECP2 in response to neuronal activity regulates binding of MECP2 to DNA, suggesting that MECP2 may remodel chromatin in a neuronal activity-dependent manner. The resulting changes in gene expression would then modulate synaptic plasticity and behavior (reviewed by Ebert and Greenberg 2013). In human embryonic stem cell derived Rett syndrome neurons, loss of MECP2 is associated with a significant reduction in transcription of neuronally active genes, as well as the reduction in nascent protein synthesis. The reduction in nascent protein synthesis can at least in part be attributed to the decreased activity of the PI3K/AKT/mTOR signaling pathway. Neuronal morphology (reduced soma size) and the level of protein synthesis in Rett neurons can be ameliorated by treating the cells with growth factors which activate the PI3K/AKT/mTOR cascade or by inhibition of PTEN, the negative regulator of AKT activation. Mitochondrial gene expression is also downregulated in Rett neurons, which is associated with a reduced capacity of the mitochondrial electron transport chain (Ricciardi et al. 2011, Li et al. 2013). Treatment of Mecp2 null mice with IGF1 (insulin-like growth factor 1) reverses or ameliorates some Rett-like features such as locomotion, respiratory difficulties and irregular heart rate (Tropea et al. 2009).<p>MECP2 regulates expression of a number of ligands and receptors involved in neuronal development and function. Ligands regulated by MECP2 include BDNF (reviewed by Li and Pozzo-Miller 2014, and KhorshidAhmad et al. 2016), CRH (McGill et al. 2006, Samaco et al. 2012), SST (Somatostatin) (Chahrour et al. 2008), and DLL1 (Li et al. 2014). MECP2 also regulates transcription of genes involved in the synthesis of the neurotransmitter GABA – GAD1 (Chao et al. 2010) and GAD2 (Chao et al. 2010, He et al. 2014). MECP2 may be involved in direct stimulation of transcription from the GLUD1 gene promoter, encoding mitochondrial glutamate dehydrogenase 1, which may be involved in the turnover of the neurotransmitter glutamate (Livide et al. 2015). Receptors regulated by MECP2 include glutamate receptor GRIA2 (Qiu et al. 2012), NMDA receptor subunits GRIN2A (Durand et al. 2012) and GRIN2B (Lee et al. 2008), <span class=\"highlighting\" >opioid</span> receptors OPRK1 (Chahrour et al. 2008) and OPRM1 (Hwang et al. 2009, Hwang et al. 2010, Samaco et al. 2012), GPRIN1 (Chahrour et al. 2008), MET (Plummer et al. 2013), NOTCH1 (Li et al. 2014). Channels/transporters regulated by MECP2 include TRPC3 (Li et al. 2012) and SLC2A3 (Chen et al. 2013). MECP2 regulates transcription of FKBP5, involved in trafficking of glucocorticoid receptors (Nuber et al. 2005, Urdinguio et al. 2008). MECP2 is implicated in regulation of expression of SEMA3F (semaphorin 3F) in mouse olfactory neurons (Degano et al. 2009). In zebrafish, Mecp2 is implicated in sensory axon guidance by direct stimulation of transcription of Sema5b and Robo2 (Leong et al. 2015). MECP2 may indirectly regulate signaling by neuronal receptor tyrosine kinases by regulating transcription of protein tyrosine phosphatases, PTPN1 (Krishnan et al. 2015) and PTPN4 (Williamson et al. 2015).<p>MECP2 regulates transcription of several transcription factors involved in functioning of the nervous system, such as CREB1, MEF2C, RBFOX1 (Chahrour et al. 2008) and PPARG (Mann et al. 2010, Joss-Moore et al. 2011).<p>MECP2 associates with transcription and chromatin remodeling factors, such as CREB1 (Chahrour et al. 2008, Chen et al. 2013), the HDAC1/2-containing SIN3A co-repressor complex (Nan et al. 1998), and the NCoR/SMRT complex (Lyst et al. 2013, Ebert et al. 2013). There are contradictory reports on the interaction of MECP2 with the SWI/SNF chromatin-remodeling complex (Harikrishnan et al. 2005, Hu et al. 2006). Interaction of MECP2 with the DNA methyltransferase DNMT1 has been reported, with a concomitant increase in enzymatic activity of DNMT1 (Kimura and Shiota 2003).<p>In addition to DNA binding-dependent regulation of gene expression by MECP2, MECP2 may influence gene expression by interaction with components of the DROSHA microprocessor complex and the consequent change in the levels of mature microRNAs (Cheng et al. 2014, Tsujimura et al. 2015).<p>Increased MECP2 promoter methylation is observed in both male and female autism patients (Nagarajan et al. 2008). Regulatory elements that undergo methylation are found in the promoter and the first intron of MECP2 and their methylation was shown to regulate Mecp2 expression in mice (Liyanage et al. 2013). Mouse Mecp2 promoter methylation was shown to be affected by stress (Franklin et al. 2010).<p>The Rett-like phenotype of Mecp2 null mice is reversible (Guy et al. 2007), but appropriate levels of Mecp2 expression need to be achieved (Alvarez-Saavedra et al. 2007). When Mecp2 expression is restored in astrocytes of Mecp2 null mice, amelioration of Rett symptoms occurs, involving non-cell-autonomous positive effect on mutant neurons and increasing level of the excitatory glutamate transporter VGLUT1 (Lioy et al. 2011). Microglia derived from Mecp2 null mice releases higher than normal levels of glutamate, which has toxic effect on neurons. Increased glutamate secretion may be due to increased levels of glutaminase (Gls), involved in glutamate synthesis, and increased levels of connexin-32 (Gjb1), involved in glutamate release, in Mecp2 null microglia (Maezawa and Jin 2010). Targeted deletion of Mecp2 from Sim1-expressing neurons of the mouse hypothalamus recapitulates some Rett syndrome-like features and highlights the role of Mecp2 in feeding behavior and response to stress (Fyffe et al. 2008).<p>Mecp2 overexpression, similar to MECP2 duplication syndrome, causes neurologic phenotype similar to Rett (Collins et al. 2004, Luikenhuis et al. 2004, Van Esch et al. 2005, Alvarez-Saavedra 2007, Van Esch et al. 2012). The phenotype of the mouse model of the MECP2 duplication syndrome in adult mice is reversible when Mecp2 expression levels are corrected (Sztainberg et al. 2015). ",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          },
+          {
+            "dbId": "8878171",
+            "stId": "R-HSA-8878171",
+            "id": "R-HSA-8878171",
+            "name": "Transcriptional regulation by RUNX1",
+            "type": "Pathway",
+            "exactType": "Pathway",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The RUNX1 (AML1) transcription factor is a master regulator of hematopoiesis (Ichikawa et al. 2004) that is frequently translocated in acute myeloid leukemia (AML), resulting in formation of fusion proteins with altered transactivation profiles (Lam and Zhang 2012, Ichikawa et al. 2013). In addition to RUNX1, its heterodimerization partner CBFB is also frequently mutated in AML (Shigesada et al. 2004, Mangan and Speck 2011).<br>The core domain of CBFB binds to the Runt domain of RUNX1, resulting in formation of the RUNX1:CBFB heterodimer. CBFB does not interact with DNA directly. The Runt domain of RUNX1 mediated both DNA binding and heterodimerization with CBFB (Tahirov et al. 2001), while RUNX1 regions that flank the Runt domain are involved in transactivation (reviewed in Zhang et al. 2003) and negative regulation (autoinhibition). CBFB facilitates RUNX1 binding to DNA by stabilizing Runt domain regions that interact with the major and minor grooves of the DNA (Tahirov et al. 2001, Backstrom et al. 2002, Bartfeld et al. 2002). The transactivation domain of RUNX1 is located C-terminally to the Runt domain and is followed by the negative regulatory domain. Autoinhibiton of RUNX1 is relieved by interaction with CBFB (Kanno et al. 1998).<br>Transcriptional targets of the RUNX1:CBFB complex involve genes that regulate self-renewal of hematopoietic stem cells (HSCs) (Zhao et al. 2014), as well as commitment and differentiation of many hematopoietic progenitors, including myeloid (Friedman 2009) and megakaryocytic progenitors (Goldfarb 2009), regulatory T lymphocytes (Wong et al. 2011) and B lymphocytes (Boller and Grosschedl 2014).<br>RUNX1 binds to promoters of many genes involved in ribosomal biogenesis (Ribi) and is thought to stimulate their transcription. RUNX1 loss-of-function decreases ribosome biogenesis and translation in hematopoietic stem and progenitor cells (HSPCs). RUNX1 loss-of-function is therefore associated with a slow growth, but at the same time it results in reduced apoptosis and increases resistance of cells to genotoxic and endoplasmic reticulum stress, conferring an overall selective advantage to RUNX1 deficient HSPCs (Cai et al. 2015).<br>RUNX1 is implicated as a tumor suppressor in breast cancer. RUNX1 forms a complex with the activated estrogen receptor alpha (ESR1) and regulates expression of estrogen-responsive genes (Chimge and Frenkel 2013).<br>RUNX1 is overexpressed in epithelial ovarian carcinoma where it may contribute to cell proliferation, migration and invasion (Keita et al. 2013).<br>RUNX1 may cooperate with TP53 in transcriptional activation of TP53 target genes upon DNA damage (Wu et al. 2013).<br>RUNX1 is needed for the maintenance of skeletal musculature (Wang et al. 2005).<br>During mouse embryonic development, Runx1 is expressed in most nociceptive sensory neurons, which are involved in the perception of pain. In adult mice, Runx1 is expressed only in nociceptive sensory neurons that express the Ret receptor and is involved in regulation of expression of genes encoding ion channels (sodium-gated, ATP-gated and hydrogen ion-gated) and receptors (thermal receptors, <span class=\"highlighting\" >opioid</span> receptor MOR and the Mrgpr class of G protein coupled receptors). Mice lacking Runx1 show defective perception of thermal and neuropathic pain (Chen CL et al. 2006). Runx1 is thought to activate the neuronal differentiation of nociceptive dorsal root ganglion cells during embryonal development possibly through repression of Hes1 expression (Kobayashi et al. 2012). In chick and mouse embryos, Runx1 expression is restricted to the dorso-medial domain of the dorsal root ganglion, to TrkA-positive cutaneous sensory neurons. Runx3 expression in chick and mouse embryos is restricted to ventro-lateral domain of the dorsal root ganglion, to TrkC-positive proprioceptive neurons (Chen AI et al. 2006, Kramer et al. 2006). RUNX1 mediated regulation of neuronally expressed genes will be annotated when mechanistic details become available.",
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "hasEHLD": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Pathway",
+        "entriesCount": 7,
+        "rowCount": 7
+      },
+      {
+        "entries": [
+          {
+            "dbId": "374277",
+            "stId": "R-HSA-374277",
+            "id": "R-HSA-374277",
+            "name": "<span class=\"highlighting\" >Opioid</span> receptors",
+            "type": "Set",
+            "exactType": "DefinedSet",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374370",
+            "stId": "R-HSA-374370",
+            "id": "R-HSA-374370",
+            "name": "<span class=\"highlighting\" >Opioid</span> ligands",
+            "type": "Set",
+            "exactType": "DefinedSet",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005576"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "167443",
+            "stId": "R-HSA-167443",
+            "id": "R-HSA-167443",
+            "name": "<span class=\"highlighting\" >Opioid</span> peptide",
+            "type": "Set",
+            "exactType": "DefinedSet",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005576"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Set",
+        "entriesCount": 3,
+        "rowCount": 3
+      },
+      {
+        "entries": [
+          {
+            "dbId": "374298",
+            "stId": "R-HSA-374298",
+            "id": "R-HSA-374298",
+            "name": "<span class=\"highlighting\" >Opioid</span> receptors bind <span class=\"highlighting\" >opioid</span> peptides",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "There are three well-characterized families of <span class=\"highlighting\" >opioid</span> peptides produced by the body: endorphins, enkephalins and dynorphins. Endorphins are processed from the precursor proopiomelanocortin (POMC) (Takahashi H et al, 1981), which can also be processed to yield adrenocorticotropic hormone (ACTH) and alpha- and gamma-melanocyte stimulating hormone (MSH). Beta-endorphin (Dragon N et al, 1977) is a 31 amino acid peptide found in neurons of the hypothalamus and pituitary gland. It is released into the blood (from the pituitary gland) and into the spinal cord and brain from hypothalamic neurons during vigourous exercise, excitement and orgasm. Beta-endorphin binds with the highest affinity to the mu-<span class=\"highlighting\" >opioid</span> receptor but it also possesses some affinity towards the delta- and kappa-<span class=\"highlighting\" >opioid</span> receptors. Once bound, it acts as an analgesic in the body by dulling pain. It does this by breaking down bradykinins which are peptides which accumulate in response to injury. The  mu-<span class=\"highlighting\" >opioid</span> receptor (MOR) (Wang JB et al, 1994) possesses high affinity for enkephalins and beta-endorphin but low affinity for dynorphins.<br>The enkephalins are endogenous ligands, or specifically endorphins, as they are internally derived and bind to the body's <span class=\"highlighting\" >opioid</span> receptors. There are two forms of enkephalin, one containing leucine (\"leu\"), while the other contains methionine (\"met\"). The met-enkephalin peptide sequence is coded by the POMC gene whereas leu-enkephalin is coded by both POMC and dynorphin genes. Enkephalins are pentapeptides involved in regulating pain and nociception in the body. Their action is mediated through the delta-<span class=\"highlighting\" >opioid</span> receptor (DOR) (Knapp RJ et al, 1994).<br>Dynorphins constitute a class of <span class=\"highlighting\" >opioid</span> peptides that arise from the precursor protein prodynorphin. When prodynorphin is cleaved during processing by proprotein convertase 2 (PC2), multiple active peptides are released, amongst which are dynorphin A, dynorphin B, big-dyn and alpha/beta-neoendorphin (Day R et al, 1998). Dynorphins primarily exert their effects through the kappa-<span class=\"highlighting\" >opioid</span> receptor (KOR), a G-protein coupled receptor (Simonin F et al, 1995). Two subtypes of KORs have been identified: K1 and K2. Although KOR is the primary receptor for all dynorphins (James IF et al, 1982), the peptides do have some affinity for MOR and DOR.",
+            "compartmentNames": [
+              "extracellular region",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005576",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "167427",
+            "stId": "R-HSA-167427",
+            "id": "R-HSA-167427",
+            "name": "<span class=\"highlighting\" >Opioid</span> dissociates from MOR",
+            "type": "Reaction",
+            "exactType": "dissociation",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Different ligands of the MOR receptor can promote MOR phosphorylation, uncoupling, endocytosis or inactivation. For example, the endogenous peptide ligands at the MOR induce rapid desensitization, endocytosis and rapid receptor recycling. By contrast, morphine induces little to no endocytosis, tolerance and dependence. The agonist-dependent phosphorylation of <span class=\"highlighting\" >opioid</span> receptors changes the receptor conformation and increases the affinity of the receptors for cytosolic beta-arrestin proteins. This results in an uncoupling of G protein signalling and recruitment of the endocytotic machinery leading to receptor internalization and rapid resensitization. By contrast, PKC phosphorylation by non internalizing <span class=\"highlighting\" >opioid</span> ligands (e.g., morphine) cause receptors to remain inactivated in the plasma membrane, leading to signaling desensitization and <span class=\"highlighting\" >opioid</span> tolerance. In this case receptors appear to require activity of a phosphatase to be resensitized.",
+            "compartmentNames": [
+              "extracellular region",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005576",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "112042",
+            "stId": "R-HSA-112042",
+            "id": "R-HSA-112042",
+            "name": "<span class=\"highlighting\" >Opioid</span> binds MOR",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The binding of an opiate peptide to the mu opiate receptor stabilises the receptor conformation in a state of high affinity, both for the ligand itself, and for the G-protein.",
+            "compartmentNames": [
+              "extracellular region",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005576",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "167408",
+            "stId": "R-HSA-167408",
+            "id": "R-HSA-167408",
+            "name": "The high affinity receptor complex binds to G-protein",
+            "type": "Reaction",
+            "exactType": "transition",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The high affinity complex beta-endorphin:mu <span class=\"highlighting\" >opioid</span> receptor binds to the heterotrimeric G-protein. This binding stabilises a conformation of the G-protein alpha i subunit presenting a low affinity for GDP, but a high affinity for GTP",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "392064",
+            "stId": "R-HSA-392064",
+            "id": "R-HSA-392064",
+            "name": "G alpha (z) inhibits adenylate cyclase",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "G-proteins in the Gi class inhibit adenylate cyclase activity, decreasing the production of cAMP from ATP, which has many consequences but classically results in decreased activity of Protein Kinase A (PKA). cAMP also activates the cyclic nucleotide-gated ion channels, a process that is particularly important in olfactory cells. Experimental data for this reaction was obtained in vitro using rat G alpha (i) and dog Adenylate Cyclase.",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374787",
+            "stId": "R-HSA-374787",
+            "id": "R-HSA-374787",
+            "name": "GPCR neuropeptide receptor binds neuropeptides B and W",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The structurally related (70% identity) orphan G-protein-coupled receptors, neuropeptides B/W receptor 1 and 2 (GPR7 and GPR8 respectively) (O'Dowd BF et al, 1995), are wideley expressed in the central nervous system of humans. Natural ligands identified for these receptors are involved in the regulation of feeding. Neuropeptide B is cleaved into two chains; NPB23 (L7) and NPB29 (L7C). Neuropeptide W is also cleaved into two chains; NPW23 (L8) and NPW30 (L8C) (Tanaka H et al, 2003). Both these peptides can bind to either GPR7 or 8 to elicit their effects downstream.",
+            "compartmentNames": [
+              "extracellular region",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005576",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "6793958",
+            "stId": "R-HSA-6793958",
+            "id": "R-HSA-6793958",
+            "name": "Expression of STAT6-upregulated plasma membrane proteins",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Phosphorylated Signal transducer and activator of transcription 6 (STAT6) dimers translocate to the nucleus and activate the transcription of several genes. In experimental models, targeted gene disruption of STAT6 inhibited airway hyperresponsiveness, airway inflammation, and fibrosis (Blease et al. 2002). STAT6 promotes transcription of the cell surface proteins Interleukin-4 receptor alpha (IL4R) (Matsukura et al. 1999) and Low affinity immunoglobulin epsilon Fc receptor (FCER2) (Takeda et al. 1994, Park et al. 1998). IL4 links the immune system to the <span class=\"highlighting\" >opioid</span> system by inducing transcription of the mu- and delta-<span class=\"highlighting\" >opioid</span> receptors (MOR, DOR) (Borner et al. 2004, Kraus et al. 2001) and pro-opiomelanocortin (POMC) (Busch-Dienstfertig et al. 2012). <span class=\"highlighting\" >Opioid</span> receptor gene expression in T cells is STAT6-dependent while POMC gene expression in lymphocytes is mediated by STAT3 (Busch-Dienstfertig & González-Rodríguez 2013).",
+            "compartmentNames": [
+              "nucleoplasm",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005654",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "6811417",
+            "stId": "R-HSA-6811417",
+            "id": "R-HSA-6811417",
+            "name": "ARFGAP, cargo, vSNARES and p24 proteins bind COPI vesicles at Golgi",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Binding and polymerization of coatomer is coordinated with the incorporation of cargo proteins and Golgi-targeting snares, as well as with recruitment of ARFGAP proteins (Letourneur et al, 1994; Nagahama et al,1996; Bremser et al, 1999). <br>Typical cargo for COPI-mediated retrograde traffic includes the KDEL receptors, which bind and recycle ER-resident proteins, as well as other cycling proteins such as SURF4 that interacts with p24 proteins and contributes to Golgi maintenance (Cosson and Letourner, 1994; Ben-Tekaya et al, 2005; Majoul et al, 2001; Orci et al, 1997, Bremser et al, 1999; Presley et al, 1997; Mitrovic et al, 2008; reviewed in Beck et al, 2009). <br>Other protein components of the COPI vesicle include the p24 family of proteins, which serve diverse roles in the early secretory pathway (reviewed in Schuiki and Volchuk, 2012).  Oligomeric p24 proteins interact with ADP-bound ARF and components of the COPI coat, contributing to coatomer recruitment and oligomerization (Gommel et al, 2001; Majoul et al, 2001; Bethune et al, 2006; Harter and Wieland, 1998; Langer et al, 2008; Reinhard et al, 1999). p24 proteins also act as cargo receptors for various proteins destined for packaging in COPI vesicles; these include GPI-anchored transmembrane proteins, WNT ligands and some G-protein coupled receptors, among others (Takida et al, 2008; Bonnon et al, 2010; Luo et al, 2011; Beuchling et al, 2011; Wang and Kazanietz, 2002; reviewed in Schuiki and Volchuk, 2012). p24 proteins also contribute to COPI coat disassembly by restricting ARF GTPase activity until cargo has been loaded (Goldberg, 2000; Lanoix et al, 2001).  <br>ARFGAPs are recruited to the budding vesicle through direct interaction with active ARF, the cytoplasmic tails of cargo proteins and with components of the COPI coat (Goldberg, 2000; Majoul et al, 2001; Aoe et al, 1997; Kliouchnikov et al, 2009; Luo et al, 2009).  Stimulation of ARF GTPase activity is coordinated with cargo recruitment to ensure that only cargo-loaded vesicles are produced (Goldberg, 2000; Luo et al, 2009). <br>Mammalian cells have 3 ARFGAPs that appear to be involved in COPI-mediated traffic, ARFGAP1,2 and 3 (Frigerio et al, 2007; Liu et al, 2001; Kahn et al, 2008). ARFGAP1 has a ALPS domain that recognizes membrane curvature and that is required for the GTPase stimulating activity of the protein, suggesting a mechanism for coordinating ARF1-mediated GTP hydrolysis with vesicle formation (Bigay et al, 2003; Mesmin et al, 2007). ARFGAP 2 and 3 do not contain this motif, and their activity is dependent upon interaction with coatomer (Weimar et al 2008; Kliouchnikov et al, 2009; Luo et al, 2009).",
+            "compartmentNames": [
+              "Golgi membrane"
+            ],
+            "compartmentAccession": [
+              "0000139"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "6807875",
+            "stId": "R-HSA-6807875",
+            "id": "R-HSA-6807875",
+            "name": "ARFGAP, cargo, v-SNAREs and p24 proteins bind nascent COPI complex",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Binding and polymerization of the coatomer (the COPI coat) is coordinated with the incorporation of cargo proteins and Golgi-targeting snares, as well as with recruitment of ARFGAP proteins (Letourneur et al, 1994; Nagahama et al,1996; Bremser et al, 1999). <br>Typical model cargo for COPI-mediated trafficking includes the viral glycoprotein VSV-G and proinsulin as well as the KDEL receptors, which bind and recycle ER-resident proteins and which themselves must be returned to post-ER compartments (Cosson and Letourner, 1994; Ben-Tekaya et al, 2005; Majoul et al, 2001; Orci et al, 1997, Bremser et al, 1999; Presley et al, 1997; reviewed in Beck et al, 2009). <br>Other protein components of the COPI vesicle include the p24 family of proteins, which serve diverse roles in the early secretory pathway (reviewed in Schuiki and Volchuk, 2012).  Oligomeric p24 proteins interact with ADP-bound ARF and components of the COPI coat, contributing to coatomer recruitment and oligomerization (Gommel et al, 2001; Majoul et al, 2001; Bethune et al, 2006; Harter and Wieland, 1998; Langer et al, 2008; Reinhard et al, 1999). The p24 proteins also act as cargo receptors for various proteins destined for packaging in COPI vesicles; these include GPI-anchored transmembrane proteins, WNT ligands and some G-protein coupled receptors (Takida et al, 2008; Bonnon et al, 2010; Luo et al, 2011; Beuchling et al, 2011; Wang and Kazanietz, 2002; reviewed in Schuiki and Volchuk, 2012). Finally, the p24 proteins contribute to COPI coat disassembly by restricting ARF GTPase activity until cargo has been loaded (Goldberg, 2000; Lanoix et al, 2001).  <br>ARFGAPs are recruited to the budding vesicle through direct interaction with active ARF, the cytoplasmic tails of cargo proteins and with components of the COPI coat (Goldberg, 2000; Majoul et al, 2001; Aoe et al, 1997; Kliouchnikov et al, 2009; Luo et al, 2009).  Stimulation of ARF GTPase activity is coordinated with cargo recruitment to ensure that only cargo-loaded vesicles are produced (Goldberg, 2000; Luo et al, 2009). <br>Mammalian cells have 3 ARFGAPs that appear to be involved in COPI-mediated traffic, ARFGAP1,2 and 3 (Frigerio et al, 2007; Liu et al, 2001; Kahn et al, 2008). ARFGAP1 has a ALPS domain that recognizes membrane curvature and that is required for the GTPase stimulating activity of the protein, suggesting a mechanism for coordinating ARF1-mediated GTP hydrolysis with vesicle formation (Bigay et al, 2003; Mesmin et al, 2007). ARFGAP 2 and 3 do not contain this motif, and their activity is dependent upon interaction with coatomer (Weimar et al 2008; Kliouchnikov et al, 2009; Luo et al, 2009).  <br>Finally, there is evidence that components of the ankyin/spectrin skeleton may be incorporated in the nascent COPI vesicle, acting as a bridge between cargo proteins and the dynein-dynactin complex required for their transport to the Golgi (Devarajan et al, 1997; Godi et al, 1998; Holleran et al, 1996; Holleran et al, 2001).",
+            "compartmentNames": [
+              "endoplasmic reticulum-Golgi intermediate compartment membrane"
+            ],
+            "compartmentAccession": [
+              "0033116"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "374723",
+            "stId": "R-HSA-374723",
+            "id": "R-HSA-374723",
+            "name": "Nociceptin receptor binds to nociceptin",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The orphan nociceptin (ORL1) receptor (Mollereau C et al, 1994) is most closely related to <span class=\"highlighting\" >opioid</span> receptors on structural (sequence) and functional grounds but is not a typical <span class=\"highlighting\" >opioid</span> receptor. It may play a role in instinctive behaviours and emotions. Its natural ligand is nociceptin (orphanin FQ) (Mollereau C et al, 1996), a 17 amino acid neuropeptide which acts as a potent anti-analgesic. Both receptor and ligand are widely expressed in the CNS.",
+            "compartmentNames": [
+              "extracellular region",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005576",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "170671",
+            "stId": "R-HSA-170671",
+            "id": "R-HSA-170671",
+            "name": "G alpha-olf:GTP binds to Gi alpha1:GTP:adenylate cyclase complex",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The chronic activation of mu-<span class=\"highlighting\" >opioid</span> receptors, which, when coupled to pertussis toxin-sensitive Galpha-i/o proteins, inhibit adenylyl cyclase (AC).",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9021951",
+            "stId": "R-HSA-9021951",
+            "id": "R-HSA-9021951",
+            "name": "OPRK1 gene expression is stimulated by MECP2",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Based on studies in mice, MECP2 stimulates transcription of the OPRK1 gene, encoding G-coupled kappa-type <span class=\"highlighting\" >opioid</span> receptor (Chahrour et al. 2008).",
+            "compartmentNames": [
+              "nucleoplasm",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005654",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9021954",
+            "stId": "R-HSA-9021954",
+            "id": "R-HSA-9021954",
+            "name": "MECP2 binds OPRK1 gene promoter",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Based on studies in mice, MECP2 binds the promoter region of the OPRK1 gene, encoding G-protein coupled kappa-type <span class=\"highlighting\" >opioid</span> receptor (Chahrour et al. 2008).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "749446",
+            "stId": "R-HSA-749446",
+            "id": "R-HSA-749446",
+            "name": "Liganded Gz-activating GPCRs bind inactive heterotrimeric G-protein Gz",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Gz is predominantly expressed in the nervous system and platelets. Gz interacts with receptors for many neurotransmitters and neuropeptides, including the adenosine A1, alpha2-adrenergic, dopamine D2, 5-HT1A, muscarinic M2, substance P, and all types of <span class=\"highlighting\" >opioid</span> receptors. In addition, Gz is capable of transducing signals from receptors such as the C5a and formyl peptide receptors. All these receptors can also signal via Gi. (Ho & Wong 2001).",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9017954",
+            "stId": "R-HSA-9017954",
+            "id": "R-HSA-9017954",
+            "name": "MECP2:SIN3A complex binds OPRM1 gene promoter",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Based on studies in mice, MECP2 binds to the promoter of the OPRM1 gene, encoding Mu-type <span class=\"highlighting\" >opioid</span> receptor (Hwang et al. 2008, Hwang et al. 2010, Vucetic et al. 2011, Samaco et al. 2012). MECP2 binds to the OPRM1 promoter together with the SIN3A co-repressor complex, and MECP2 binding correlates with hypermethylation of the promoter region of OPRM1 (Hwang et al. 2009, Hwang et al. 2010).",
+            "compartmentNames": [
+              "nucleoplasm"
+            ],
+            "compartmentAccession": [
+              "0005654"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9679816",
+            "stId": "R-HSA-9679816",
+            "id": "R-HSA-9679816",
+            "name": "SIGMAR1 binds dextromethorphan",
+            "type": "Reaction",
+            "exactType": "binding",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "The antitussive drug dextromethorphan can elicit antidepressant-like actions at least in part through binding and stimulating the sigma non-<span class=\"highlighting\" >opioid</span> intracellular receptor 1 (SIGMAR1) (Lauterbach 2012, Fishback et al. 2010). Its endogenous ligand may be progesterone (Ganapathy et al. 1999). Small anecdotal studies suggest that ligands that target SIGMAR1 may be useful in treating central hypoventilation syndromes (Loiseau et al. 2018), suggesting a possible role for such drugs in treatment of COVID-19 symptoms.",
+            "compartmentNames": [
+              "cytosol",
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005829",
+              "0005576"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "9017921",
+            "stId": "R-HSA-9017921",
+            "id": "R-HSA-9017921",
+            "name": "OPRM1 gene expression is repressed by MECP2",
+            "type": "Reaction",
+            "exactType": "omitted",
+            "species": [
+              "Homo sapiens"
+            ],
+            "summation": "Based on studies in mice, association of MECP2 with the hypermethylated OPRM1 gene promoter, encoding Mu-type <span class=\"highlighting\" >opioid</span> receptor (MOR), correlates with transcriptional repression of OPRM1 in the cerebellum. MECP2-mediated transcriptional repression of OPRM1 may be relieved by interaction of MECP2 with SMARCA4 (BRG1), a component of the chromatin remodeling SWI/SNF complex (Hwang et al. 2009). MECP2-mediated repression of OPRM1 involves the SIN3A co-repressor complex (Hwang et al. 2010). In the mouse model of MECP2 duplication syndrome, OPRM1 transcription in the amygdala and hippocampus is increased compared to wild-type mice (Samaco et al. 2012).",
+            "compartmentNames": [
+              "nucleoplasm",
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005654",
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Reaction",
+        "entriesCount": 17,
+        "rowCount": 17
+      },
+      {
+        "entries": [
+          {
+            "dbId": "374302",
+            "stId": "R-HSA-374302",
+            "id": "R-HSA-374302",
+            "name": "<span class=\"highlighting\" >Opioid</span> receptor:opioid ligand",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "112039",
+            "stId": "R-HSA-112039",
+            "id": "R-HSA-112039",
+            "name": "Opioid:MOR",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "167436",
+            "stId": "R-HSA-167436",
+            "id": "R-HSA-167436",
+            "name": "Opioid:MOR:G-protein complex",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "167403",
+            "stId": "R-HSA-167403",
+            "id": "R-HSA-167403",
+            "name": "Opioid:MOR:G protein-GDP complex",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          },
+          {
+            "dbId": "167426",
+            "stId": "R-HSA-167426",
+            "id": "R-HSA-167426",
+            "name": "Opioid:MOR:G protein-GTP complex",
+            "type": "Complex",
+            "exactType": "Complex",
+            "species": [
+              "Homo sapiens"
+            ],
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": false,
+            "disease": false
+          }
+        ],
+        "typeName": "Complex",
+        "entriesCount": 5,
+        "rowCount": 5
+      },
+      {
+        "entries": [
+          {
+            "dbId": "P35372-10",
+            "stId": "P35372-10",
+            "id": "P35372-10",
+            "name": "OPRM1",
+            "type": "Interactor",
+            "exactType": "Interactor",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceIdentifier": "P35372-10",
+            "databaseName": "UniProt",
+            "referenceURL": "https://www.uniprot.org/uniprotkb/P35372-10/entry"
+          },
+          {
+            "dbId": "Q99720-4",
+            "stId": "Q99720-4",
+            "id": "Q99720-4",
+            "name": "SIGMAR1",
+            "type": "Interactor",
+            "exactType": "Interactor",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceIdentifier": "Q99720-4",
+            "databaseName": "UniProt",
+            "referenceURL": "https://www.uniprot.org/uniprotkb/Q99720-4/entry"
+          }
+        ],
+        "typeName": "Interactor",
+        "entriesCount": 2,
+        "rowCount": 2
+      },
+      {
+        "entries": [
+          {
+            "dbId": "60951",
+            "stId": "R-HSA-60951",
+            "id": "R-HSA-60951",
+            "name": "OPRM1",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "OPRM1",
+            "referenceIdentifier": "P35372",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P35372",
+            "disease": false
+          },
+          {
+            "dbId": "374286",
+            "stId": "R-HSA-374286",
+            "id": "R-HSA-374286",
+            "name": "OPRK1",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "OPRK1",
+            "referenceIdentifier": "P41145",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P41145",
+            "disease": false
+          },
+          {
+            "dbId": "374265",
+            "stId": "R-HSA-374265",
+            "id": "R-HSA-374265",
+            "name": "OPRD1",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "OPRD1",
+            "referenceIdentifier": "P41143",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/P41143",
+            "disease": false
+          },
+          {
+            "dbId": "9679757",
+            "stId": "R-HSA-9679757",
+            "id": "R-HSA-9679757",
+            "name": "SIGMAR1",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "SIGMAR1",
+            "referenceIdentifier": "Q99720",
+            "compartmentNames": [
+              "cytosol"
+            ],
+            "compartmentAccession": [
+              "0005829"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q99720",
+            "disease": false
+          },
+          {
+            "dbId": "8940828",
+            "stId": "R-HSA-8940828",
+            "id": "R-HSA-8940828",
+            "name": "GPI-OPCML",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "OPCML",
+            "referenceIdentifier": "Q14982",
+            "compartmentNames": [
+              "plasma membrane"
+            ],
+            "compartmentAccession": [
+              "0005886"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q14982",
+            "disease": false
+          },
+          {
+            "dbId": "8941075",
+            "stId": "R-HSA-8941075",
+            "id": "R-HSA-8941075",
+            "name": "cleaved GPI-OPCML",
+            "type": "Protein",
+            "exactType": "ReferenceGeneProduct",
+            "species": [
+              "Homo sapiens"
+            ],
+            "referenceName": "OPCML",
+            "referenceIdentifier": "Q14982",
+            "compartmentNames": [
+              "extracellular region"
+            ],
+            "compartmentAccession": [
+              "0005576"
+            ],
+            "isDisease": false,
+            "hasReferenceEntity": true,
+            "databaseName": "UniProt",
+            "referenceURL": "http://purl.uniprot.org/uniprot/Q14982",
+            "disease": false
+          }
+        ],
+        "typeName": "Protein",
+        "entriesCount": 6,
+        "rowCount": 6
+      }
+    ],
+    "rowCount": 40,
+    "numberOfGroups": 6,
+    "numberOfMatches": 40
+  }
+}

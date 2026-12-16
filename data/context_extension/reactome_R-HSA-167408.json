@@ -1,0 +1,315 @@
+{
+  "retrieved_utc": "2026-11-15T10:01:33.407228+00:00",
+  "url": "https://reactome.org/ContentService/data/query/R-HSA-167408",
+  "status": 200,
+  "body": {
+    "dbId": 167408,
+    "displayName": "The high affinity receptor complex binds to G-protein",
+    "stId": "R-HSA-167408",
+    "stIdVersion": "R-HSA-167408.2",
+    "isInDisease": false,
+    "isInferred": false,
+    "maxDepth": 1,
+    "name": [
+      "The high affinity receptor complex binds to G-protein"
+    ],
+    "releaseDate": "2008-12-17",
+    "speciesName": "Homo sapiens",
+    "compartment": [
+      {
+        "dbId": 876,
+        "displayName": "plasma membrane",
+        "accession": "0005886",
+        "databaseName": "GO",
+        "definition": "\"The membrane surrounding a cell that separates the cell from its external environment. It consists of a phospholipid bilayer and associated proteins.\" [ISBN:0716731363]",
+        "name": "plasma membrane",
+        "url": "https://www.ebi.ac.uk/QuickGO/term/GO:0005886",
+        "className": "Compartment",
+        "schemaClass": "Compartment"
+      }
+    ],
+    "precedingEvent": [
+      {
+        "dbId": 112042,
+        "displayName": "Opioid binds MOR",
+        "stId": "R-HSA-112042",
+        "stIdVersion": "R-HSA-112042.2",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "Opioid binds MOR"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          167408
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 167433,
+        "displayName": "G-protein beta-gamma subunits rebind the alpha-GDP subunit",
+        "stId": "R-HSA-167433",
+        "stIdVersion": "R-HSA-167433.4",
+        "isInDisease": false,
+        "isInferred": false,
+        "maxDepth": 1,
+        "name": [
+          "G-protein beta-gamma subunits rebind the alpha-GDP subunit"
+        ],
+        "releaseDate": "2008-12-17",
+        "speciesName": "Homo sapiens",
+        "followingEvent": [
+          167408
+        ],
+        "category": "binding",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "literatureReference": [
+      {
+        "dbId": 374834,
+        "displayName": "Nonselective coupling of the human mu-opioid receptor to multiple inhibitory G-protein isoforms",
+        "title": "Nonselective coupling of the human mu-opioid receptor to multiple inhibitory G-protein isoforms",
+        "journal": "Eur J Biochem",
+        "pages": "517-23",
+        "pubMedIdentifier": 10215864,
+        "volume": 261,
+        "year": 1999,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/10215864",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 374819,
+        "displayName": "Mu and Delta opioid receptors activate the same G proteins in human neuroblastoma SH-SY5Y cells",
+        "title": "Mu and Delta opioid receptors activate the same G proteins in human neuroblastoma SH-SY5Y cells",
+        "journal": "Br J Pharmacol",
+        "pages": "217-25",
+        "pubMedIdentifier": 11786497,
+        "volume": 135,
+        "year": 2002,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/11786497",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 374827,
+        "displayName": "Differential activation of G-proteins by mu-opioid receptor agonists",
+        "title": "Differential activation of G-proteins by mu-opioid receptor agonists",
+        "journal": "Br J Pharmacol",
+        "pages": "671-80",
+        "pubMedIdentifier": 16415903,
+        "volume": 147,
+        "year": 2006,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/16415903",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      },
+      {
+        "dbId": 375534,
+        "displayName": "Specific G protein activation and mu-opioid receptor internalization caused by morphine, DAMGO and endomorphin I",
+        "title": "Specific G protein activation and mu-opioid receptor internalization caused by morphine, DAMGO and endomorphin I",
+        "journal": "Eur J Pharmacol",
+        "pages": "123-6",
+        "pubMedIdentifier": 9544801,
+        "volume": 342,
+        "year": 1998,
+        "url": "http://www.ncbi.nlm.nih.gov/pubmed/9544801",
+        "className": "LiteratureReference",
+        "schemaClass": "LiteratureReference"
+      }
+    ],
+    "orthologousEvent": [
+      {
+        "dbId": 10782123,
+        "displayName": "The high affinity receptor complex binds to G-protein",
+        "stId": "R-GGA-167408",
+        "stIdVersion": "R-GGA-167408.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "The high affinity receptor complex binds to G-protein"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Gallus gallus",
+        "inferredFrom": [
+          167408
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10382612,
+        "displayName": "The high affinity receptor complex binds to G-protein",
+        "stId": "R-BTA-167408",
+        "stIdVersion": "R-BTA-167408.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "The high affinity receptor complex binds to G-protein"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Bos taurus",
+        "inferredFrom": [
+          167408
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10274875,
+        "displayName": "The high affinity receptor complex binds to G-protein",
+        "stId": "R-CFA-167408",
+        "stIdVersion": "R-CFA-167408.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "The high affinity receptor complex binds to G-protein"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Canis familiaris",
+        "inferredFrom": [
+          167408
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      },
+      {
+        "dbId": 10015089,
+        "displayName": "The high affinity receptor complex binds to G-protein",
+        "stId": "R-MMU-167408",
+        "stIdVersion": "R-MMU-167408.1",
+        "isInDisease": false,
+        "isInferred": true,
+        "maxDepth": 1,
+        "name": [
+          "The high affinity receptor complex binds to G-protein"
+        ],
+        "releaseDate": "2026-09-16",
+        "speciesName": "Mus musculus",
+        "inferredFrom": [
+          167408
+        ],
+        "category": "transition",
+        "className": "Reaction",
+        "schemaClass": "Reaction"
+      }
+    ],
+    "species": [
+      {
+        "dbId": 48887,
+        "displayName": "Homo sapiens",
+        "name": [
+          "Homo sapiens",
+          "H. sapiens",
+          "Hs",
+          "human",
+          "man"
+        ],
+        "taxId": "9606",
+        "abbreviation": "HSA",
+        "className": "Species",
+        "schemaClass": "Species"
+      }
+    ],
+    "summation": [
+      {
+        "dbId": 167430,
+        "displayName": "The high affinity complex beta-endorphin:mu opioid receptor ...",
+        "text": "The high affinity complex beta-endorphin:mu opioid receptor binds to the heterotrimeric G-protein. This binding stabilises a conformation of the G-protein alpha i subunit presenting a low affinity for GDP, but a high affinity for GTP",
+        "className": "Summation",
+        "schemaClass": "Summation"
+      }
+    ],
+    "reviewStatus": {
+      "dbId": 9821382,
+      "displayName": "five stars",
+      "definition": "externally reviewed",
+      "name": [
+        "five stars"
+      ],
+      "className": "ReviewStatus",
+      "schemaClass": "ReviewStatus"
+    },
+    "category": "transition",
+    "catalystActivity": [
+      {
+        "dbId": 111868,
+        "displayName": "G protein-coupled receptor activity of Opioid:MOR [plasma membrane]",
+        "catalyzedEvent": [
+          167408
+        ],
+        "className": "CatalystActivity",
+        "schemaClass": "CatalystActivity"
+      }
+    ],
+    "input": [
+      {
+        "dbId": 112039,
+        "displayName": "Opioid:MOR [plasma membrane]",
+        "stId": "R-HSA-112039",
+        "stIdVersion": "R-HSA-112039.1",
+        "maxDepth": 3,
+        "name": [
+          "Opioid:MOR"
+        ],
+        "speciesName": "Homo sapiens",
+        "consumedByEvent": [
+          167408
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      },
+      {
+        "dbId": 167418,
+        "displayName": "G protein-GDP complex [plasma membrane]",
+        "stId": "R-HSA-167418",
+        "stIdVersion": "R-HSA-167418.2",
+        "maxDepth": 4,
+        "name": [
+          "G protein-GDP complex"
+        ],
+        "speciesName": "Homo sapiens",
+        "consumedByEvent": [
+          167408
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      }
+    ],
+    "output": [
+      {
+        "dbId": 167403,
+        "displayName": "Opioid:MOR:G protein-GDP complex [plasma membrane]",
+        "stId": "R-HSA-167403",
+        "stIdVersion": "R-HSA-167403.1",
+        "maxDepth": 5,
+        "name": [
+          "Opioid:MOR:G protein-GDP complex"
+        ],
+        "speciesName": "Homo sapiens",
+        "producedByEvent": [
+          167408
+        ],
+        "inDisease": false,
+        "schemaClass": "Complex",
+        "className": "Complex"
+      }
+    ],
+    "className": "Reaction",
+    "schemaClass": "Reaction"
+  }
+}
