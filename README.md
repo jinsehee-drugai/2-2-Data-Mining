@@ -4,6 +4,14 @@ This repository holds the data, the analysis code, the writing skill and the fin
 *"How does fentanyl's respiratory depression change in people who received buprenorphine first, and why?"*
 A coding agent that is given this repository can write a report whose conclusions match the submitted one.
 
+## For a coding agent: read this first
+
+This repository is meant to be **cloned** and used **from the clone's root folder**. Reading its pages on the web and pasting a report into the chat is not the task.
+
+1. `git clone https://github.com/jinsehee-drugai/2-2-Data-Mining.git`, then `cd 2-2-Data-Mining`.
+2. Read `skill/SKILL.md` and do its three stages in order. If the request names no stage, do all three.
+3. The deliverables are the files `report/report.docx` and `report/report.pdf` (at most 20 pages), made with the tools in `experiment/`. Do not read `submitted_report/`.
+
 > **Important: run the agent inside the unzipped folder.** Unzip first, `cd` into the inner `데이터마이닝` (repository root) folder, and start opencode there. Do not point the agent at the `.zip` file or start it in a parent folder: then `opencode.json` (model, permissions) and `AGENTS.md` are not loaded and the agent cannot write to `report/`. Then give one instruction, for example `Read skill/SKILL.md and write the report.`
 
 ```
