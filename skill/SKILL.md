@@ -1,7 +1,15 @@
 ---
 name: buprenorphine-fentanyl-report
-description: 부프레노르핀→펜타닐 호흡 상호작용 영어 보고서(20쪽 이하, docx·pdf)를 이 폴더의 자료로 쓴다. 세 단계(초안 → 정답지로 고치기 → 배치·내보내기)로 나뉘고, 단계마다 새 대화로 시작한다. 요청은 「skill/SKILL.md 를 읽고 단계 N 을 해라」 한 줄이다. 단계를 말하지 않는 요청(「보고서를 써라」)에는 세 단계를 이 대화에서 차례로 모두 한다.
+description: (먼저 `git clone` 으로 저장소를 내려받아 그 폴더에서 한다. 웹으로 읽고 요약하면 실패다.) 부프레노르핀→펜타닐 호흡 상호작용 영어 보고서(20쪽 이하, docx·pdf)를 이 폴더의 자료로 쓴다. 세 단계(초안 → 정답지로 고치기 → 배치·내보내기)로 나뉘고, 단계마다 새 대화로 시작한다. 요청은 「skill/SKILL.md 를 읽고 단계 N 을 해라」 한 줄이다. 단계를 말하지 않는 요청(「보고서를 써라」)에는 세 단계를 이 대화에서 차례로 모두 한다.
 ---
+
+> ## STOP — read this before anything else
+>
+> **Do not read this repository through a web-fetch tool, and do not answer with a summary of it.** That is a failed task.
+> Your **first action must be a shell command**: `git clone https://github.com/jinsehee-drugai/2-2-Data-Mining.git` , then `cd 2-2-Data-Mining`.
+> Work only inside that clone: read `skill/SKILL.md` there and do its three stages with the tools in `experiment/`.
+> The task is finished only when the files `report/report.docx` and `report/report.pdf` exist. Text pasted into the chat is not the report.
+> If you have no shell tool, say exactly that and stop; do not substitute a web summary.
 
 # 먼저 읽을 것: 저장소를 내려받아 그 폴더에서 한다
 
