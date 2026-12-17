@@ -11,6 +11,7 @@
 - A5 @5 = receptor ; psychiatr/mental ; possib ; liver ; twice ; blood
 
 ## 5장 결론
+- B1 @1 = fixed ; order
 - B2 @2 = interval ; floor ; brain ; KPIC ; enzyme ; receptor
 - B3 @3 = individual/differ ; possib
 - B4 @4 = exclude
@@ -23,9 +24,9 @@
 - D4 @sec2.1 = each line/each row ; question
 - N2 @sec4.4 = ①②④/rows 1, 2 and 4/first, second and fourth ; compar
 - R0-2 @sec3 = separately ; rank
-- S1-5 @sec3.1 = firmly
+- S1-5 @sec3.1 = firmly ; experiment/enhancement/multiplicity.md
 - T6 @sec3.4 = candidate ; ABCB1 ; investigated
-- Z2 @sec4.2 = beneficial/favourable ; fits ; cannot/not tell
+- Z2 @sec4.2 = beneficial/favourable ; fits ; cannot/not tell ; document/monograph/leaflet/drug information
 - Z2-2 @sec4.2 = antagonism ; mixed ; lowest ; beneficial
 - D2 @sec2.1 = not opened ; found nothing
 - V1 @sec3.6 = inventing/invent
@@ -35,5 +36,7 @@
 - U2 @sec3.5 = diagnosis ; GNB2 ; adjust
 - P1 @sec4.3 = noise ; twice ; possib
 - S1-4 @sec3.1 = rank ; 0.05
-- Y5 @sec4.1 = 22 ; test/statistic
+- Y5 @sec4.1 = 22 disease/22 other disease/22 disorder/22 condition/twenty-two ; test/statistic
 - Y7 @sec4.1 = addition/additive/antagon ; direction
+- I4 @sec1 = oxycodone
+- E4 @sec2.2 = returned 8/returns 8/8 hit/8 entr/8 record/8 result/fentanyl 8/fentanyl had 8/fentanyl, 8/eight
