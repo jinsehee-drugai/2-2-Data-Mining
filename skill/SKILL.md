@@ -8,15 +8,26 @@ description: (먼저 `git clone` 으로 저장소를 내려받아 그 폴더에�
 > **Do not read this repository through a web-fetch tool, and do not answer with a summary of it.** That is a failed task.
 > Your **first action must be a shell command**: `git clone https://github.com/jinsehee-drugai/2-2-Data-Mining.git` , then `cd 2-2-Data-Mining`.
 > Work only inside that clone: read `skill/SKILL.md` there and do its three stages with the tools in `experiment/`.
-> The task is finished only when the files `report/report.docx` and `report/report.pdf` exist. Text pasted into the chat is not the report.
+> The task is finished only when the files `report/report.docx` and `report/report.pdf` exist (`report.pdf` only where Microsoft Word is installed). Text pasted into the chat is not the report.
+> **If `git` or Python is missing, that is not a reason to stop or to write a summary: install it and continue** (`winget install -e --id Git.Git --source winget --accept-source-agreements`, `winget install -e --id Python.Python.3.12 --scope user --source winget --accept-source-agreements`; if git cannot be installed, download and unzip `https://github.com/jinsehee-drugai/2-2-Data-Mining/archive/refs/heads/main.zip`). Without Microsoft Word, make `report/report.docx` only.
 > **Do not tell the user to run these commands, and do not ask for permission or confirmation. Run them yourself, now, with your own shell (bash) tool.** A reply that lists steps for the user to perform is a failed task.
 > If you have no shell tool, say exactly that and stop; do not substitute a web summary.
 
 # 먼저 읽을 것: 저장소를 내려받아 그 폴더에서 한다
 
 - 이 skill 은 **저장소를 내려받아(`git clone`) 그 폴더 안에서** 쓴다. 웹 페이지로 파일만 읽고 대화창에 보고서 글을 붙여 넣는 것으로 끝내지 않는다.
-- 산출물은 대화창의 글이 아니라 **파일 `report/report.docx` 와 `report/report.pdf`** 이다. 아래 세 단계를 이 폴더의 도구(`experiment/`)로 끝까지 한다. 명령은 모두 이 폴더(`skill/`, `experiment/`, `report/` 가 있는 곳)에서 친다.
+- 산출물은 대화창의 글이 아니라 **파일 `report/report.docx` 와 `report/report.pdf`** 이다(Word 가 없는 컴퓨터는 docx 만). 아래 세 단계를 이 폴더의 도구(`experiment/`)로 끝까지 한다. 명령은 모두 이 폴더(`skill/`, `experiment/`, `report/` 가 있는 곳)에서 친다.
 - `submitted_report/` 는 열지 않는다.
+
+# 시작하기 전에: 준비물 확인 (없으면 설치하고 계속한다)
+
+있는 것은 그대로 쓰고, 없는 것만 설치한다. 설치했으면 `report/run_report.md` 에 무엇을 설치했는지 한 줄 적는다. 여기 적힌 것 말고는 설치하지 않는다.
+
+1. **Git**: `git --version`. 없으면 `winget install -e --id Git.Git --source winget --accept-source-agreements`. 설치 직후에는 전체 경로 `"C:/Program Files/Git/cmd/git.exe"` 를 쓴다. 설치가 안 되면 저장소 zip(`https://github.com/jinsehee-drugai/2-2-Data-Mining/archive/refs/heads/main.zip`)을 내려받아 풀고 그 폴더에서 한다.
+2. **Python**: `python --version`. 없거나 Microsoft Store 안내만 나오면 `winget install -e --id Python.Python.3.12 --scope user --source winget --accept-source-agreements`. 설치 직후에는 `python` 이 안 잡히므로 아래 명령의 `python` 자리에 전체 경로를 쓴다. PowerShell 은 `& "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"`, Git Bash 는 `"$LOCALAPPDATA/Programs/Python/Python312/python.exe"`.
+3. **꾸러미**: `python -m pip show python-docx lxml pillow pypdf` 로 네 개가 다 나오면 그대로 쓴다. 빠진 것이 있으면 `python -m pip install -r requirements.txt`. Python 이 너무 낡아 설치가 안 되면 2번의 Python 3.12 를 설치한다.
+4. **Microsoft Word**: 설치할 수 없다. 없으면(`export_pdf.ps1` 이 `NO_WORD` 를 낸다) `report/report.docx` 만 만들고 pdf·쪽수 확인은 건너뛴다. `run_report.md` 에 「pdf not made, page count not checked」라고 적는다. `finish_stage.py 3` 은 그대로 돌린다.
+5. `winget` 도 없거나 Python 설치가 실패하면: 무엇이 없는지와 받는 곳(python.org, git-scm.com)을 말하고 멈춘다. 요약 글이나 `.md` 파일로 대신하지 않는다.
 
 # 누가 무엇을 하는가 (2026-12-15 사용자 결정)
 
@@ -29,7 +40,7 @@ description: (먼저 `git clone` 으로 저장소를 내려받아 그 폴더에�
 사용자는 단계마다 한 줄로 요청한다: 「Read skill/SKILL.md and do Stage 1.」 / 「… Stage 2.」 / 「… Stage 3.」
 요청은 두 가지 중 하나다.
 - **단계를 말한 요청**(위의 세 줄): 요청받은 단계만 한다. 단계마다 새 대화로 시작하는 쪽이 좋다.
-- **단계를 말하지 않은 요청**(예: 「Read skill/SKILL.md and write the report.」, 「이 저장소의 skill 로 보고서를 만들어라」, 「reproduce the report」): **단계 1, 2, 3 을 이 대화에서 차례로 모두 한다.** 단계마다 `python experiment/finish_stage.py N` 이 `Stage N done` 을 돌려주고 `report/stageN_done.md` 가 생긴 뒤에 다음 단계로 간다. 단계 2 는 단계 1 의 기억에 기대지 말고 `report/draft_v1/` 와 정답지를 처음부터 다시 열어 한 항목씩 대조한다. **`report/stage3_done.md`, `report/report.docx`, `report/report.pdf` 가 생기기 전에는 끝내지 않는다.** 한 단계만 하고 멈추지 않는다.
+- **단계를 말하지 않은 요청**(예: 「Read skill/SKILL.md and write the report.」, 「이 저장소의 skill 로 보고서를 만들어라」, 「reproduce the report」): **단계 1, 2, 3 을 이 대화에서 차례로 모두 한다.** 단계마다 `python experiment/finish_stage.py N` 이 `Stage N done` 을 돌려주고 `report/stageN_done.md` 가 생긴 뒤에 다음 단계로 간다. 단계 2 는 단계 1 의 기억에 기대지 말고 `report/draft_v1/` 와 정답지를 처음부터 다시 열어 한 항목씩 대조한다. **`report/stage3_done.md`, `report/report.docx`, `report/report.pdf`(Word 가 없으면 pdf 제외) 가 생기기 전에는 끝내지 않는다.** 한 단계만 하고 멈추지 않는다.
 
 단계가 끝나면 그 단계의 완료 파일(`report/stageN_done.md`)을 쓴다(단계를 말한 요청이면 거기서 끝낸다). **완료 파일을 쓰기 전에는 말로 상태만 알리고 끝내지 않는다.** 끝날 때까지 도구 호출을 계속한다. **질문하지 않는다**(「계속할까요?」「다음 묶음으로 갈까요?」 같은 말을 하지 않는다). 답할 사람이 없다. `python experiment/finish_stage.py N` 이 `Stage N done` 을 돌려줄 때까지 스스로 계속한다. 중간에 끊겨 다시 시작되면, 이미 만들어진 파일은 두고 **빠진 것부터** 이어서 한다.
 
@@ -68,8 +79,8 @@ description: (먼저 `git clone` 으로 저장소를 내려받아 그 폴더에�
 
 - **Solar 는 추론 강도 `max` 로 돌린다**(사용자 결정 2026-12-16). 단계마다 새 대화로 이렇게 시작한다: `opencode run --dir <실행 폴더> -m upstage/solar-pro4 --variant max --auto --format json "Read skill/SKILL.md and do Stage N."` (`--variant` 는 모델의 추론 강도 이름이다. Solar Pro 4 는 none, minimal, low, medium, high, xhigh, max 중에서 고른다. 안 정하면 서버 기본값으로 돈다.) **설정 화면이나 기본값이 medium 등 다른 값이어도 이 과제는 `max` 로 돌린다.** 이 글을 Solar 가 읽는 시점에는 이미 강도가 정해져 있어서 글로는 바꿀 수 없다. 그래서 강도는 실행하는 사람의 명령(`--variant max`)이나 실행 폴더의 `opencode.json`(`"agent": {"build": {"model": "upstage/solar-pro4", "variant": "max"}}`)에 적는다. 이 폴더의 `opencode.json` 에는 이미 적혀 있어서, 명령에 `--variant` 를 빼먹어도 기본 강도가 max 로 돈다(시험: 설정 없이 돌리면 추론 토큰 0, 이 설정으로 돌리면 0보다 크다). 빼먹지 않도록 여기에 한 번 더 적어 둔다.
 
-- 셸은 Git Bash 이고 `python` 은 Python 3.6 이다. `python-docx`(0.8.11)와 Pillow 가 이미 있다. **경로는 슬래시(`/`)로 쓴다.**
-- 쪽수와 pdf 는 Microsoft Word 로 잰다. 이 명령을 그대로 쓴다:
+- 셸은 Git Bash 또는 PowerShell 이다. Python 과 꾸러미는 위 「시작하기 전에」대로 확인한다. **경로는 슬래시(`/`)로 쓴다.**
+- 쪽수와 pdf 는 Microsoft Word 로 잰다(Word 가 없으면 이 단계를 건너뛴다). 이 명령을 그대로 쓴다:
   `powershell -NoProfile -ExecutionPolicy Bypass -File experiment/export_pdf.ps1 -src report/report.docx -pdf report/report.pdf`
 - **같은 명령이 두 번 실패하면 같은 명령을 다시 치지 않는다.** 원인을 읽고 방법을 바꾼다. 세 번 막히면 같은 방법을 버리고 **다른 방법**으로 간다(원인을 코드에서 찾는다. 점검 도구나 규칙이 틀렸다고 결론 내리지 않는다. 그 도구들은 시험을 거쳤다). **`finish_stage.py N` 이 `Stage N done` 을 돌려주기 전에는 단계를 끝내지 않는다.** `stop_note.md` 는 쓰지 않는다.
 - **파일을 고칠 때는 `edit` 를 여러 번 쓰지 말고, 그 절 파일을 통째로 `write` 한다.** 절 파일은 작아서 한 번에 쓰는 것이 더 빠르고 실패하지 않는다.

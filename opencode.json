@@ -36,6 +36,17 @@
       "cp -r report/draft_v1 report/draft_v2": "allow",
       "cp -r report/draft_v2 report/draft_v3": "allow",
       "echo *": "allow",
+      "git --version": "allow",
+      "python --version": "allow",
+      "winget --version": "allow",
+      "winget install -e --id Git.Git *": "allow",
+      "winget install -e --id Python.Python.3.12 *": "allow",
+      "python -m pip show *": "allow",
+      "python -m pip install -r requirements.txt": "allow",
+      "*Python312*python.exe* -m pip show *": "allow",
+      "*Python312*python.exe* -m pip install -r requirements.txt": "allow",
+      "*Python312*python.exe* experiment/*": "allow",
+      "*Python312*python.exe* report/*": "allow",
       "*>*": "deny"
     }
   },

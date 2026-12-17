@@ -8,7 +8,10 @@
 param([Parameter(Mandatory=$true)][string]$src, [Parameter(Mandatory=$true)][string]$pdf)
 $src = (Resolve-Path $src).Path
 $pdfFull = [System.IO.Path]::GetFullPath((Join-Path (Get-Location).Path $pdf))
-$w = New-Object -ComObject Word.Application
+try { $w = New-Object -ComObject Word.Application } catch {
+  "NO_WORD: Microsoft Word is not installed. Do not look for another way to make the pdf: keep report/report.docx, write in run_report.md that the pdf was not made and the page count was not checked, then run finish_stage.py 3."
+  exit 3
+}
 $w.Visible = $false
 try {
   try { $d = $w.Documents.Open($src, $false, $true) } catch {

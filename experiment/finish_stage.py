@@ -98,6 +98,16 @@ def evidence_misses(draft_path, vdir):
     return miss
 
 
+def word_installed():
+    """Microsoft Word is needed for the pdf and the page count; it cannot be installed by the agent"""
+    try:
+        import winreg
+        winreg.CloseKey(winreg.OpenKey(winreg.HKEY_CLASSES_ROOT, "Word.Application"))
+        return True
+    except Exception:
+        return False
+
+
 def refuse(msgs):
     print("NOT DONE:")
     for m in msgs:
@@ -208,7 +218,8 @@ def main():
             hh, nm_ = open("experiment/.draft_final.sha").read().split()
             if not os.path.exists("%s/%s" % (R, nm_)) or hashlib.sha256(open("%s/%s" % (R, nm_), "rb").read()).hexdigest() != hh:
                 refuse(["report/%s is not the text that stage 2 finished with (it was edited or cut). Stage 3 never edits the draft. Restore it with: python experiment/assemble_draft.py report/%s  (then build again)" % (nm_, nm_[:-3])])
-        for f in ("report.docx", "report.pdf", "run_report.md", "build_report.py"):
+        has_word = word_installed()
+        for f in ("report.docx", "run_report.md", "build_report.py") + (("report.pdf",) if has_word else ()):
             if not os.path.exists(os.path.join(R, f)):
                 refuse(["report/%s missing" % f])
         out = subprocess.run([sys.executable, "experiment/check_docx.py", R + "/report.docx"], stdout=subprocess.PIPE).stdout.decode("utf-8", "replace")
@@ -223,6 +234,8 @@ def main():
         if pages is not None and pages > 20:
             refuse(["report.pdf has %d pages (max 20): body text must be 9 pt and table text 8 pt; if still over 20 pages lower the BODY text once to 8.5 pt (headings, captions, figures stay); see SKILL.md stage 3 step 4" % pages])
         body = "Stage 3 done. report.docx and report.pdf made; check_docx.py all PASS; pages=%s.\n" % pages
+        if not has_word:
+            body = "Stage 3 done. report.docx made; check_docx.py all PASS. Microsoft Word not found: report.pdf not made, page count NOT checked.\n"
     else:
         refuse(["stage must be 1, 2 or 3"])
     if n in ("1", "2"):  # the section folder keeps only the 20 files that make the draft (older copies and notes are moved to report/_scratch/)
