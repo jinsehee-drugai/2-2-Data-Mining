@@ -87,7 +87,7 @@ No wrong or invented number was found in any run. The reproduction rate is the s
 
 ## Disclosures
 
-- **Model text in the skill.** `skill/answer_key/model_en/model_draft.md` is a complete English report text (about 8,500 words). It was translated from the authors' Korean final version by Claude and checked paragraph by paragraph. The agent reads it and follows its paragraph order, numbers, names and direction; many sentences are carried over unchanged. This is how the skill makes the conclusions reproducible.
+- **Model text in the skill.** `skill/answer_key/model_en/model_draft.md` is a complete English report text (about 8,500 words). It was translated from the authors' Korean final version by Claude and checked paragraph by paragraph. The agent uses it as a reference. It follows the paragraph order, numbers, names and direction of the model text, and its wording is often the same as the model text and sometimes different. The aim is to reproduce the conclusions. This is how the skill makes the conclusions reproducible.
 - **Helper library.** `experiment/docx_blocks.py` (title, headings, body, figure and table captions, equations, page setup, reading the draft) is supplied; the agent's `build_report.py` calls it.
 - **Supplied assets.** Figures, tables, equations, references and numbers are supplied; the agent places them and does not compute or draw them.
 - **Checking tools.** `check_draft.py` does not re-apply style rules to a sentence that is identical to the model text. Structure rules (paragraph count and order, numbers, required words, forbidden claims) always apply.
