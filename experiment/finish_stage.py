@@ -68,6 +68,7 @@ def evidence_misses(draft_path, vdir):
     import re
     raw = open(draft_path, encoding="utf-8").read()
     draft = " ".join(norm(raw).split())
+    draft_q = draft.replace("'", '"')
     lines = []
     for f in sorted(os.listdir(vdir)):
         if f.endswith(".md"):
@@ -83,9 +84,12 @@ def evidence_misses(draft_path, vdir):
                     miss.append("%s: checklist says MISSING: write the missing point into section %s and quote the new sentence" % (k, blk["section"]))
                     ok = True
                     break
-                for q in re.findall(r'"([^"]{20,})"', norm(ln)):
+                nl = norm(ln)
+                # the English quote is also read as the column that starts with | " and ends with " |, because a Korean
+                # note in another column may hold its own double quotes and then pair them wrongly; ' and " are the same here
+                for q in re.findall(r'"([^"]{20,})"', nl) + re.findall(r'\|\s*"(.{20,}?)"\s*(?=\||$)', nl.rstrip()):
                     qq = " ".join(q.split()).strip(" .")
-                    if qq in draft and len(q.split()) >= 5:
+                    if (qq in draft or qq.replace("'", '"') in draft_q) and len(q.split()) >= 5:
                         ok = True
                     else:
                         bad_quotes.append(qq)
