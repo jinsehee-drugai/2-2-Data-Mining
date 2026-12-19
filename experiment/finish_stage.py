@@ -104,6 +104,10 @@ def evidence_misses(draft_path, vdir):
                 miss.append('%s: your quoted sentence is not in the draft (a quote must be copied letter for letter). Nearest real sentence in section %s: "%s"' % (k, blk["section"], near))
             else:
                 miss.append("%s: no checklist line with a quoted sentence (5+ words) copied from section %s of the draft" % (k, blk["section"]))
+    if sum("quoted sentence is not in the draft" in m for m in miss) >= 2:
+        miss.append("HOW TO FIX THE QUOTES: open each refused checklist line and change only its quote column. Put ONE sentence there "
+                    "(not a paragraph), copied exactly from the draft. The nearest real sentence is printed above; you may paste it. "
+                    "Do not write a script that makes the checklists and do not retype sentences from memory: retyped sentences come out slightly different and are refused again.")
     return miss
 
 
