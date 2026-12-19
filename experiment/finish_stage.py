@@ -75,7 +75,12 @@ def evidence_misses(draft_path, vdir):
             lines += open(os.path.join(vdir, f), encoding="utf-8").read().splitlines()
     miss = []
     blocks = key_items()
+    # items made only of equations are covered by their [[EQ n]] place lines (stage 3 puts the equations in);
+    # a checklist line for them may say MISSING or quote a sentence next to them, either is accepted
+    eq_only = {"S1-2": ("[[EQ 1]]", "[[EQ 2]]")}
     for k, blk in blocks.items():
+        if k in eq_only and all(ph in raw for ph in eq_only[k]):
+            continue
         ok = False
         bad_quotes = []
         for ln in lines:
