@@ -20,7 +20,7 @@ This repository is meant to be **cloned** and used **from the clone's root folde
 
 1. `git clone https://github.com/jinsehee-drugai/2-2-Data-Mining.git`, then `cd 2-2-Data-Mining`.
 2. Read `skill/SKILL.md` and do its three stages in order. If the request names no stage, do all three.
-3. The deliverables are the files `report/report.docx` and `report/report.pdf` (at most 20 pages), made with the tools in `experiment/`. Do not read `submitted_report/`.
+3. The deliverables are the files `report/report.docx` and `report/report.pdf` (at most 20 pages), made with the tools in `experiment/`. Do not open `report/final_report.docx` or `report/final_report.pdf` (the already submitted report).
 
 > **Important: run the agent inside the unzipped folder.** Unzip first, `cd` into the inner `데이터마이닝` (repository root) folder, and start opencode there. Do not point the agent at the `.zip` file or start it in a parent folder: then `opencode.json` (model, permissions) and `AGENTS.md` are not loaded and the agent cannot write to `report/`. Then give one instruction, for example `Read skill/SKILL.md and write the report.`
 
@@ -38,8 +38,7 @@ opencode run --variant max --auto "Read skill/SKILL.md and write the report."
 | `data/` | Public database records and paper data with their sources: `source_map/` (35 resources, 13 connections, the evidence behind each), `individual/` (per-person breathing data), `probe_receipts/` (receipts of the database queries), `pharmacogenomics/`, `kpic_mfds/`, `network_scope/`, GEO series GSE174409 (brain expression), study tables. `data/provenance.md` and `data/*/SOURCES.md` give the origin of each file. |
 | `experiment/` | Two groups of code. **Analysis and figure code**: `analyze.py`, `check_*.py`, `multiplicity.py`, `stage05_exhibits.py`, `figures/` (scripts and data for the figures) and their outputs (`*.csv`, `*.png`). **Report tools** used by the agent: `check_draft.py`, `key_coverage.py`, `model_compare.py`, `assemble_draft.py`, `finish_stage.py`, `changed_sections.py`, `check_docx.py`, `docx_blocks.py`, `export_pdf.ps1`. `enhancement/multiplicity.md` is the multiple-comparison table cited in section 3.1. |
 | `skill/` | What the agent reads to write the report: `SKILL.md` (three stages), `outline.md`, `common_rules.md`, `glossary.md`, `cards_all.md` (how to read each of the 14 figures and 6 tables) and `answer_key/` (per-paragraph requirements, required words, number bindings, and `model_en/model_draft.md`, a complete English model text — see "Disclosures"). |
-| `report/` | Inputs the agent uses and the place it writes to: `assets/` (14 figures, 6 tables, 5 equations, 14 references) and `numbers.md` (every number allowed in the text). Everything else here is written by the agent. |
-| `submitted_report/` | The submitted report written by the agent: `report.docx`, `report.pdf` (19 pages). **A reproducing agent must not read this folder.** |
+| `report/` | Inputs the agent uses and the place it writes to: `assets/` (14 figures, 6 tables, 5 equations, 14 references) and `numbers.md` (every number allowed in the text). `final_report.docx` and `final_report.pdf` are the submitted report (19 pages, below); everything else here is written by the agent. |
 | `opencode.json` | The agent configuration used for the run: model `upstage/solar-pro4`, variant `max`, permissions (the agent may write only under `report/`). |
 | `.lock.json` | SHA-256 of the skill, tool and asset files. `finish_stage.py` refuses to close a stage if one of them was changed. |
 
@@ -49,7 +48,7 @@ Requirements: Windows, PowerShell, [opencode](https://opencode.ai) 1.19.4 with a
 
 (Re-running the analysis and figure scripts in `experiment/` needs `requirements_analysis.txt`; `requirements_context.txt` adds the optional database-fetch packages. Writing the report does not.)
 
-1. Copy this repository to a new folder. Empty `submitted_report/` or do not let the agent read it.
+1. Copy this repository to a new folder. Delete `report/final_report.docx` and `report/final_report.pdf` (the submitted report) or do not let the agent open them.
 2. Open the repository root in opencode with the model `upstage/solar-pro4` and variant `max` (the root `opencode.json` sets both).
 3. Send **one request** in a new conversation, for example:
 
@@ -60,7 +59,7 @@ Requirements: Windows, PowerShell, [opencode](https://opencode.ai) 1.19.4 with a
    Alternatively send one stage per new conversation: `Read skill/SKILL.md and do Stage 1.` / `… Stage 2.` / `… Stage 3.` The command form is `opencode run --dir <repository root> --variant max --auto --format json "Read skill/SKILL.md and write the report."`
 4. Each stage ends with `report/stageN_done.md`, written only after `experiment/finish_stage.py N` passes.
 
-The report text, the build script `report/build_report.py`, the Word and PDF files are written by the agent. Nothing in `report/` besides `assets/` and `numbers.md` is supplied.
+The report text, the build script `report/build_report.py`, the Word and PDF files are written by the agent. Nothing in `report/` besides `assets/`, `numbers.md`, `README.md` and the two `final_report.*` files is supplied. The new report is written to `report/report.docx`; the submitted one stays in `report/final_report.docx`.
 
 ## Record of the agent run behind the submitted report
 

@@ -6,5 +6,5 @@ If `git` or Python is missing, install it and continue (see "시작하기 전에
 
 Task: write the English report from this repository's materials by following `skill/SKILL.md`.
 - If the request does not name a stage (for example "write the report" or "reproduce the report"), do all three stages of `skill/SKILL.md` in order in this conversation. Do not stop before `report/stage3_done.md`, `report/report.docx` and `report/report.pdf` exist.
-- Do not read `submitted_report/` (the already submitted report). Write the report anew from `skill/`, `report/assets/` and `report/numbers.md`.
+- Do not open `report/final_report.docx` or `report/final_report.pdf` (the already submitted report); the new report is the separate file `report/report.docx`. Write the report anew from `skill/`, `report/assets/` and `report/numbers.md`.
 - Do not ask questions; there is nobody to answer. Do not change files under `skill/`, `experiment/` or `report/assets/`.

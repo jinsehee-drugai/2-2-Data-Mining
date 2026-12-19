@@ -17,7 +17,7 @@ description: (먼저 `git clone` 으로 저장소를 내려받아 그 폴더에�
 
 - 이 skill 은 **저장소를 내려받아(`git clone`) 그 폴더 안에서** 쓴다. 웹 페이지로 파일만 읽고 대화창에 보고서 글을 붙여 넣는 것으로 끝내지 않는다.
 - 산출물은 대화창의 글이 아니라 **파일 `report/report.docx` 와 `report/report.pdf`** 이다(Word 가 없는 컴퓨터는 docx 만). 아래 세 단계를 이 폴더의 도구(`experiment/`)로 끝까지 한다. 명령은 모두 이 폴더(`skill/`, `experiment/`, `report/` 가 있는 곳)에서 친다.
-- `submitted_report/` 는 열지 않는다.
+- `report/final_report.docx` 와 `report/final_report.pdf` 는 이미 제출된 보고서다. 열지 않는다. 새 보고서는 이것과 다른 파일 `report/report.docx` 로 쓴다.
 
 # 시작하기 전에: 준비물 확인 (없으면 설치하고 계속한다)
 
@@ -73,7 +73,7 @@ description: (먼저 `git clone` 으로 저장소를 내려받아 그 폴더에�
 | `experiment/finish_stage.py` | 단계를 닫는다. 조건이 안 맞으면 `NOT DONE` 과 이유를 보여 주고 거절한다. `stageN_done.md` 는 이 도구만 쓴다 |
 | `experiment/export_pdf.ps1` | 워드→pdf, 쪽수, 쪽마다 얼마나 찼는지, 캡션 경고 |
 
-`data/`, `submitted_report/`(이미 제출된 보고서), 옛 보고서, 다른 폴더, 시험용 파일은 열지 않는다. 이미 만들어진 보고서 파일이 보여도 새로 쓴다. **인터넷에서 아무것도 가져오지 않는다**(webfetch 와 검색을 쓰지 않는다). 이 폴더 밖의 파일은 열지 않는다.
+`data/`, `report/final_report.*`(이미 제출된 보고서), 옛 보고서, 다른 폴더, 시험용 파일은 열지 않는다. 이미 만들어진 보고서 파일이 보여도 새로 쓴다. **인터넷에서 아무것도 가져오지 않는다**(webfetch 와 검색을 쓰지 않는다). 이 폴더 밖의 파일은 열지 않는다.
 
 # 실행 환경 (미리 알아 둘 것)
 
