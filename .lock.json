@@ -1,6 +1,7 @@
 {
 "experiment/assemble_draft.py": "8838a6791988af4f9aebac8357f4e1ece049cddee8ed50aefb4069e392d1e5d4",
 "experiment/changed_sections.py": "9f1fd1eb01b34d8b4c7c1b48c556c5b929814d6170493f0a9cca366bb9d82512",
+"experiment/check_checklist.py": "1c25be1b1f33899c937529bf8c09e735465fdff48490722154874895a53fbd39",
 "experiment/check_docx.py": "1c3d2fb35356ec828abba6917bfd660652ebe4b5e4a1c26d3a57fa523d47eb53",
 "experiment/check_draft.py": "2419c7364c8b44043db5aebe5adab503bb270982919ae9f8f0e215c1bdc2afeb",
 "experiment/docx_blocks.py": "ac3edbdf8fcc963c74ee7e4ec5d625e7708e784fb0681c9f5bb7f545b46bbc42",
@@ -37,7 +38,7 @@
 "report/assets/tables/table5.csv": "a2dc922d3730ba86a464ab6d8ee143a929cb8bca5796ab696c2463ecdfe562b5",
 "report/assets/tables/table6.csv": "b4cc2ad8ca2e24d7c7f06fd5f05fb0aacecc3c5d820eea8a45725649c4ac76c8",
 "report/numbers.md": "1b0745499a2640d2276dffd231941fc2557b179a0d6ef97cc3adeaa899e4acac",
-"skill/SKILL.md": "2baefec7eabb51984bc3d0eda04af97c3cde14d69db491052a71635bc80edf3e",
+"skill/SKILL.md": "0a9e4b9adca98f1298bd071f6729c03ea6f9d5ccd3ce6b9e56d24135af7c560f",
 "skill/answer_key/01_abstract_conclusion_limits.md": "64e10d08d71741b62e2eaad69e4423e3507ad00f1960557aab57e43662cbf601",
 "skill/answer_key/02_intro.md": "79c393c8c1bf9bddcd8b5d336af05d2fdfdf446153bb6d8762c92ffb80c669a6",
 "skill/answer_key/03_data.md": "a471fc30fceaf8614082c999fe1147d01f53cfc30bdb73c5632b8afa836c3de3",
