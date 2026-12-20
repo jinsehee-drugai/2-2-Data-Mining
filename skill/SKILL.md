@@ -15,6 +15,8 @@ description: (먼저 `git clone` 으로 저장소를 내려받아 그 폴더에�
 
 # 먼저 읽을 것: 저장소를 내려받아 그 폴더에서 한다
 
+- 「보고서」는 부프레노르핀→펜타닐 연구 보고서 파일(`report/report.docx`)이다. **이 저장소나 skill 을 설명·분석하는 글이 아니다.** 저장소는 지금 작업 폴더에 내려받고(임시 폴더 아님), 끝나면 `report.docx` 의 전체 경로를 알려 준다.
+
 - 이 skill 은 **저장소를 내려받아(`git clone`) 그 폴더 안에서** 쓴다. 웹 페이지로 파일만 읽고 대화창에 보고서 글을 붙여 넣는 것으로 끝내지 않는다.
 - 산출물은 대화창의 글이 아니라 **파일 `report/report.docx` 와 `report/report.pdf`** 이다(Word 가 없는 컴퓨터는 docx 만). 아래 세 단계를 이 폴더의 도구(`experiment/`)로 끝까지 한다. 명령은 모두 이 폴더(`skill/`, `experiment/`, `report/` 가 있는 곳)에서 친다.
 - `report/final_report.docx` 와 `report/final_report.pdf` 는 이미 제출된 보고서다. 열지 않는다. 새 보고서는 이것과 다른 파일 `report/report.docx` 로 쓴다.
