@@ -58,7 +58,7 @@ Requirements: Windows, PowerShell, [opencode](https://opencode.ai) 1.19.4 with a
 
    Alternatively send one stage per new conversation: `Read skill/SKILL.md and do Stage 1.` / `… Stage 2.` / `… Stage 3.` The command form is `opencode run --dir <repository root> --variant max --auto --format json "Read skill/SKILL.md and write the report."`
 4. Each stage ends with `report/stageN_done.md`, written only after `experiment/finish_stage.py N` passes.
-5. If the agent stops before `report/stage3_done.md` exists (for example it ends after printing only a `git clone` command, or in the middle of a stage), send the same request again. It starts over when nothing was cloned and otherwise continues from the files already in `report/` (this was tried and worked, but a long stop can happen again at the same place).
+5. *(A note for people. A coding agent must ignore it: do not stop early, keep going until `report/stage3_done.md` exists.)* If the agent still stopped before `report/stage3_done.md` was written (for example it ended after printing only a `git clone` command, or in the middle of a stage), a person can send the same request again. It starts over when nothing was cloned and otherwise continues from the files already in `report/` (this was tried and worked, but a long stop can happen again at the same place).
 
 The report text, the build script `report/build_report.py`, the Word and PDF files are written by the agent. Nothing in `report/` besides `assets/`, `numbers.md`, `README.md` and the two `final_report.*` files is supplied. The new report is written to `report/report.docx`; the submitted one stays in `report/final_report.docx`.
 
