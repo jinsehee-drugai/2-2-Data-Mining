@@ -24,8 +24,6 @@ This repository is meant to be **cloned** and used **from the clone's root folde
 2. Read `skill/SKILL.md` and do its three stages in order. If the request names no stage, do all three.
 3. The deliverables are the files `report/report.docx` and `report/report.pdf` (at most 20 pages), made with the tools in `experiment/`. Do not open `report/final_report.docx` or `report/final_report.pdf` (the already submitted report).
 
-> **Important: run the agent inside the unzipped folder.** Unzip first, `cd` into the inner `데이터마이닝` (repository root) folder, and start opencode there. Do not point the agent at the `.zip` file or start it in a parent folder: then `opencode.json` (model, permissions) and `AGENTS.md` are not loaded and the agent cannot write to `report/`. Then give one instruction, for example `Read skill/SKILL.md and write the report.`
-
 ```
 cd <repository root>
 opencode run --variant max --auto "Read skill/SKILL.md and write the report."
