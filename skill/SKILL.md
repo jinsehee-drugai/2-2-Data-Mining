@@ -82,6 +82,7 @@ description: (먼저 `git clone` 으로 저장소를 내려받아 그 폴더에�
 - **Solar 는 추론 강도 `max` 로 돌린다**(사용자 결정 2026-12-16). 단계마다 새 대화로 이렇게 시작한다: `opencode run --dir <실행 폴더> -m upstage/solar-pro4 --variant max --auto --format json "Read skill/SKILL.md and do Stage N."` (`--variant` 는 모델의 추론 강도 이름이다. Solar Pro 4 는 none, minimal, low, medium, high, xhigh, max 중에서 고른다. 안 정하면 서버 기본값으로 돈다.) **설정 화면이나 기본값이 medium 등 다른 값이어도 이 과제는 `max` 로 돌린다.** 이 글을 Solar 가 읽는 시점에는 이미 강도가 정해져 있어서 글로는 바꿀 수 없다. 그래서 강도는 실행하는 사람의 명령(`--variant max`)이나 실행 폴더의 `opencode.json`(`"agent": {"build": {"model": "upstage/solar-pro4", "variant": "max"}}`)에 적는다. 이 폴더의 `opencode.json` 에는 이미 적혀 있어서, 명령에 `--variant` 를 빼먹어도 기본 강도가 max 로 돈다(시험: 설정 없이 돌리면 추론 토큰 0, 이 설정으로 돌리면 0보다 크다). 빼먹지 않도록 여기에 한 번 더 적어 둔다.
 
 - 셸은 Git Bash 또는 PowerShell 이다. Python 과 꾸러미는 위 「시작하기 전에」대로 확인한다. **경로는 슬래시(`/`)로 쓴다.**
+- PDF 는 `export_pdf.ps1` 로만 만든다. **Word 가 있는지 따로 확인하지 말고 아래 명령을 바로 실행한다.** 이 명령이 `NO_WORD` 라고 할 때만 Word 가 없는 것이다. PDF 를 다른 방법으로 만들지 않는다(`finish_stage.py 3` 이 Word 가 만든 PDF 가 아니면 지우고 거절한다). 끝나면 `finish_stage.py 3` 이 출력하는 전체 경로를 그대로 사용자에게 알려 준다.
 - 쪽수와 pdf 는 Microsoft Word 로 잰다(Word 가 없으면 이 단계를 건너뛴다). 이 명령을 그대로 쓴다:
   `powershell -NoProfile -ExecutionPolicy Bypass -File experiment/export_pdf.ps1 -src report/report.docx -pdf report/report.pdf`
 - **같은 명령이 두 번 실패하면 같은 명령을 다시 치지 않는다.** 원인을 읽고 방법을 바꾼다. 세 번 막히면 같은 방법을 버리고 **다른 방법**으로 간다(원인을 코드에서 찾는다. 점검 도구나 규칙이 틀렸다고 결론 내리지 않는다. 그 도구들은 시험을 거쳤다). **`finish_stage.py N` 이 `Stage N done` 을 돌려주기 전에는 단계를 끝내지 않는다.** `stop_note.md` 는 쓰지 않는다.

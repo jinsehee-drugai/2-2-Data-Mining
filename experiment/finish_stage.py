@@ -121,6 +121,33 @@ def word_installed():
         return False
 
 
+PDF_COMMAND = ("powershell -NoProfile -ExecutionPolicy Bypass -File experiment/export_pdf.ps1 "
+               "-src report/report.docx -pdf report/report.pdf")
+
+
+def not_the_word_export(pdf, docx_path):
+    """why report.pdf is not the pdf Microsoft Word made from report.docx, or None when it is"""
+    import re
+    try:
+        from pypdf import PdfReader
+        import docx
+    except ImportError:
+        return None
+    try:
+        r = PdfReader(pdf)
+        meta = r.metadata or {}
+        if "Microsoft" not in str(meta.get("/Producer", "")):
+            return "it was not made by Microsoft Word"
+        seen = set(re.findall(r"[a-z]{4,}", " ".join((pg.extract_text() or "") for pg in r.pages).lower()))
+    except Exception:
+        return "it cannot be read as a pdf"
+    want = set(re.findall(r"[a-z]{4,}", " ".join(q.text for q in docx.Document(docx_path).paragraphs).lower()))
+    share = len(want & seen) / float(max(1, len(want)))
+    if share < 0.9:
+        return "it holds only %d%% of the words of report.docx" % int(100 * share)
+    return None
+
+
 def refuse(msgs):
     print("NOT DONE:")
     for m in msgs:
@@ -232,13 +259,25 @@ def main():
             if not os.path.exists("%s/%s" % (R, nm_)) or hashlib.sha256(open("%s/%s" % (R, nm_), "rb").read()).hexdigest() != hh:
                 refuse(["report/%s is not the text that stage 2 finished with (it was edited or cut). Stage 3 never edits the draft. Restore it with: python experiment/assemble_draft.py report/%s  (then build again)" % (nm_, nm_[:-3])])
         has_word = word_installed()
-        for f in ("report.docx", "run_report.md", "build_report.py") + (("report.pdf",) if has_word else ()):
+        for f in ("report.docx", "run_report.md", "build_report.py"):
             if not os.path.exists(os.path.join(R, f)):
                 refuse(["report/%s missing" % f])
         out = subprocess.run([sys.executable, "experiment/check_docx.py", R + "/report.docx"], stdout=subprocess.PIPE).stdout.decode("utf-8", "replace")
         fails = [l for l in out.splitlines() if l.startswith("FAIL")]
         if fails:
             refuse(["check_docx.py reports %d failures:" % len(fails)] + [l[:150] for l in fails])
+        how = ("Do NOT make a pdf yourself and do not check for Word your own way: run exactly this command, then run finish_stage.py 3 again: "
+               + PDF_COMMAND + "  (only this command can say NO_WORD; if it fails, tell the user what it printed and stop)")
+        pdf = R + "/report.pdf"
+        if os.path.exists(pdf):
+            why = not_the_word_export(pdf, R + "/report.docx")
+            if why:
+                os.remove(pdf)
+                if has_word:
+                    refuse(["report/report.pdf was removed because %s. %s" % (why, how)])
+                print("report/report.pdf was removed because %s" % why)
+        elif has_word:
+            refuse(["report/report.pdf is missing. " + how])
         try:
             from pypdf import PdfReader
             pages = len(PdfReader(R + "/report.pdf").pages)
@@ -260,6 +299,10 @@ def main():
         open("experiment/.draft_final.sha", "w").write(hashlib.sha256(open(dp, "rb").read()).hexdigest() + " " + os.path.basename(dp) + "\n")
     if n in ("1", "2") and os.path.exists(R + "/number_waivers.md"):  # the reader sees every waiver Solar used
         body += "WAIVERS USED (check them): " + " | ".join(l.strip() for l in open(R + "/number_waivers.md", encoding="utf-8") if l.strip()) + "\n"
+    if n == "3":
+        body += "Full path of the report (tell the user exactly this, do not guess a path): %s\n" % os.path.abspath(R + "/report.docx")
+        if os.path.exists(R + "/report.pdf"):
+            body += "Full path of the pdf: %s\n" % os.path.abspath(R + "/report.pdf")
     open("%s/stage%s_done.md" % (R, n), "w", encoding="utf-8").write(body)
     print(body.strip())
 
